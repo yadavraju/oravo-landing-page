@@ -21,7 +21,15 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(url, 301);
   }
 
-  return NextResponse.next();
+  const response = NextResponse.next();
+
+  // Shared meeting notes (/n/<token>) are private to whoever holds the link:
+  // keep them out of search engines even if a link is posted publicly.
+  if (url.pathname.startsWith('/n/')) {
+    response.headers.set('X-Robots-Tag', 'noindex, nofollow, noarchive');
+  }
+
+  return response;
 }
 
 export const config = {

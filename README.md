@@ -441,3 +441,19 @@ Set these in Netlify under **Site configuration → Environment variables** (sco
 | `TOOLS_GLOBAL_PER_DAY` | no | `1500` | Hard daily cap on paid calls across all visitors |
 | `GROQ_STT_MODEL` / `GROQ_TEXT_MODEL` | no | see above | Model to try first; the built-in replacements follow it |
 | `GROQ_BASE_URL` | no | Groq | Point at a proxy or a local mock |
+
+## Shared meeting notes (`/n/<token>`)
+
+The Oravo app shares a meeting note as `https://oravo.ai/n/<token>`, where the token is a link slug (22 base64url characters) or a personal invite token (`i_` + 22). `app/n/[token]/page.tsx` renders it on the server for every request (no caching), calling the `note-share` Supabase Edge Function with `{"action":"view","token":"…"}` (`lib/noteShare.ts`).
+
+- A summary-only share shows the summary, action items, decisions, key topics and follow-ups; a full share adds the transcript, folded behind "Show transcript" when it is long.
+- Restricted (invite-only) links, links that were turned off, rate limits and errors each get their own page.
+- The page is `noindex, nofollow` (metadata plus an `X-Robots-Tag` header from `middleware.ts`), and its title and link preview are generic, so no note content reaches search engines or chat previews. Note content and tokens are never logged.
+- `pnpm test` covers token validation, response mapping and transcript parsing (`tests/noteShare.test.ts`) with a mocked `fetch`.
+
+| Variable | Required | Default | Purpose |
+| --- | --- | --- | --- |
+| `ORAVO_SUPABASE_ANON_KEY` | yes | | The Oravo Supabase project's anon key (server only; never exposed to the browser) |
+| `ORAVO_SUPABASE_URL` | no | `https://neqvtdlufrkoezsadgio.supabase.co` | Supabase project URL |
+
+To try it locally, put both in `.env.local` (anon key from the Supabase dashboard, Project Settings → API), run `pnpm dev`, and open `http://localhost:3000/n/<token>` with a token from a link shared in the app.
