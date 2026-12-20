@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { LegalDocument, type LegalSection } from "@/components/legal/LegalDocument";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | Oravo",
+  title: "Terms of Service",
+  alternates: { canonical: "https://oravo.ai/terms" },
   description: "Terms and conditions for using Oravo. Read our terms of service agreement.",
   openGraph: {
     title: "Terms of Service | Oravo",

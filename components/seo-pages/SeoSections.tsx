@@ -77,8 +77,11 @@ export function SeoHero({
           </Reveal>
           <h1 className="display-1 mt-4 text-ink">
             {lines.map((line, i) => (
-              <span key={line.text} className={`block ${line.accent ? "text-accent" : ""}`}>
-                <RevealWords text={line.text} delay={0.05 + i * 0.12} />
+              <span key={line.text}>
+                {i > 0 && " "}
+                <span className={`block ${line.accent ? "text-accent" : ""}`}>
+                  <RevealWords text={line.text} delay={0.05 + i * 0.12} />
+                </span>
               </span>
             ))}
           </h1>

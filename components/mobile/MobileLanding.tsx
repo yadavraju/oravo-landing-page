@@ -280,10 +280,10 @@ export default function MobileLanding({ variant }: { variant: Variant }) {
             </Reveal>
             <h1 className="display-1 mt-4 text-ink">
               <span className="block">
-                <RevealWords text="Stop translating in your head." delay={0.05} />
-              </span>
+                <RevealWords text="AI voice typing for Android." delay={0.05} />
+              </span>{" "}
               <span className="block text-accent">
-                <RevealWords text="Just speak." delay={0.3} />
+                <RevealWords text="Speak in any accent. Send clean text." delay={0.3} />
               </span>
             </h1>
             <Reveal delay={0.3}>

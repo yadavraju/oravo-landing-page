@@ -15,7 +15,7 @@ import { MEETING_PROMPT, type MeetingSummary } from "@/lib/tools/prompts";
 export const runtime = "nodejs";
 export const maxDuration = 60;
 
-const USED = "You have used your free meeting summary. Oravo Notetaker summarises every meeting, with no limit.";
+const USED = "You have used your free meeting summary. Oravo Notetaker summarizes every meeting, with no limit.";
 
 function strings(value: unknown, max: number) {
   return Array.isArray(value) ? value.filter((v) => typeof v === "string" && v.trim()).slice(0, max).map((v) => v.trim()) : [];
@@ -91,7 +91,7 @@ export async function POST(req: NextRequest) {
     if (hasFile) transcript = (await transcribe(file as File)).text;
     if (transcript.length < 40) {
       await releaseMeetingTrial(req);
-      return NextResponse.json({ error: "We could not hear enough speech to summarise. Your free try is still available." }, { status: 422 });
+      return NextResponse.json({ error: "We could not hear enough speech to summarize. Your free try is still available." }, { status: 422 });
     }
     const truncated = transcript.length > LIMITS.maxMeetingChars;
     const raw = await complete({
@@ -107,7 +107,7 @@ export async function POST(req: NextRequest) {
   } catch (error) {
     await releaseMeetingTrial(req);
     const status = error instanceof GroqError ? error.status : 500;
-    const message = error instanceof GroqError ? error.message : "We could not summarise that meeting.";
+    const message = error instanceof GroqError ? error.message : "We could not summarize that meeting.";
     return NextResponse.json({ error: `${message} Your free try is still available.` }, { status });
   }
 }

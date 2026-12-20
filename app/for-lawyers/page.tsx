@@ -11,9 +11,9 @@ import { MarketingShell } from "@/components/landing/MarketingShell";
 import { faqJsonLd } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Voice to Text for Lawyers | Legal Dictation Software | Oravo AI",
+  title: "Dictation Software for Lawyers — Legal Voice to Text",
   description:
-    "Dictate legal documents, case notes, and client communications with precision. Understands legal terminology. Voice typing built for attorneys and law firms.",
+    "Dictate legal documents, case notes and client emails by voice. Oravo understands legal terminology and types into Word, Outlook and your practice software. Built for attorneys.",
   keywords: [
     "voice to text for lawyers",
     "legal dictation software",
@@ -33,15 +33,15 @@ export const metadata: Metadata = {
     "legal writing voice",
   ],
   openGraph: {
-    title: "Voice to Text for Lawyers | Legal Dictation Software | Oravo AI",
-    description: "Dictate legal documents, case notes, and client communications with precision. Understands legal terminology.",
+    title: "Dictation Software for Lawyers — Legal Voice to Text",
+    description: "Dictate legal documents, case notes and client emails by voice. Oravo understands legal terminology and types into Word, Outlook and your practice software. Built for attorneys.",
     url: "https://oravo.ai/for-lawyers",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Voice to Text for Lawyers | Oravo AI",
-    description: "Dictate legal documents and case notes with precision.",
+    title: "Dictation Software for Lawyers — Legal Voice to Text",
+    description: "Dictate legal documents, case notes and client emails by voice. Oravo understands legal terminology and types into Word, Outlook and your practice software. Built for attorneys.",
   },
   alternates: {
     canonical: "https://oravo.ai/for-lawyers",

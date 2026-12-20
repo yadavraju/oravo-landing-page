@@ -197,7 +197,7 @@ export function MeetingSummarizerTool() {
       <div className="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between">
         <p className="font-display text-[12.5px] text-ink-faint">You get one free summary. It is not saved on our servers.</p>
         <button type="button" onClick={run} disabled={!ready || busy || recorder.state === "recording"} className="btn-primary disabled:cursor-not-allowed disabled:opacity-60">
-          {busy ? <Spinner label={source === "audio" ? "Transcribing and summarising…" : "Summarising…"} /> : "Summarise my meeting"}
+          {busy ? <Spinner label={source === "audio" ? "Transcribing and summarizing…" : "Summarizing…"} /> : "Summarize my meeting"}
         </button>
       </div>
     </div>
@@ -267,7 +267,7 @@ function TrialUsed({ afterResult = false }: { afterResult?: boolean }) {
           {afterResult ? "That was your free summary, made with the lite model." : "You have used your free meeting summary."}
         </p>
         <p className="mt-1 font-display text-[13.5px] leading-snug text-ink-soft">
-          Oravo Notetaker summarises every meeting with our best models: it joins Zoom, Meet and Teams, names who said what, and keeps notes you can search.
+          Oravo Notetaker summarizes every meeting with our best models: it joins Zoom, Meet and Teams, names who said what, and keeps notes you can search.
         </p>
       </div>
       <div className="flex flex-wrap gap-2">

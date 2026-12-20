@@ -47,7 +47,8 @@ export type LanguagePairConfig = {
 export function buildLanguagePairMetadata(config: LanguagePairConfig): Metadata {
   const canonical = `https://oravo.ai${config.route}`;
   return {
-    title: config.metaTitle,
+    // metaTitle already ends in "| Oravo"; absolute stops the root template doubling it.
+    title: { absolute: config.metaTitle },
     description: config.metaDescription,
     keywords: config.keywords,
     alternates: { canonical },
@@ -74,7 +75,7 @@ const configs: LanguagePairConfig[] = [
     targetLanguage: "English",
     flag: "\u{1F1EE}\u{1F1F3}",
     accentColor: "#FF9933",
-    metaTitle: "Voice Typing Hindi to English | Speak Hindi, Type English | Oravo",
+    metaTitle: "Hindi to English Voice Typing \u2014 Hindi & Hinglish | Oravo",
     metaDescription:
       "Voice typing from Hindi to English. Speak in Hindi or Hinglish, get perfect English text. Handles Devanagari-origin words, Hindi-English code-switching, and all regional accents.",
     keywords: [
@@ -115,7 +116,7 @@ const configs: LanguagePairConfig[] = [
           "Handles Hindi-origin words and transliterations. Names, places, and cultural terms are recognized accurately.",
       },
       {
-        title: "4x Faster Than Typing",
+        title: "3x Faster Than Typing",
         description:
           "Think and speak in Hindi at 150 wpm instead of struggling to type in English at 40 wpm.",
       },
@@ -171,7 +172,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak Hindi, Write Perfect English",
     ctaDescription:
-      "Join thousands of Hindi speakers writing in English 4x faster. No more struggling with English keyboards.",
+      "Join thousands of Hindi speakers writing in English 3x faster. No more struggling with English keyboards.",
   },
 
   // Arabic
@@ -182,7 +183,7 @@ const configs: LanguagePairConfig[] = [
     targetLanguage: "English",
     flag: "\u{1F1F8}\u{1F1E6}",
     accentColor: "#006C35",
-    metaTitle: "Voice Typing Arabic to English | Speak Arabic, Type English | Oravo",
+    metaTitle: "Arabic to English Voice Typing & Translation | Oravo",
     metaDescription:
       "Voice typing from Arabic to English. Speak Arabic in any dialect\u2014Egyptian, Levantine, Gulf, Maghrebi\u2014and get perfect English text. No more switching between RTL and LTR keyboards.",
     keywords: [
@@ -223,7 +224,7 @@ const configs: LanguagePairConfig[] = [
           "Proper nouns, Arabic names, and cultural terms are recognized and transliterated accurately.",
       },
       {
-        title: "4x Faster Than Typing",
+        title: "3x Faster Than Typing",
         description:
           "Think and speak in Arabic at natural speed instead of hunting for English letters on a Latin keyboard.",
       },
@@ -279,7 +280,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak Arabic, Write Perfect English",
     ctaDescription:
-      "Join thousands of Arabic speakers writing in English 4x faster. No more RTL/LTR keyboard switching.",
+      "Join thousands of Arabic speakers writing in English 3x faster. No more RTL/LTR keyboard switching.",
   },
 
   // Chinese
@@ -290,7 +291,7 @@ const configs: LanguagePairConfig[] = [
     targetLanguage: "English",
     flag: "\u{1F1E8}\u{1F1F3}",
     accentColor: "#DE2910",
-    metaTitle: "Voice Typing Chinese to English | Speak Chinese, Type English | Oravo",
+    metaTitle: "Chinese to English Voice Typing & Translation | Oravo",
     metaDescription:
       "Voice typing from Chinese to English. Speak Mandarin or Cantonese, get perfect English text. Tonal recognition, no Pinyin input needed. AI-powered with 99% accuracy.",
     keywords: [
@@ -331,7 +332,7 @@ const configs: LanguagePairConfig[] = [
           "No more typing Pinyin and selecting characters, then translating. Just speak Chinese and get English directly.",
       },
       {
-        title: "4x Faster Than Typing",
+        title: "3x Faster Than Typing",
         description:
           "Express complex ideas in Chinese at speaking speed instead of laboriously typing English character by character.",
       },
@@ -387,7 +388,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak Chinese, Write Perfect English",
     ctaDescription:
-      "Join thousands of Chinese speakers writing in English 4x faster. No Pinyin, no character selection\u2014just speak.",
+      "Join thousands of Chinese speakers writing in English 3x faster. No Pinyin, no character selection\u2014just speak.",
   },
 
   // Japanese
@@ -398,7 +399,7 @@ const configs: LanguagePairConfig[] = [
     targetLanguage: "English",
     flag: "\u{1F1EF}\u{1F1F5}",
     accentColor: "#BC002D",
-    metaTitle: "Voice Typing Japanese to English | Speak Japanese, Type English | Oravo",
+    metaTitle: "Japanese to English Voice Typing & Translation | Oravo",
     metaDescription:
       "Voice typing from Japanese to English. Speak Japanese naturally, get perfect English text. No Kanji input needed, handles keigo formality levels. AI-powered with 99% accuracy.",
     keywords: [
@@ -439,7 +440,7 @@ const configs: LanguagePairConfig[] = [
           "Trained on business Japanese, including industry terms, company naming conventions, and professional etiquette.",
       },
       {
-        title: "4x Faster Than Typing",
+        title: "3x Faster Than Typing",
         description:
           "Express ideas in Japanese at speaking speed instead of the slow Romaji-to-Kanji-to-English workflow.",
       },
@@ -495,7 +496,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak Japanese, Write Perfect English",
     ctaDescription:
-      "Join thousands of Japanese speakers writing in English 4x faster. No Kanji input\u2014just speak naturally.",
+      "Join thousands of Japanese speakers writing in English 3x faster. No Kanji input\u2014just speak naturally.",
   },
 
   // Korean
@@ -506,7 +507,7 @@ const configs: LanguagePairConfig[] = [
     targetLanguage: "English",
     flag: "\u{1F1F0}\u{1F1F7}",
     accentColor: "#003478",
-    metaTitle: "Voice Typing Korean to English | Speak Korean, Type English | Oravo",
+    metaTitle: "Korean to English Voice Typing & Translation | Oravo",
     metaDescription:
       "Voice typing from Korean to English. Speak Korean naturally, get perfect English text. Handles Hangul, Korean business context, and all regional accents. 99% accuracy.",
     keywords: [
@@ -547,7 +548,7 @@ const configs: LanguagePairConfig[] = [
           "Oravo understands Korean honorific levels (\uc874\ub313\ub9d0/\ubc18\ub9d0) and produces appropriately toned English.",
       },
       {
-        title: "4x Faster Than Typing",
+        title: "3x Faster Than Typing",
         description:
           "Express ideas in Korean at speaking speed instead of typing English on a dual-language keyboard.",
       },
@@ -603,7 +604,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak Korean, Write Perfect English",
     ctaDescription:
-      "Join thousands of Korean speakers writing in English 4x faster. No keyboard switching\u2014just speak.",
+      "Join thousands of Korean speakers writing in English 3x faster. No keyboard switching\u2014just speak.",
   },
 
   // Portuguese
@@ -614,7 +615,7 @@ const configs: LanguagePairConfig[] = [
     targetLanguage: "English",
     flag: "\u{1F1E7}\u{1F1F7}",
     accentColor: "#009739",
-    metaTitle: "Voice Typing Portuguese to English | Speak Portuguese, Type English | Oravo",
+    metaTitle: "Portuguese to English Voice Typing & Translation | Oravo",
     metaDescription:
       "Voice typing from Portuguese to English. Speak Brazilian or European Portuguese, get perfect English text. Handles all dialects and accents. AI-powered with 99% accuracy.",
     keywords: [
@@ -655,7 +656,7 @@ const configs: LanguagePairConfig[] = [
           "Accurately recognizes Portuguese names, places, and cultural terms, transliterating them correctly.",
       },
       {
-        title: "4x Faster Than Typing",
+        title: "3x Faster Than Typing",
         description:
           "Think and speak in Portuguese at 150 wpm instead of typing in English at 40 wpm.",
       },
@@ -711,7 +712,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak Portuguese, Write Perfect English",
     ctaDescription:
-      "Join thousands of Portuguese speakers writing in English 4x faster. Brazilian or European\u2014we understand both.",
+      "Join thousands of Portuguese speakers writing in English 3x faster. Brazilian or European\u2014we understand both.",
   },
 
   // French
@@ -722,7 +723,7 @@ const configs: LanguagePairConfig[] = [
     targetLanguage: "English",
     flag: "\u{1F1EB}\u{1F1F7}",
     accentColor: "#002395",
-    metaTitle: "Voice Typing French to English | Speak French, Type English | Oravo",
+    metaTitle: "French to English Voice Typing & Translation | Oravo",
     metaDescription:
       "Voice typing from French to English. Speak French naturally with liaison pronunciation, get perfect English text. Handles all French accents and dialects. 99% accuracy.",
     keywords: [
@@ -763,7 +764,7 @@ const configs: LanguagePairConfig[] = [
           "Oravo knows French-English false friends (faux amis) and translates them correctly, avoiding common bilingual mistakes.",
       },
       {
-        title: "4x Faster Than Typing",
+        title: "3x Faster Than Typing",
         description:
           "Think and speak in French at natural speed instead of composing English sentences in your head first.",
       },
@@ -819,7 +820,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak French, Write Perfect English",
     ctaDescription:
-      "Join thousands of French speakers writing in English 4x faster. Parlez fran\u00E7ais, \u00E9crivez en anglais.",
+      "Join thousands of French speakers writing in English 3x faster. Parlez fran\u00E7ais, \u00E9crivez en anglais.",
   },
 
   // German
@@ -830,7 +831,7 @@ const configs: LanguagePairConfig[] = [
     targetLanguage: "English",
     flag: "\u{1F1E9}\u{1F1EA}",
     accentColor: "#DD0000",
-    metaTitle: "Voice Typing German to English | Speak German, Type English | Oravo",
+    metaTitle: "German to English Voice Typing & Translation | Oravo",
     metaDescription:
       "Voice typing from German to English. Speak German naturally\u2014compound words, Umlauts, and all\u2014and get perfect English text. Handles Austrian and Swiss German too.",
     keywords: [
@@ -871,7 +872,7 @@ const configs: LanguagePairConfig[] = [
           "Supports Hochdeutsch, Austrian German, and Swiss German variants, including regional pronunciation differences.",
       },
       {
-        title: "4x Faster Than Typing",
+        title: "3x Faster Than Typing",
         description:
           "Express complex German ideas at speaking speed instead of restructuring sentences for English word order.",
       },
@@ -927,7 +928,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak German, Write Perfect English",
     ctaDescription:
-      "Join thousands of German speakers writing in English 4x faster. Sprechen Sie Deutsch, schreiben Sie Englisch.",
+      "Join thousands of German speakers writing in English 3x faster. Sprechen Sie Deutsch, schreiben Sie Englisch.",
   },
 
   // Tagalog
@@ -938,7 +939,7 @@ const configs: LanguagePairConfig[] = [
     targetLanguage: "English",
     flag: "\u{1F1F5}\u{1F1ED}",
     accentColor: "#0038A8",
-    metaTitle: "Voice Typing Tagalog to English | Speak Tagalog, Type English | Oravo",
+    metaTitle: "Tagalog to English Voice Typing & Translation | Oravo",
     metaDescription:
       "Voice typing from Tagalog to English. Speak Tagalog or Taglish, get perfect English text. Built for the Filipino diaspora\u2014handles code-switching naturally. 99% accuracy.",
     keywords: [
@@ -979,7 +980,7 @@ const configs: LanguagePairConfig[] = [
           "Accurately recognizes Filipino names, places, and cultural references, from Quezon City to Cebu.",
       },
       {
-        title: "4x Faster Than Typing",
+        title: "3x Faster Than Typing",
         description:
           "Think and speak in Tagalog at natural speed instead of composing English sentences from scratch.",
       },
@@ -1035,7 +1036,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak Tagalog, Write Perfect English",
     ctaDescription:
-      "Join thousands of Filipinos writing in English 4x faster. Taglish welcome\u2014we understand how you really speak.",
+      "Join thousands of Filipinos writing in English 3x faster. Taglish welcome\u2014we understand how you really speak.",
   },
 
   // Vietnamese
@@ -1046,7 +1047,7 @@ const configs: LanguagePairConfig[] = [
     targetLanguage: "English",
     flag: "\u{1F1FB}\u{1F1F3}",
     accentColor: "#DA251D",
-    metaTitle: "Voice Typing Vietnamese to English | Speak Vietnamese, Type English | Oravo",
+    metaTitle: "Vietnamese to English Voice Typing & Translation | Oravo",
     metaDescription:
       "Voice typing from Vietnamese to English. Speak Vietnamese with all tones and diacritical marks understood\u2014get perfect English text. Northern, Central, and Southern dialects supported.",
     keywords: [
@@ -1087,7 +1088,7 @@ const configs: LanguagePairConfig[] = [
           "Vietnamese uses extensive diacritical marks. Oravo understands spoken Vietnamese without needing typed diacritics.",
       },
       {
-        title: "4x Faster Than Typing",
+        title: "3x Faster Than Typing",
         description:
           "Speak Vietnamese naturally instead of typing English with a TELEX or VNI keyboard method.",
       },
@@ -1143,7 +1144,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak Vietnamese, Write Perfect English",
     ctaDescription:
-      "Join thousands of Vietnamese speakers writing in English 4x faster. All tones, all dialects\u2014perfectly understood.",
+      "Join thousands of Vietnamese speakers writing in English 3x faster. All tones, all dialects\u2014perfectly understood.",
   },
 ];
 

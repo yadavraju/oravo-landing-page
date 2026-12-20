@@ -24,9 +24,9 @@ import { buildBreadcrumbJsonLd } from "@/lib/breadcrumbs";
 import { faqJsonLd, type FaqItem } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Speech to Text for Mac | Best Voice Typing App for macOS",
+  title: "Speech to Text for Mac — AI Dictation App for macOS",
   description:
-    "Best speech to text app for Mac. Native macOS voice typing with accent support. Works in all apps. 4x faster than typing. Try free.",
+    "Speech to text for Mac that works in every app. Press a hotkey, talk, and Oravo types polished text in Mail, Slack, Notion, Google Docs and more, with grammar fixes and any-accent support.",
   keywords: [
     "speech to text mac",
     "speech to text for mac",
@@ -46,16 +46,16 @@ export const metadata: Metadata = {
     "speech to text macbook",
   ],
   openGraph: {
-    title: "Speech to Text for Mac | Best Voice Typing App for macOS",
+    title: "Speech to Text for Mac — AI Dictation App for macOS",
     description:
-      "Best speech to text app for Mac. Native macOS voice typing with accent support. Works in all apps. 4x faster.",
+      "Speech to text for Mac that works in every app. Press a hotkey, talk, and Oravo types polished text in Mail, Slack, Notion, Google Docs and more, with grammar fixes and any-accent support.",
     url: "https://oravo.ai/speech-to-text-mac",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Speech to Text for Mac | Oravo",
-    description: "Best speech to text app for Mac. Works in all apps. 4x faster than typing.",
+    title: "Speech to Text for Mac — AI Dictation App for macOS",
+    description: "Speech to text for Mac that works in every app. Press a hotkey, talk, and Oravo types polished text in Mail, Slack, Notion, Google Docs and more, with grammar fixes and any-accent support.",
   },
   alternates: {
     canonical: "https://oravo.ai/speech-to-text-mac",
@@ -104,7 +104,7 @@ export default function SpeechToTextMacPage() {
       <SeoHero
         eyebrow="For macOS"
         lines={[{ text: "Speech to Text" }, { text: "for Mac", accent: true }]}
-        description="The best speech to text app for macOS. Native Mac experience with AI-powered accuracy. Works in every app, so you type 4x faster with your voice."
+        description="The best speech to text app for macOS. Native Mac experience with AI-powered accuracy. Works in every app, so you type 3x faster with your voice."
         primary={{ label: "Download for Mac", href: "/download" }}
         secondary={{ label: "See How It Works", href: "/how-to-use" }}
         ticks={["macOS 12+ supported", "M1/M2/M3 optimized", "Free to try"]}
@@ -130,7 +130,7 @@ export default function SpeechToTextMacPage() {
               }}
               items={[
                 {
-                  title: "4x Faster, More Accurate",
+                  title: "3x Faster, More Accurate",
                   description: "AI speech recognition built to beat Apple's built-in dictation, especially for accents.",
                 },
                 {
@@ -226,7 +226,7 @@ export default function SpeechToTextMacPage() {
 
       <ClosingBand
         title="Try the Best Speech to Text for Mac"
-        description="Type 4x faster with your voice in every Mac app. Free to try, no credit card required."
+        description="Type 3x faster with your voice in every Mac app. Free to try, no credit card required."
         primary={{ label: "Download for Mac", href: "/download" }}
         doodle="mic"
         footnote={["macOS 12+", "M1/M2/M3 optimized", "Free trial"]}

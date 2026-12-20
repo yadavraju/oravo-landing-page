@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Oravo for Android | Voice to Text App | Speak Naturally, Send Without Editing",
+  title: "Voice Typing App for Android — AI Dictation Keyboard",
   description:
-    "Voice-to-text that turns messy speech into ready-to-send text in any Android app. Auto punctuation, filler word removal, and real-time translation to English. Free during launch.",
+    "A dictation app for Android that turns messy speech into ready-to-send text in any app. Auto punctuation, filler-word removal and translation to English. A Wispr Flow alternative for Android.",
   keywords: [
     "oravo android",
     "voice to text android",
@@ -17,18 +17,18 @@ export const metadata: Metadata = {
     "speech recognition android",
   ],
   openGraph: {
-    title: "Oravo for Android | Voice to Text App",
+    title: "Voice Typing App for Android — AI Dictation Keyboard",
     description:
-      "Voice-to-text that turns messy speech into ready-to-send text in any Android app. Free during launch.",
+      "A dictation app for Android that turns messy speech into ready-to-send text in any app. Auto punctuation, filler-word removal and translation to English. A Wispr Flow alternative for Android.",
     url: "https://oravo.ai/android",
     type: "website",
     images: ["/og-image.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Oravo for Android | Voice to Text",
+    title: "Voice Typing App for Android — AI Dictation Keyboard",
     description:
-      "Speak naturally, send without editing. Voice-to-text for Android.",
+      "A dictation app for Android that turns messy speech into ready-to-send text in any app. Auto punctuation, filler-word removal and translation to English. A Wispr Flow alternative for Android.",
     images: ["/og-image.png"],
   },
   alternates: {

@@ -34,6 +34,10 @@ export type ComparisonPageConfig = {
   accentColor: string;
 
   heroBadgeText: string;
+  /** <title> text, written for the searches people make ("X alternative"). Falls back to heroBadgeText. */
+  seoTitle?: string;
+  /** Meta description; falls back to heroDescription. */
+  seoDescription?: string;
   heroTitle: string;
   heroDescription: string;
 

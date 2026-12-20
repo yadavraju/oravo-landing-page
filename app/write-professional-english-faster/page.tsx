@@ -24,7 +24,7 @@ const PUBLISHED = "2026-11-17";
 const LAST_REVIEWED = "November 2026";
 
 export const metadata: Metadata = {
-  title: `${TITLE} (2026 Guide)`,
+  title: "How to Write Professional English Faster (2026 Guide)",
   description: DESCRIPTION,
   keywords: [
     "tool to write professional english messages faster",

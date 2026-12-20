@@ -6,5 +6,5 @@ export const size = ogSize;
 export const contentType = ogContentType;
 
 export default function Image() {
-  return createOgImage("Voice Typing for Chrome", "Dictate in Chrome 4x faster with AI");
+  return createOgImage("Voice Typing for Chrome", "Dictate in Chrome 3x faster with AI");
 }

@@ -11,7 +11,7 @@ import { Timeline } from "@/components/seo-pages/Timeline";
 import { faqJsonLd, type FaqItem } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Affiliate Program | Oravo",
+  title: "Affiliate Program",
   description:
     "Join the Oravo affiliate program. Get your unique referral key, share with your network, and start earning commissions for every user you bring to Oravo.",
   openGraph: {

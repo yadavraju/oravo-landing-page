@@ -6,5 +6,5 @@ export const size = ogSize;
 export const contentType = ogContentType;
 
 export default function Image() {
-  return createOgImage("Free AI Voice Tools", "Transcribe, summarise and clean up audio");
+  return createOgImage("Free AI Voice Tools", "Transcribe, summarize and clean up audio");
 }

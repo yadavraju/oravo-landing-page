@@ -21,10 +21,9 @@ import {
 import { faqJsonLd, type FaqItem } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title:
-    "Voice Dictation for Email & Messaging Apps — Gmail, Slack, Teams | Oravo",
+  title: "Voice to Email Software — Dictate in Gmail & Outlook",
   description:
-    "Voice dictation software built for email and messaging. Dictate emails in Gmail, messages in Slack & Teams, and replies in WhatsApp — 4x faster than typing. AI-powered, works system-wide.",
+    "Dictate emails in Gmail and Outlook and messages in Slack and Teams. Oravo turns what you say into polished, professional text that matches the app's tone, in any accent.",
   keywords: [
     "voice dictation software for email",
     "voice dictation for messaging apps",
@@ -48,17 +47,17 @@ export const metadata: Metadata = {
     "AI email dictation",
   ],
   openGraph: {
-    title: "Voice Dictation for Email & Messaging | Oravo",
+    title: "Voice to Email Software — Dictate in Gmail & Outlook",
     description:
-      "Dictate emails and messages 4x faster. Works in Gmail, Slack, Teams, WhatsApp & more. AI-powered voice dictation.",
+      "Dictate emails in Gmail and Outlook and messages in Slack and Teams. Oravo turns what you say into polished, professional text that matches the app's tone, in any accent.",
     url: "https://oravo.ai/voice-dictation-for-email",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Voice Dictation for Email & Messaging | Oravo",
+    title: "Voice to Email Software — Dictate in Gmail & Outlook",
     description:
-      "Dictate emails and messages 4x faster in Gmail, Slack, Teams & more.",
+      "Dictate emails in Gmail and Outlook and messages in Slack and Teams. Oravo turns what you say into polished, professional text that matches the app's tone, in any accent.",
   },
   alternates: {
     canonical: "https://oravo.ai/voice-dictation-for-email",
@@ -152,7 +151,7 @@ export default function VoiceDictationForEmailPage() {
       <SeoHero
         eyebrow="Email & Chat"
         lines={[{ text: "Voice Dictation for" }, { text: "Email & Messaging Apps", accent: true }]}
-        description="Dictate emails in Gmail, messages in Slack, replies in Teams, all with your voice. Oravo detects the app and adjusts tone automatically. 4x faster than typing, with professional formatting built in."
+        description="Dictate emails in Gmail, messages in Slack, replies in Teams, all with your voice. Oravo detects the app and adjusts tone automatically. 3x faster than typing, with professional formatting built in."
         primary={{ label: "Try Free — 5,000 Words", href: "/download" }}
         secondary={{ label: "See How It Works", href: "/how-to-use" }}
         ticks={["Gmail, Outlook, Apple Mail", "Slack, Teams, WhatsApp", "No credit card"]}
@@ -246,7 +245,7 @@ export default function VoiceDictationForEmailPage() {
       <FaqBand from={MIST} items={FAQS} title="Frequently Asked Questions" related={RELATED} />
 
       <ClosingBand
-        title="Dictate Emails & Messages 4x Faster"
+        title="Dictate Emails & Messages 3x Faster"
         description="Stop typing every email. Speak naturally and let Oravo handle formatting, tone, and punctuation. 5,000 words free."
         primary={{ label: "Download Free", href: "/download" }}
         doodle="plane"

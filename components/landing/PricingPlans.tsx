@@ -27,7 +27,7 @@ const PLANS: Plan[] = [
     monthly: 0,
     yearly: 0,
     unit: "/month",
-    allowance: { icon: Mic, title: "30 minutes a month", detail: "Free forever, every month" },
+    allowance: { icon: Mic, title: "5,000 words free", detail: "No credit card required" },
     features: [
       "Instant dictation & smart formatting",
       "Works anywhere (Slack, Gmail, Notion, etc.)",

@@ -19,8 +19,8 @@ export function toolMetadata(slug: ToolSlug): Metadata {
     description: tool.seoDescription,
     keywords: tool.keywords,
     alternates: { canonical: toolUrl(slug) },
-    openGraph: { title: `${tool.name} — Free Oravo Tool`, description: tool.seoDescription, url: toolUrl(slug), type: "website", siteName: "Oravo" },
-    twitter: { card: "summary_large_image", title: `${tool.name} — Free Oravo Tool`, description: tool.seoDescription },
+    openGraph: { title: tool.seoTitle, description: tool.seoDescription, url: toolUrl(slug), type: "website", siteName: "Oravo" },
+    twitter: { card: "summary_large_image", title: tool.seoTitle, description: tool.seoDescription },
   };
 }
 
@@ -110,8 +110,12 @@ export function ToolPageLayout({ slug, children }: { slug: ToolSlug; children: R
           </nav>
           <div className="mt-5 max-w-3xl">
             <EngineTag tool={tool} />
+            {/* The tool's name leads the h1 so the heading matches what people type
+                into Google ("speech time calculator", "audio to text free"); the two
+                display lines keep the editorial voice. */}
             <h1 className="display-1 mt-4 text-ink">
-              <span className="block">{tool.headline[0]}</span>
+              <span className="eyebrow mb-4 block leading-normal">{tool.h1Label ?? `Free ${tool.name}`}</span>{" "}
+              <span className="block">{tool.headline[0]}</span>{" "}
               <span className="block text-accent">{tool.headline[1]}</span>
             </h1>
             <p className="subtitle mt-4 max-w-xl">{tool.lede}</p>

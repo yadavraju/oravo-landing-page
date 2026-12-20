@@ -20,9 +20,9 @@ import { buildBreadcrumbJsonLd } from "@/lib/breadcrumbs";
 import { faqJsonLd, type FaqItem } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Speech to Text Spanish | Habla Español, Escribe en Inglés",
+  title: "Spanish Speech to Text — Speak Spanish, Type English",
   description:
-    "Speech to text for Spanish speakers. Speak Spanish, get English text. Perfect for bilingual professionals. AI-powered, with natural-sounding English.",
+    "Habla en español, escribe en inglés. Speak Spanish or Spanglish and Oravo types fluent, professional English in Gmail, Slack and any app on Mac, Windows and Android.",
   keywords: [
     "speech to text spanish",
     "spanish speech to text",
@@ -41,15 +41,15 @@ export const metadata: Metadata = {
     "reconocimiento de voz español",
   ],
   openGraph: {
-    title: "Speech to Text Spanish | Habla Español, Escribe en Inglés",
-    description: "Speech to text for Spanish speakers. Speak Spanish, get natural English text.",
+    title: "Spanish Speech to Text — Speak Spanish, Type English",
+    description: "Habla en español, escribe en inglés. Speak Spanish or Spanglish and Oravo types fluent, professional English in Gmail, Slack and any app on Mac, Windows and Android.",
     url: "https://oravo.ai/speech-to-text-spanish",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Speech to Text Spanish | Oravo",
-    description: "Speak Spanish, get English text. Perfect for bilingual professionals.",
+    title: "Spanish Speech to Text — Speak Spanish, Type English",
+    description: "Habla en español, escribe en inglés. Speak Spanish or Spanglish and Oravo types fluent, professional English in Gmail, Slack and any app on Mac, Windows and Android.",
   },
   alternates: {
     canonical: "https://oravo.ai/speech-to-text-spanish",
@@ -154,7 +154,7 @@ export default function SpeechToTextSpanishPage() {
               <div className="flex h-full flex-col justify-between rounded-2xl bg-raised p-6 shadow-[0_0_0_1px_var(--o-line),0_20px_40px_-28px_rgba(51,48,42,0.4)] sm:p-8">
                 <SpeedRace typing={40} speaking={150} />
                 <p className="mt-6 border-t border-line pt-4 text-[14px] leading-relaxed text-ink-soft">
-                  <span className="font-semibold text-ink">4x Faster.</span> Think and speak in Spanish at 150 wpm instead of typing in English at 40 wpm.
+                  <span className="font-semibold text-ink">3x Faster.</span> Think and speak in Spanish at 150 wpm instead of typing in English at 40 wpm.
                 </p>
               </div>
             </Reveal>
@@ -170,7 +170,7 @@ export default function SpeechToTextSpanishPage() {
       <ClosingBand
         eyebrow="Prueba gratis"
         title="Habla Español, Escribe en Inglés"
-        description={<span lang="es">Escribe en inglés 4x más rápido, en cualquier app. Prueba gratis.</span>}
+        description={<span lang="es">Escribe en inglés 3x más rápido, en cualquier app. Prueba gratis.</span>}
         primary={{ label: "Descargar Gratis", href: "/download" }}
         doodle="speech"
         footnote={["Mac & Windows", "Todos los dialectos", "Prueba gratis"]}

@@ -21,7 +21,7 @@ export default function GrammarCheckerPage() {
         outputLabel="Corrected text"
         showDiff
         sample={SAMPLE}
-        upsell="Oravo writes correct English as you speak, in Gmail, Slack, Docs and every other app, so there is nothing to fix afterwards."
+        upsell="Oravo writes correct English as you speak, in Gmail, Slack, Docs and every other app, so there is nothing to fix afterward."
       />
     </ToolPageLayout>
   );

@@ -5,8 +5,8 @@ const BASE_URL = "https://oravo.ai";
 
 export function buildComparisonMetadata(config: ComparisonPageConfig): Metadata {
   return {
-    title: config.heroBadgeText,
-    description: config.heroDescription,
+    title: config.seoTitle ?? config.heroBadgeText,
+    description: config.seoDescription ?? config.heroDescription,
     keywords: [
       `oravo vs ${config.competitorName.toLowerCase()}`,
       `${config.competitorName.toLowerCase()} alternative`,
@@ -18,15 +18,15 @@ export function buildComparisonMetadata(config: ComparisonPageConfig): Metadata 
       "dictation software comparison",
     ],
     openGraph: {
-      title: config.heroBadgeText,
-      description: config.heroDescription,
+      title: config.seoTitle ?? config.heroBadgeText,
+      description: config.seoDescription ?? config.heroDescription,
       url: `${BASE_URL}${config.route}`,
       type: "website",
     },
     twitter: {
       card: "summary_large_image",
-      title: config.heroBadgeText,
-      description: config.heroDescription,
+      title: config.seoTitle ?? config.heroBadgeText,
+      description: config.seoDescription ?? config.heroDescription,
     },
     alternates: {
       canonical: `${BASE_URL}${config.route}`,
@@ -41,6 +41,7 @@ export const wispFlowConfig: ComparisonPageConfig = {
   accentColor: "#6366F1",
 
   heroBadgeText: "Oravo vs Wispr Flow — AI Voice Typing Compared (2026)",
+  seoTitle: "Wispr Flow Alternative — Oravo vs Wispr Flow (2026)",
   heroTitle: "Oravo vs Wispr Flow — Which AI Voice Typing App Is Right for You?",
   heroDescription:
     "How does Oravo compare to Wispr Flow? Real-time translation, accent support, app-aware tone matching, and pricing compared side by side.",
@@ -124,6 +125,8 @@ export const willowVoiceConfig: ComparisonPageConfig = {
   accentColor: "#8B5CF6",
 
   heroBadgeText: "Oravo vs Willow Voice — Feature & Price Comparison (2026)",
+  seoTitle: "Willow Voice Alternative & Pricing — Oravo vs Willow",
+  seoDescription: "Willow Voice costs $15/month; Oravo Pro is $9.99. Compare pricing, accent support, translation and platforms to pick the right AI dictation app for Mac, Windows or Android.",
   heroTitle: "Oravo vs Willow Voice — AI Dictation App Comparison",
   heroDescription:
     "Oravo vs Willow Voice compared. See how real-time translation, pricing, and accent support stack up.",
@@ -208,6 +211,8 @@ export const dragonConfig: ComparisonPageConfig = {
   accentColor: "#DC2626",
 
   heroBadgeText: "Oravo vs Dragon NaturallySpeaking — Modern AI Dictation (2026)",
+  seoTitle: "Dragon NaturallySpeaking Alternative — Oravo vs Dragon",
+  seoDescription: "Looking for a Dragon NaturallySpeaking alternative? Oravo is modern AI dictation for Mac, Windows and Android: no voice training, no $500 license, from $9.99 a month.",
   heroTitle: "Oravo vs Dragon — Why Modern AI Dictation Is Better",
   heroDescription:
     "Comparing Oravo to Dragon dictation software. Cross-platform, no training, real-time translation, and 10x cheaper.",
@@ -274,7 +279,7 @@ export const dragonConfig: ComparisonPageConfig = {
     {
       question: "Can Oravo handle medical terminology like Dragon Medical?",
       answer:
-        "Yes. Oravo's AI recognizes medical terminology, drug names, and clinical abbreviations automatically. It also includes HIPAA-ready security on all plans — no need for a separate medical edition.",
+        "Yes. Oravo's AI recognizes medical terminology, drug names, and clinical abbreviations automatically. Oravo is compliance-ready on every plan, so there is no separate medical edition to buy.",
     },
     {
       question: "Is Dragon still being updated?",
@@ -302,6 +307,8 @@ export const otterAiConfig: ComparisonPageConfig = {
   accentColor: "#10B981",
 
   heroBadgeText: "Oravo vs Otter.ai — Voice Typing vs Meeting Transcription (2026)",
+  seoTitle: "Otter.ai vs Oravo — Meeting Notes vs Voice Typing (2026)",
+  seoDescription: "Otter.ai records and transcribes meetings; Oravo types your voice into any app and takes meeting notes too. Compare features and pricing: $9.99 vs $16.99 a month.",
   heroTitle: "Oravo vs Otter.ai — Different Tools for Different Jobs",
   heroDescription:
     "Oravo and Otter.ai solve different problems. See which AI voice tool is right for your workflow.",
@@ -397,6 +404,7 @@ export const googleVoiceTypingConfig: ComparisonPageConfig = {
   accentColor: "#4285F4",
 
   heroBadgeText: "Oravo vs Google Voice Typing — AI Dictation Compared (2026)",
+  seoTitle: "Google Voice Typing Alternative — Oravo vs Google",
   heroTitle: "Oravo vs Google Voice Typing — Why Basic Dictation Isn't Enough",
   heroDescription:
     "Google Voice Typing is free but limited to Chrome and Google Docs. Oravo works in any app with real-time translation, auto formatting, and accent optimization.",
@@ -480,6 +488,7 @@ export const appleDictationConfig: ComparisonPageConfig = {
   accentColor: "#000000",
 
   heroBadgeText: "Oravo vs Apple Dictation — AI Voice Typing Compared (2026)",
+  seoTitle: "Apple Dictation Alternative — Oravo vs Mac Dictation",
   heroTitle: "Oravo vs Apple Dictation — Built-In vs Built Different",
   heroDescription:
     "Apple Dictation is convenient but limited. Oravo adds real-time translation, accent optimization, app-aware tone matching, and cross-platform support.",
@@ -564,6 +573,7 @@ export const nottaConfig: ComparisonPageConfig = {
   accentColor: "#6C5CE7",
 
   heroBadgeText: "Oravo vs Notta — Voice Typing vs Meeting Transcription (2026)",
+  seoTitle: "Notta Alternative — Oravo vs Notta Compared (2026)",
   heroTitle: "Oravo vs Notta — Voice Typing in Every App vs Meeting Notes",
   heroDescription:
     "Notta focuses on meeting transcription. Oravo is a system-wide voice keyboard that works in any app — with translation, formatting, and accent support built in.",
@@ -648,6 +658,7 @@ export const speechnotesConfig: ComparisonPageConfig = {
   accentColor: "#FF6B35",
 
   heroBadgeText: "Oravo vs Speechnotes — AI Voice Typing Compared (2026)",
+  seoTitle: "Speechnotes Alternative — Oravo vs Speechnotes (2026)",
   heroTitle: "Oravo vs Speechnotes — Simple Web Tool vs System-Wide Voice Keyboard",
   heroDescription:
     "Speechnotes is a free browser-based dictation tool. Oravo works system-wide in any app with real-time translation, auto formatting, and accent support.",

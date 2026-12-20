@@ -80,6 +80,94 @@ type AppSeed = {
   extraKeywords?: string[];
 };
 
+// Search-led titles (the layout template appends " | Oravo"), one per page,
+// written from the queries each app's page is searched with. H1 defaults
+// to the part before the dash.
+const SEO_TITLES: Record<string, string> = {
+  "asana": "Voice Typing in Asana — Dictate Tasks & Comments",
+  "trello": "Voice Typing in Trello — Dictate Cards & Comments",
+  "monday": "Voice Typing in Monday.com — Dictate Updates",
+  "clickup": "Voice Typing in ClickUp — Dictate Tasks & Docs",
+  "jira": "Voice Typing in Jira — Dictate Tickets & Comments",
+  "linear": "Voice Typing in Linear — Dictate Issues by Voice",
+  "airtable": "Voice Typing in Airtable — Dictate Records & Notes",
+  "outlook": "Dictate Emails in Outlook — AI Voice Typing",
+  "whatsapp": "Voice Typing in WhatsApp Web — Dictate Messages",
+  "telegram": "Voice Typing in Telegram — Speech to Text Messages",
+  "signal": "Voice Typing in Signal Desktop — Dictate Messages",
+  "instagram": "Voice to Text for Instagram — Dictate Captions & DMs",
+  "messenger": "Voice Typing in Messenger — Dictate Messages",
+  "linkedin": "Voice Typing in LinkedIn — Dictate Posts & Messages",
+  "imessage": "Dictate iMessages on Mac — AI Voice Typing",
+  "obsidian": "Voice to Text in Obsidian — Dictate Notes",
+  "evernote": "Voice Typing in Evernote — Dictate Notes by Voice",
+  "apple-notes": "Dictate in Apple Notes on Mac — AI Voice Typing",
+  "medium": "Dictate Medium Articles — AI Voice Typing",
+  "wordpress": "Voice Typing in WordPress — Dictate Blog Posts",
+  "substack": "Dictate Substack Posts — AI Voice Typing",
+  "ghost": "Voice Typing in Ghost — Dictate Posts & Newsletters",
+  "claude": "Voice Input for Claude — Speak Your Prompts",
+  "perplexity": "Voice Input for Perplexity — Speak Your Questions",
+  "v0": "Voice Prompts for v0 — Dictate UI Ideas",
+  "bolt": "Voice Prompts for Bolt.new — Dictate App Ideas",
+  "lovable": "Voice Prompts for Lovable — Dictate App Ideas",
+  "vscode": "Voice Dictation in VS Code — Speech to Text for Devs",
+  "github": "Voice Typing in GitHub — Dictate PRs & Issues",
+  "stackoverflow": "Voice Typing for Stack Overflow — Dictate Answers",
+  "warp": "Voice Typing in Warp — Dictate AI Prompts",
+  "replit": "Voice Typing in Replit — Dictate Prompts & Comments",
+  "figma": "Voice Typing in Figma — Dictate Comments & Copy",
+  "canva": "Voice Typing in Canva — Dictate Text & Captions",
+  "chrome": "Voice Typing in Chrome — Dictate on Any Website",
+  "arc": "Voice Typing in Arc Browser — Dictate Anywhere",
+  "salesforce": "Voice to Text for Salesforce — Dictate CRM Notes",
+  "hubspot": "Voice Typing in HubSpot — Dictate Notes & Emails",
+  "zendesk": "Voice Typing in Zendesk — Dictate Ticket Replies",
+  "intercom": "Voice Typing in Intercom — Dictate Support Replies",
+  "slack": "Voice Typing in Slack — Dictate Messages & Replies",
+  "gmail": "Dictate Emails in Gmail — AI Voice Typing",
+  "discord": "Voice to Text in Discord — Dictate Messages",
+  "notion": "Voice Typing in Notion — Dictate Notes & Docs",
+  "teams": "Voice Typing in Microsoft Teams — Dictate Messages",
+  "google-docs": "Google Docs Voice Typing, Upgraded — AI Dictation",
+  "chatgpt": "ChatGPT Voice Keyboard — Speak Longer, Better Prompts",
+  "cursor": "Voice Coding in Cursor — Dictate AI Prompts",
+  "technical-documentation": "Dictation for Technical Docs — AI Voice Typing",
+};
+
+const H1_OVERRIDES: Record<string, string> = {
+  "google-docs": "Google Docs Voice Typing in Any Browser",
+  "chatgpt": "Voice Keyboard for ChatGPT",
+  "technical-documentation": "Dictation for Technical Documentation",
+};
+
+// Mac-only apps: don't promise Windows or Android.
+const MAC_ONLY = new Set(["imessage", "apple-notes"]);
+
+function seoDescription(appName: string, category: CopyCategory, slug: string): string {
+  const close = MAC_ONLY.has(slug) ? "Free to start on Mac." : "Free to start.";
+  switch (category) {
+    case "communication":
+      return `Dictate messages in ${appName} instead of typing. Press a hotkey, speak naturally in any accent or language, and Oravo types clean, punctuated English. ${close}`;
+    case "productivity":
+      return `Dictate tasks, updates and comments in ${appName}. Speak naturally and Oravo types clear, well-formatted text with punctuation, in any accent or language. ${close}`;
+    case "developer":
+      return `Dictate prompts, PR descriptions, issues and docs in ${appName}. Oravo spells technical terms, adds punctuation and works with any accent. ${close}`;
+    case "ai":
+      return `Speak your prompts to ${appName} instead of typing them. Give more context in less time while Oravo types clean, punctuated text in any accent or language. ${close}`;
+    case "writing":
+      return `Dictate notes, drafts and articles in ${appName}. Speak naturally and Oravo writes clean, punctuated paragraphs without the filler words, in any accent. ${close}`;
+    case "design":
+      return `Dictate comments, feedback and copy in ${appName}. Speak naturally and Oravo types clear, punctuated text without leaving your canvas, in any accent. ${close}`;
+    case "browser":
+      return `Voice typing on any website in ${appName}: email, forms, docs and chat. Press a hotkey, speak in any accent, and Oravo types clean, punctuated text. ${close}`;
+    case "crm":
+      return `Dictate call notes, activities and follow-up emails in ${appName}. Oravo types clean, structured text in any accent, so your CRM stays up to date. ${close}`;
+    case "support":
+      return `Dictate ticket replies in ${appName}. Speak naturally and Oravo types clear, polite, punctuated responses in any accent, so you close tickets faster. ${close}`;
+  }
+}
+
 function titleCaseApp(appName: string) {
   return appName;
 }
@@ -150,9 +238,9 @@ function baseKeywords(appName: string, category: CopyCategory): string[] {
 
 export function buildUseCaseMetadata(page: UseCasePageConfig): Metadata {
   const canonical = `https://oravo.ai${page.route}`;
-  // Keep title format consistent with existing Slack/Gmail pages.
-  const title = `${page.heroTitle}: ${page.appName} Voice Typing 4x Faster | Oravo AI`;
-  const description = page.heroDescription;
+  const slug = page.route.replace("/voice-keyboard-for-", "");
+  const title = SEO_TITLES[slug] ?? `Voice Typing in ${page.appName} — AI Dictation`;
+  const description = seoDescription(page.appName, page.category as CopyCategory, slug);
   const keywords = Array.from(new Set(pageKeywords(page)));
   return {
     title,
@@ -237,7 +325,7 @@ function makeConfig(seed: AppSeed): UseCasePageConfig {
         "Send clearer messages faster—without breaking your flow.",
       features: [
         {
-          title: "Dictate messages 4x faster",
+          title: "Dictate messages 3x faster",
           description:
             "Speak complete messages and replies. Oravo turns speech into clean text instantly.",
         },
@@ -543,7 +631,7 @@ function makeConfig(seed: AppSeed): UseCasePageConfig {
       ],
       ctaTitle: `Write Better Dev Notes in ${appName}`,
       ctaDescription:
-        "Turn thoughts into clear technical writing—4x faster than typing.",
+        "Turn thoughts into clear technical writing—3x faster than typing.",
     },
     ai: {
       featuresTitle: `Voice Input for ${appName}`,
@@ -654,7 +742,7 @@ function makeConfig(seed: AppSeed): UseCasePageConfig {
         "Capture notes and write content at thinking speed.",
       features: [
         {
-          title: "Write drafts 4x faster",
+          title: "Write drafts 3x faster",
           description:
             "Get the first draft down quickly—then refine with edits.",
         },
@@ -750,7 +838,7 @@ function makeConfig(seed: AppSeed): UseCasePageConfig {
       ],
       ctaTitle: `Write Faster with ${appName}`,
       ctaDescription:
-        "Turn your voice into clean writing—4x faster than typing.",
+        "Turn your voice into clean writing—3x faster than typing.",
     },
     design: {
       featuresTitle: `Voice Typing for ${appName}`,
@@ -1176,18 +1264,21 @@ function makeConfig(seed: AppSeed): UseCasePageConfig {
     brandIcon: toIconData(seed.brandIcon),
     category: seed.category,
 
-    heroBadgeText: `${appName} Integration`,
-    heroTitle: `Voice Keyboard for ${appName}`,
+    heroBadgeText: `Voice keyboard for ${appName}`,
+    heroTitle: (() => {
+      const slug = seed.route.replace("/voice-keyboard-for-", "");
+      return H1_OVERRIDES[slug] ?? (SEO_TITLES[slug] ?? `Voice Typing in ${appName}`).split(" — ")[0];
+    })(),
     heroDescription:
       seed.category === "ai"
         ? `Speak richer prompts to ${appName} at speaking speed. More context means better AI output—without typing fatigue.`
         : seed.category === "developer"
-          ? `Dictate technical writing in ${appName} 4x faster than typing. Great for PRs, issues, docs, and developer collaboration.`
+          ? `Dictate technical writing in ${appName} 3x faster than typing. Great for PRs, issues, docs, and developer collaboration.`
           : seed.category === "crm"
             ? `Update ${appName} records faster with Oravo voice typing. Dictate notes, activities, and outreach with clean formatting.`
             : seed.category === "support"
               ? `Resolve tickets faster in ${appName} with Oravo voice typing. Dictate replies with clean punctuation and structure.`
-              : `Use Oravo voice typing in ${appName} to write 4x faster than typing—with automatic punctuation and formatting.`,
+              : `Use Oravo voice typing in ${appName} to write 3x faster than typing—with automatic punctuation and formatting.`,
 
     featuresTitle: copy.featuresTitle,
     featuresDescription: copy.featuresDescription,

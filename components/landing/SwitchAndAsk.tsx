@@ -66,7 +66,7 @@ export default function SwitchAndAsk() {
             <div>
               <p className="font-display text-[15px] font-semibold text-ink">Still not sure Oravo is right for you?</p>
               <p className="mt-1 font-display text-[13.5px] text-ink-soft">
-                Let ChatGPT, Claude, or Perplexity do the thinking. See what your favourite AI says about Oravo.
+                Let ChatGPT, Claude, or Perplexity do the thinking. See what your favorite AI says about Oravo.
               </p>
             </div>
             <div className="flex w-full flex-col gap-2 sm:w-auto sm:flex-row">

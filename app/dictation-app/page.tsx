@@ -15,9 +15,9 @@ import { SHELL } from "@/components/product-pages/shell";
 import { faqJsonLd, type FaqItem } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Best Dictation App 2024 | AI Voice to Text for Mac & Windows",
+  title: "Dictation App for Mac, Windows & Android (2026)",
   description:
-    "Best dictation app with AI accuracy. Understands every accent. Real-time translation. Works in all apps. 4x faster. Try free.",
+    "Looking for a dictation app that actually gets you? Oravo turns speech into polished text in any app, with automatic punctuation, grammar fixes and support for any accent. Try it free.",
   keywords: [
     "best dictation app",
     "dictation app",
@@ -36,15 +36,15 @@ export const metadata: Metadata = {
     "speech dictation app",
   ],
   openGraph: {
-    title: "Best Dictation App 2024 | AI Voice to Text",
-    description: "Best dictation app with AI accuracy. Understands every accent. 4x faster than typing.",
+    title: "Dictation App for Mac, Windows & Android (2026)",
+    description: "Looking for a dictation app that actually gets you? Oravo turns speech into polished text in any app, with automatic punctuation, grammar fixes and support for any accent. Try it free.",
     url: "https://oravo.ai/dictation-app",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Dictation App 2024 | Oravo",
-    description: "Best dictation app with AI accuracy. Understands every accent.",
+    title: "Dictation App for Mac, Windows & Android (2026)",
+    description: "Looking for a dictation app that actually gets you? Oravo turns speech into polished text in any app, with automatic punctuation, grammar fixes and support for any accent. Try it free.",
   },
   alternates: {
     canonical: "https://oravo.ai/dictation-app",
@@ -107,7 +107,7 @@ export default function DictationAppPage() {
         eyebrow="Best dictation app"
         eyebrowIcon={<Mic aria-hidden="true" className="h-3.5 w-3.5 text-brand" />}
         title="Best Dictation App"
-        description="AI-powered accuracy that understands every accent. Type 4x faster with your voice, in every app on your Mac or PC."
+        description="AI-powered accuracy that understands every accent. Type 3x faster with your voice, in every app on your Mac or PC."
         primary={{ label: "Download free", href: "/download" }}
         secondary={{ label: "Watch demo", href: "/how-to-use" }}
         note="Free to try · Mac, Windows and Android · 60+ languages"
@@ -251,7 +251,7 @@ export default function DictationAppPage() {
         from="var(--o-canvas)"
         eyebrow="Free to try"
         title="Try the Best Dictation App"
-        description="Type 4x faster with Oravo. Free to try, no credit card required."
+        description="Type 3x faster with Oravo. Free to try, no credit card required."
         primary={{ label: "Download free", href: "/download" }}
         footnote={["Free tier available", "Mac & Windows", "No card required"]}
       />

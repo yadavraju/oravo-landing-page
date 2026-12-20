@@ -7,7 +7,7 @@ import { Parallax } from "@/components/landing/Parallax";
 import { Reveal, RevealWords } from "@/components/landing/Reveal";
 
 export const metadata: Metadata = {
-  title: "Page Not Found | Oravo",
+  title: "Page Not Found",
   description: "The page you're looking for doesn't exist. Explore Oravo's AI voice typing and dictation features instead.",
   robots: { index: false, follow: true },
   openGraph: {

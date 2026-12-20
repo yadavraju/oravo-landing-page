@@ -6,5 +6,5 @@ export const size = ogSize;
 export const contentType = ogContentType;
 
 export default function Image() {
-  return createOgImage("Voice Typing for Gmail", "Dictate in Gmail 4x faster with AI");
+  return createOgImage("Voice Typing for Gmail", "Dictate in Gmail 3x faster with AI");
 }

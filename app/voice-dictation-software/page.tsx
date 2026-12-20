@@ -12,9 +12,9 @@ import { SHELL } from "@/components/product-pages/shell";
 import { faqJsonLd, type FaqItem } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Voice Dictation Software | Best AI Dictation App 2024",
+  title: "Voice Dictation Software for PC & Mac — AI Dictation",
   description:
-    "Best voice dictation software for professionals. AI-powered with accent support & translation. 4x faster than typing. Free trial.",
+    "AI voice dictation software for Windows and Mac that types into any app. Automatic punctuation, grammar fixes, custom vocabulary and any-accent support. A modern Dragon alternative.",
   keywords: [
     "voice dictation software",
     "dictation software",
@@ -33,15 +33,15 @@ export const metadata: Metadata = {
     "professional voice dictation",
   ],
   openGraph: {
-    title: "Voice Dictation Software | Best AI Dictation App 2024",
-    description: "Best voice dictation software for professionals. AI-powered with accent support. 4x faster.",
+    title: "Voice Dictation Software for PC & Mac — AI Dictation",
+    description: "AI voice dictation software for Windows and Mac that types into any app. Automatic punctuation, grammar fixes, custom vocabulary and any-accent support. A modern Dragon alternative.",
     url: "https://oravo.ai/voice-dictation-software",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Voice Dictation Software | Oravo",
-    description: "Best voice dictation software for professionals. 4x faster than typing.",
+    title: "Voice Dictation Software for PC & Mac — AI Dictation",
+    description: "AI voice dictation software for Windows and Mac that types into any app. Automatic punctuation, grammar fixes, custom vocabulary and any-accent support. A modern Dragon alternative.",
   },
   alternates: {
     canonical: "https://oravo.ai/voice-dictation-software",
@@ -93,7 +93,7 @@ const MADE_FOR = [
 const DRAGON = [
   { label: "Translation", oravo: "Speak 60+ languages, type English", other: "Not included" },
   { label: "Platforms", oravo: "Mac, Windows and Android", other: "Windows-first" },
-  { label: "Pricing", oravo: "Free plan, Pro from $9.99/mo", other: "Paid licence" },
+  { label: "Pricing", oravo: "Free plan, Pro from $9.99/mo", other: "Paid license" },
 ];
 
 const RELATED = [
@@ -114,7 +114,7 @@ export default function VoiceDictationSoftwarePage() {
         eyebrow="Professional dictation"
         eyebrowIcon={<Sparkles aria-hidden="true" className="h-3.5 w-3.5 text-brand" />}
         title="Voice Dictation Software"
-        description="Professional voice dictation software powered by AI. Dictate documents, emails, and notes 4x faster than typing. Perfect for non-native English speakers."
+        description="Professional voice dictation software powered by AI. Dictate documents, emails, and notes 3x faster than typing. Perfect for non-native English speakers."
         primary={{ label: "Try free", href: "/download" }}
         secondary={{ label: "See demo", href: "/how-to-use" }}
         note="Mac & Windows · 60+ languages · Custom vocabulary"
@@ -224,7 +224,7 @@ export default function VoiceDictationSoftwarePage() {
         from="var(--o-canvas)"
         eyebrow="Free trial"
         title="Try Professional Voice Dictation"
-        description="Dictate 4x faster with Oravo. Free to try, no credit card required."
+        description="Dictate 3x faster with Oravo. Free to try, no credit card required."
         primary={{ label: "Download free", href: "/download" }}
         footnote={["Mac & Windows", "Free trial", "No credit card"]}
       />

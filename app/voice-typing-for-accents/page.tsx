@@ -23,9 +23,9 @@ import { buildBreadcrumbJsonLd } from "@/lib/breadcrumbs";
 import { faqJsonLd, type FaqItem } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Voice Typing for Accents | Speech Recognition That Understands You",
+  title: "Speech to Text That Understands Strong Accents",
   description:
-    "Voice typing built for accents. Indian, Chinese, Spanish, French and more: speak naturally and get clean, punctuated English. Built for multilingual speakers.",
+    "Tired of dictation that mishears your accent? Oravo is built for non-native English speakers, from Spanish and Indian to European and Asian accents, and types polished English in any app.",
   keywords: [
     "voice typing accent",
     "voice typing for accents",
@@ -58,15 +58,15 @@ export const metadata: Metadata = {
     "accent friendly dictation app",
   ],
   openGraph: {
-    title: "Voice Typing for Accents | Works with Any Accent",
-    description: "Voice typing built for accents. Indian, Chinese, Spanish and more: speak naturally, get clean English.",
+    title: "Speech to Text That Understands Strong Accents",
+    description: "Tired of dictation that mishears your accent? Oravo is built for non-native English speakers, from Spanish and Indian to European and Asian accents, and types polished English in any app.",
     url: "https://oravo.ai/voice-typing-for-accents",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Voice Typing for Accents | Oravo",
-    description: "Voice typing built for accents and multilingual speakers.",
+    title: "Speech to Text That Understands Strong Accents",
+    description: "Tired of dictation that mishears your accent? Oravo is built for non-native English speakers, from Spanish and Indian to European and Asian accents, and types polished English in any app.",
   },
   alternates: {
     canonical: "https://oravo.ai/voice-typing-for-accents",

@@ -11,7 +11,7 @@ import { useEffect, useRef, useState } from "react";
  */
 
 const ROWS = [
-  { label: "Transcript ready", note: "one hour, speaker-labelled", at: 0 },
+  { label: "Transcript ready", note: "one hour, speaker-labeled", at: 0 },
   { label: "Summary", note: "what happened", at: 0.3 },
   { label: "Decisions, risks, open questions", note: "what changed", at: 0.6 },
   { label: "Action items + evidence", note: "what is next", at: 0.9 },
