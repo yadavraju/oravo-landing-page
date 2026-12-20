@@ -11,9 +11,9 @@ import { buildBreadcrumbJsonLd } from "@/lib/breadcrumbs";
 import { faqJsonLd, type FaqItem } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Voice Typing with Translation | Speak Any Language, Type English",
+  title: "Voice Typing with Translation — Speak Any Language",
   description:
-    "Voice typing with real-time translation. Speak Spanish, Hindi, Chinese—get English text instantly. Perfect for non-native speakers.",
+    "Speak Spanish, French, German, Hindi or 60+ other languages and Oravo types fluent English straight into Gmail, Slack or any app. Real-time voice typing with translation.",
   keywords: [
     "voice typing translation",
     "voice typing with translation",
@@ -46,15 +46,15 @@ export const metadata: Metadata = {
     "ESL voice typing with translation",
   ],
   openGraph: {
-    title: "Voice Typing with Translation | Speak Any Language, Type English",
-    description: "Voice typing with real-time translation. Speak in your language, get English text instantly.",
+    title: "Voice Typing with Translation — Speak Any Language",
+    description: "Speak Spanish, French, German, Hindi or 60+ other languages and Oravo types fluent English straight into Gmail, Slack or any app. Real-time voice typing with translation.",
     url: "https://oravo.ai/voice-typing-with-translation",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Voice Typing with Translation | Oravo",
-    description: "Speak Spanish, Hindi, Chinese—get English text instantly.",
+    title: "Voice Typing with Translation — Speak Any Language",
+    description: "Speak Spanish, French, German, Hindi or 60+ other languages and Oravo types fluent English straight into Gmail, Slack or any app. Real-time voice typing with translation.",
   },
   alternates: {
     canonical: "https://oravo.ai/voice-typing-with-translation",

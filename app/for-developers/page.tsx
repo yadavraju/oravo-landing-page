@@ -11,9 +11,9 @@ import { MarketingShell } from "@/components/landing/MarketingShell";
 import { faqJsonLd } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Dictation for Developers | Code Documentation Voice Typing | Oravo AI",
+  title: "Voice Dictation for Developers — Prompts, PRs & Docs",
   description:
-    "Document code, write specs, and update tickets without leaving your IDE. Technical terminology recognized. Voice typing built for software engineers.",
+    "Dictate AI prompts in Cursor and ChatGPT, PR descriptions, issues and docs at speaking speed. Oravo spells technical terms and works in VS Code, GitHub, Jira and any app.",
   keywords: [
     "dictation for developers",
     "developer voice to text",
@@ -33,15 +33,15 @@ export const metadata: Metadata = {
     "spec writing dictation",
   ],
   openGraph: {
-    title: "Dictation for Developers | Code Documentation Voice Typing | Oravo AI",
-    description: "Document code, write specs, and update tickets without leaving your IDE. Technical terminology recognized.",
+    title: "Voice Dictation for Developers — Prompts, PRs & Docs",
+    description: "Dictate AI prompts in Cursor and ChatGPT, PR descriptions, issues and docs at speaking speed. Oravo spells technical terms and works in VS Code, GitHub, Jira and any app.",
     url: "https://oravo.ai/for-developers",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dictation for Developers | Oravo AI",
-    description: "Document code and write specs without leaving your IDE.",
+    title: "Voice Dictation for Developers — Prompts, PRs & Docs",
+    description: "Dictate AI prompts in Cursor and ChatGPT, PR descriptions, issues and docs at speaking speed. Oravo spells technical terms and works in VS Code, GitHub, Jira and any app.",
   },
   alternates: {
     canonical: "https://oravo.ai/for-developers",

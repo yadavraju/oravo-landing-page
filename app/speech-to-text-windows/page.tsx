@@ -23,9 +23,9 @@ import { buildBreadcrumbJsonLd } from "@/lib/breadcrumbs";
 import { faqJsonLd, type FaqItem } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Speech to Text for Windows | Best Voice Typing App for PC",
+  title: "Speech to Text for Windows — AI Dictation App for PC",
   description:
-    "Best speech to text app for Windows 10/11. Voice typing with accent support. Works in all apps. 4x faster than typing. Try free.",
+    "Speech to text for Windows that works in every app. Press a hotkey, talk, and Oravo types polished, punctuated text in Outlook, Teams, Word, Chrome and more. Free to start.",
   keywords: [
     "speech to text windows",
     "speech to text for windows",
@@ -44,16 +44,16 @@ export const metadata: Metadata = {
     "windows transcription app",
   ],
   openGraph: {
-    title: "Speech to Text for Windows | Best Voice Typing App for PC",
+    title: "Speech to Text for Windows — AI Dictation App for PC",
     description:
-      "Best speech to text app for Windows. Voice typing with accent support. Works in all apps. 4x faster.",
+      "Speech to text for Windows that works in every app. Press a hotkey, talk, and Oravo types polished, punctuated text in Outlook, Teams, Word, Chrome and more. Free to start.",
     url: "https://oravo.ai/speech-to-text-windows",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Speech to Text for Windows | Oravo",
-    description: "Best speech to text app for Windows. Works in all apps. 4x faster than typing.",
+    title: "Speech to Text for Windows — AI Dictation App for PC",
+    description: "Speech to text for Windows that works in every app. Press a hotkey, talk, and Oravo types polished, punctuated text in Outlook, Teams, Word, Chrome and more. Free to start.",
   },
   alternates: {
     canonical: "https://oravo.ai/speech-to-text-windows",
@@ -141,7 +141,7 @@ export default function SpeechToTextWindowsPage() {
         eyebrow="For Windows"
         eyebrowIcon={<WindowsLogo className="h-3.5 w-3.5 text-ink" />}
         lines={[{ text: "Speech to Text" }, { text: "for Windows", accent: true }]}
-        description="The best speech to text app for Windows 10 and 11. AI-powered accuracy that works in every app. Type 4x faster with your voice."
+        description="The best speech to text app for Windows 10 and 11. AI-powered accuracy that works in every app. Type 3x faster with your voice."
         primary={{ label: "Download for Windows", href: "/download" }}
         secondary={{ label: "See How It Works", href: "/how-to-use" }}
         ticks={["Windows 10 & 11", "Works in all apps", "Free to try"]}
@@ -213,7 +213,7 @@ export default function SpeechToTextWindowsPage() {
 
       <ClosingBand
         title="Try the Best Speech to Text for Windows"
-        description="Type 4x faster with your voice in every Windows app. Free to try, no credit card required."
+        description="Type 3x faster with your voice in every Windows app. Free to try, no credit card required."
         primary={{ label: "Download for Windows", href: "/download" }}
         doodle="windows"
         footnote={["Windows 10 & 11", "Works in all apps", "Free trial"]}

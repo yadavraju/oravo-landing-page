@@ -14,7 +14,7 @@ const DESCRIPTION =
   "22 free voice, writing and PDF tools from Oravo: speech to text, online dictation, AI meeting summarizer, grammar checker, paraphrasing tool, typing speed test, word counter, PDF to Word and more. No sign-up.";
 
 export const metadata: Metadata = {
-  title: "Free AI Tools — Speech to Text, Grammar Checker, PDF to Word & More",
+  title: "Free Online Tools — Speech to Text, Audio to Text & More",
   description: DESCRIPTION,
   keywords: [
     "free ai tools",
@@ -46,7 +46,7 @@ const IN_APP = [
   "Dictate straight into whatever you are typing in, on Mac, Windows, Android and iPhone",
   "Our best models: accent-aware, context-aware, 100+ languages",
   "Fillers removed and punctuation added as you speak",
-  "Notetaker summarises every meeting, with no limit",
+  "Notetaker summarizes every meeting, with no limit",
   "Studio transcribes long audio and video offline, to text or SRT",
   "Read any text aloud with natural AI voices",
 ];
@@ -82,15 +82,15 @@ export default function ToolsPage() {
           </Reveal>
           <h1 className="display-1 mt-3 text-ink">
             <span className="block">
-              <RevealWords text="Free voice tools," />
-            </span>
+              <RevealWords text="Free voice & writing tools," />
+            </span>{" "}
             <span className="block text-accent">
               <RevealWords text="right in your browser." delay={0.15} />
             </span>
           </h1>
           <Reveal delay={0.12}>
             <p className="subtitle mx-auto mt-4 max-w-lg text-balance">
-              Transcribe, dictate, summarise, fix your grammar and convert PDFs. Everything here is free and needs no account. When you want it in every app, get Oravo.
+              Transcribe, dictate, summarize, fix your grammar and convert PDFs. Everything here is free and needs no account. When you want it in every app, get Oravo.
             </p>
           </Reveal>
         </div>

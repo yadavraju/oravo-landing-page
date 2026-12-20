@@ -67,6 +67,8 @@ export type Tool = {
   badge?: "New" | "1 free try";
   seoTitle: string;
   seoDescription: string;
+  /** Keyword line at the top of the h1 (defaults to "Free {name}"): the exact phrase people search. */
+  h1Label?: string;
   /** Hero headline, two blocks on their own lines. */
   headline: [string, string];
   lede: string;
@@ -84,7 +86,7 @@ export type Tool = {
 export const TOOL_CATEGORIES: { id: ToolCategory; title: string; lede: string }[] = [
   { id: "transcribe", title: "Speech to text", lede: "Record or open a file, and get words you can edit" },
   { id: "write", title: "Write with your voice", lede: "Turn rambling speech into text you would actually send" },
-  { id: "text", title: "Writing tools", lede: "Count, check, rewrite and summarise any text" },
+  { id: "text", title: "Writing tools", lede: "Count, check, rewrite and summarize any text" },
   { id: "audio", title: "Record and clean up audio", lede: "Record, then tidy a recording before you share or transcribe it" },
   { id: "voice", title: "Speaking and typing tests", lede: "Check your mic, your pace and your habits" },
   { id: "documents", title: "PDF and documents", lede: "Get the text out of a PDF, privately" },
@@ -111,9 +113,10 @@ export const TOOLS: Tool[] = [
     category: "transcribe",
     engine: "lite-ai",
     icon: Mic,
-    seoTitle: "Free Speech to Text Online — No Sign-up",
+    seoTitle: "Free Speech to Text Online — Talk to Text, No Sign-Up",
     seoDescription:
-      "Record your voice in the browser and get an instant transcript in 50+ languages. Free, no account, no download. Copy or save the text as TXT.",
+      "Free speech to text online: talk and get an instant transcript in your browser, in 50+ languages. No account, no download. Copy the text or save it as a TXT file.",
+    h1Label: "Free speech to text online",
     headline: ["Speak for a minute.", "Read it back as text."],
     lede: "Press record, talk, and stop. The transcript appears in seconds, ready to copy or download.",
     keywords: ["speech to text", "free speech to text online", "voice to text online", "dictation online", "transcribe voice", "speech recognition online", "talk to text", "speech to text in hindi", "free speech to text without sign up", "convert speech to text online free", "speech to text for students", "voice to text for long recordings"],
@@ -139,21 +142,22 @@ export const TOOLS: Tool[] = [
     engine: "lite-ai",
     icon: NotebookPen,
     badge: "1 free try",
-    seoTitle: "Free AI Meeting Summarizer — Summary, Decisions & Action Items",
+    seoTitle: "Free AI Meeting Summarizer — Notes & Action Items",
     seoDescription:
-      "Paste a meeting transcript or upload a short recording and get a clear summary, key decisions and action items with owners. Try it once free, no sign-up.",
+      "Paste a meeting transcript or upload a short recording and get a clear summary, key decisions and action items with owners. Free AI meeting summarizer, no sign-up.",
+    h1Label: "Free AI meeting summarizer",
     headline: ["One meeting in.", "Notes, decisions and next steps out."],
     lede: "Paste a transcript or add a recording. You get a summary, what was decided, and who does what next.",
     keywords: ["ai meeting summarizer", "meeting summary generator", "meeting notes ai", "summarize meeting transcript", "zoom meeting summary", "action items from meeting", "free meeting minutes generator", "summarize zoom transcript", "google meet summary generator", "teams meeting notes ai free", "ai meeting minutes from transcript", "meeting summary with action items"],
     steps: [
       "Paste the meeting transcript, or record or upload a short recording.",
-      "Press Summarise my meeting and wait a few seconds.",
+      "Press Summarize my meeting and wait a few seconds.",
       "Copy the summary, decisions and action items as Markdown, or save them as a file.",
     ],
     limits: ["One free summary per person", "Recordings up to 4 MB, transcripts up to 24,000 characters", "Runs on a lighter, lower-cost model"],
-    inApp: ["Oravo Notetaker summarises every meeting, with no limit", "Joins Zoom, Meet and Teams, or records in person", "Searchable notes you can ask questions of"],
+    inApp: ["Oravo Notetaker summarizes every meeting, with no limit", "Joins Zoom, Meet and Teams, or records in person", "Searchable notes you can ask questions of"],
     faq: [
-      { question: "Why only one free try?", answer: "Summarising a whole meeting costs far more than a sentence of dictation, so the free version gives everyone one go. Oravo Notetaker in the app summarises every meeting you have." },
+      { question: "Why only one free try?", answer: "Summarizing a whole meeting costs far more than a sentence of dictation, so the free version gives everyone one go. Oravo Notetaker in the app summarizes every meeting you have." },
       { question: "What can I give it?", answer: "Paste a transcript from Zoom, Google Meet, Teams or any notetaker, or upload or record a short audio clip (up to 4 MB, about four minutes of MP3)." },
       LITE_FAQ,
       PRIVACY_FAQ,
@@ -167,9 +171,10 @@ export const TOOLS: Tool[] = [
     engine: "lite-ai",
     icon: WandSparkles,
     badge: "New",
-    seoTitle: "Free AI Transcript Cleaner — Remove Filler Words & Fix Grammar",
+    seoTitle: "AI Transcript Cleaner — Remove Filler Words Free",
     seoDescription:
-      "Clean up a transcript or a voice note in one click: remove um, uh and like, fix punctuation and grammar, and keep your meaning. Free, no sign-up.",
+      "Clean up a transcript in one click: remove um, uh and like, fix punctuation and grammar, and keep exactly what was said. Free AI transcript cleaner, no sign-up.",
+    h1Label: "Free AI transcript cleaner",
     headline: ["Say it the way you think.", "Read it the way you'd write it."],
     lede: "Paste a transcript or record a thought. The cleaner removes fillers and false starts and fixes the punctuation, without changing what you meant.",
     keywords: ["transcript cleaner", "remove filler words", "clean up transcript", "fix transcript grammar", "ai text cleanup", "voice note to text cleanup", "um remover", "remove um and uh from transcript", "clean up zoom transcript", "edit transcript automatically", "turn voice note into text message", "transcript to clean text"],
@@ -195,9 +200,10 @@ export const TOOLS: Tool[] = [
     engine: "lite-ai",
     icon: Mail,
     badge: "New",
-    seoTitle: "Free Voice to Email Writer — Dictate an Email with AI",
+    seoTitle: "Voice to Email — Say a Few Words, AI Writes the Email",
     seoDescription:
-      "Speak or paste what you want to say and get a clear, friendly email with a subject line. Free AI email writer, no sign-up.",
+      "Say a few words or ramble a voice note, and AI writes a clear, polished email with a subject line. Copy it into Gmail or Outlook. Free voice-to-email writer, no sign-up.",
+    h1Label: "Free voice to email writer",
     headline: ["Talk it through.", "Send a proper email."],
     lede: "Record what you want to say, however it comes out. You get a tidy email with a subject line, ready to paste into Gmail or Outlook.",
     keywords: ["voice to email", "dictate email", "ai email writer", "speak an email", "email from voice note", "voice email generator", "dictate an email with ai", "turn voice note into email", "write email by speaking", "voice email writer free", "ai email from voice memo"],
@@ -209,7 +215,9 @@ export const TOOLS: Tool[] = [
     limits: ["Up to 60 seconds of speech or 4,000 characters", "30 AI runs a day", "Runs on a lighter, lower-cost model"],
     inApp: ["Dictate straight into Gmail, Outlook or any reply box", "Matches the tone of the thread you are in", "No copying and pasting"],
     faq: [
+      { question: "How does voice to email work?", answer: "Record up to 60 seconds of what you want to say, even just a few words like “tell Sam the demo moved to Friday”, or paste a rough note. The AI writes a complete, polite email with a subject line that you can edit and copy." },
       { question: "Does it send the email for me?", answer: "No. It writes the email; you copy it into your mail app and send it yourself. The Oravo app types directly into Gmail and Outlook." },
+      { question: "Can I dictate an email directly in Gmail or Outlook?", answer: "Yes, with the Oravo app for Mac, Windows and Android. Press a hotkey in any reply box, speak, and Oravo types a polished email in place, matching the tone of the thread." },
       LITE_FAQ,
       PRIVACY_FAQ,
     ],
@@ -221,9 +229,10 @@ export const TOOLS: Tool[] = [
     category: "transcribe",
     engine: "lite-ai",
     icon: FileAudio,
-    seoTitle: "Free Audio to Text Converter — Transcribe MP3, M4A, WAV",
+    seoTitle: "Audio to Text Free — Transcribe MP3, WAV & M4A Online",
     seoDescription:
-      "Upload an MP3, M4A, WAV, WebM or MP4 and get a transcript in seconds. Export TXT, SRT or VTT. Free, no account needed.",
+      "Free audio to text converter: upload an MP3, WAV, M4A or MP4 file and get a transcript in seconds. Export TXT, SRT or VTT. No account, no sign-up.",
+    h1Label: "Free audio to text converter",
     headline: ["Drop in a recording.", "Take away the transcript."],
     lede: "Open a voice memo, a podcast clip or a video. You get the full text plus timed cues, ready to copy or download.",
     keywords: ["audio to text", "mp3 to text", "convert audio to text free", "transcribe audio file", "m4a to text", "video to text", "audio transcription online", "transcribe mp3 to text free", "convert voice memo to text", "whatsapp audio to text", "transcribe podcast to text", "video to text converter free"],
@@ -237,6 +246,8 @@ export const TOOLS: Tool[] = [
     faq: [
       { question: "Which file types work?", answer: "MP3, M4A, MP4, WAV, WebM, OGG and FLAC. Video files work too, as long as they are under 4 MB." },
       { question: "My file is bigger than 4 MB. What can I do?", answer: "Trim it or export it as a lower-bitrate MP3, or use Studio in the Oravo app, which transcribes long recordings on your own machine." },
+      { question: "How do I convert a WAV file to text for free?", answer: "Drop the WAV file into the box above (under 4 MB, about 25 seconds of uncompressed WAV) and press Transcribe. For longer WAV recordings, convert to MP3 first; a 4 MB MP3 holds about four minutes of speech." },
+      { question: "Is this audio to text converter really free?", answer: "Yes. You get 8 transcriptions a day with no account and no watermark. You can copy the transcript or download it as TXT, SRT or VTT." },
       LITE_FAQ,
       PRIVACY_FAQ,
     ],
@@ -248,9 +259,10 @@ export const TOOLS: Tool[] = [
     category: "transcribe",
     engine: "lite-ai",
     icon: Captions,
-    seoTitle: "Free Subtitle Generator — Make SRT & VTT Captions Online",
+    seoTitle: "Free AI Subtitle Generator — Auto SRT & VTT Captions",
     seoDescription:
-      "Upload a short video or audio file and get timed subtitles. Edit each cue, then download SRT or VTT. Free, no watermark, no sign-up.",
+      "Automatically generate subtitles for a video, free and online. Upload an MP4 or audio file, edit each timed caption, then download SRT or VTT. No watermark, no sign-up.",
+    h1Label: "Free automatic subtitle generator",
     headline: ["Captions for your clip,", "timed and editable."],
     lede: "Add a short video or audio file. Each line comes back with its timing; fix any word, then download SRT or VTT.",
     keywords: ["subtitle generator", "srt generator", "auto caption generator", "vtt subtitle maker", "free subtitle generator online", "generate captions from video", "srt file creator", "generate srt from video free", "auto subtitles for youtube", "create captions for tiktok", "free srt subtitle maker online", "vtt caption generator"],
@@ -276,9 +288,10 @@ export const TOOLS: Tool[] = [
     engine: "browser",
     icon: Scissors,
     badge: "New",
-    seoTitle: "Free Audio Silence Remover — Cut Pauses from Recordings Online",
+    seoTitle: "Audio Silence & Pause Remover — Free Online Tool",
     seoDescription:
-      "Remove long silences and dead air from voice recordings, podcasts and voice notes. Set the threshold, preview the result and download a WAV. Free, nothing uploaded.",
+      "Remove silence and long pauses from audio, free and online. Cut dead air from voice recordings, podcasts and voice notes, preview it, and download a WAV. Nothing uploaded.",
+    h1Label: "Free audio silence & pause remover",
     headline: ["Cut the dead air.", "Keep every word."],
     lede: "Open a voice note, a podcast take or a lecture. Long pauses are shortened to a natural beat, so it plays tighter without sounding chopped.",
     keywords: ["remove silence from audio", "audio silence remover", "cut pauses from audio", "remove dead air", "trim silence online", "podcast silence remover", "shorten pauses in recording", "remove long pauses from podcast", "cut silence from voice recording", "remove dead air from audio free", "shorten pauses in voice memo", "automatic silence remover online"],
@@ -291,7 +304,7 @@ export const TOOLS: Tool[] = [
     inApp: ["Dictate without worrying about pauses: only finished text lands", "Thinking time never reaches the page", "Works in every app you type in"],
     faq: [
       { question: "Will it cut words?", answer: "It only shortens stretches quieter than the threshold that last longer than the minimum pause, and leaves a short beat in each one. If quiet words get clipped, lower the threshold." },
-      { question: "Why export WAV and not MP3?", answer: "WAV is lossless and every browser can write it without uploading anything. Convert it to MP3 afterwards if you need a smaller file." },
+      { question: "Why export WAV and not MP3?", answer: "WAV is lossless and every browser can write it without uploading anything. Convert it to MP3 afterward if you need a smaller file." },
       { question: "Is my audio uploaded?", answer: "No. The file is decoded and edited in this tab, and the result never leaves your device." },
     ],
   },
@@ -303,9 +316,10 @@ export const TOOLS: Tool[] = [
     engine: "browser",
     icon: AudioWaveform,
     badge: "New",
-    seoTitle: "Free Audio Noise Remover — Reduce Background Noise Online",
+    seoTitle: "Remove Background Noise from Audio — Free Online",
     seoDescription:
-      "Remove background hum, hiss, fan and traffic noise from voice recordings in your browser. Compare the original and cleaned audio, then download a WAV. Free, nothing uploaded.",
+      "Free audio noise remover: reduce background noise, hum, hiss, fan and traffic sounds in voice recordings in your browser. Compare before and after, then download a WAV.",
+    h1Label: "Free audio noise remover",
     headline: ["Turn down the room.", "Keep the voice."],
     lede: "Open a recording with a fan, hum or hiss behind it. The tool learns the noise from the quiet moments and turns it down everywhere else.",
     keywords: ["audio noise remover", "remove background noise from audio", "noise reduction online", "remove hiss from audio", "remove hum from audio", "clean up audio online free", "denoise voice recording", "remove fan noise from audio", "remove background noise from voice recording free", "reduce hiss in recording", "clean up podcast audio online", "remove hum from microphone recording"],
@@ -331,7 +345,8 @@ export const TOOLS: Tool[] = [
     icon: AudioLines,
     seoTitle: "Filler Word Counter — Count Um, Uh, Like & You Know",
     seoDescription:
-      "Paste a transcript or speech and count every filler word: um, uh, like, you know, basically. See your rate per 100 words and each match highlighted. Free.",
+      "Paste a transcript or speech and count every filler word: um, uh, like, you know, basically. See your rate per 100 words with each one highlighted. Free, no sign-up.",
+    h1Label: "Free filler word counter",
     headline: ["How many ums", "made it into that talk?"],
     lede: "Paste a transcript. Every filler is counted, highlighted in place, and given as a rate per 100 words.",
     keywords: ["filler word counter", "um counter", "count filler words", "filler words in speech", "speech analyzer", "how many times did I say um", "public speaking filler words", "count um in speech", "filler words in presentation", "reduce filler words public speaking", "um and uh counter", "filler word analysis"],
@@ -355,21 +370,26 @@ export const TOOLS: Tool[] = [
     category: "voice",
     engine: "browser",
     icon: Gauge,
-    seoTitle: "Speaking Speed Test — Measure Your Words Per Minute",
+    seoTitle: "Speaking Speed Test — Check Your Words Per Minute",
     seoDescription:
-      "Read a short passage aloud and measure your speaking rate in words per minute. Or calculate WPM from a word count and a duration. Free, in your browser.",
+      "Free speaking speed test: read a short passage aloud and see your talking speed in words per minute (WPM). Compare it with the average of about 150 WPM, or calculate WPM from a word count.",
+    h1Label: "Speaking speed test · words per minute",
     headline: ["How fast", "do you really talk?"],
     lede: "Start the timer, read the passage aloud at your natural pace, and stop. You get your words per minute and what it means.",
-    keywords: ["speaking speed test", "words per minute speaking", "speech rate calculator", "how fast do I talk", "wpm calculator", "speaking pace test", "speech speed", "average speaking speed words per minute", "how many words per minute do I speak", "presentation speaking pace", "speech rate test online", "talking speed test"],
+    keywords: ["speaking speed test", "speech speed test", "talking speed test", "wpm speaking test", "words per minute speaking", "speech rate calculator", "how fast do I talk", "wpm calculator", "speaking pace test", "speech speed", "average speaking speed words per minute", "how many words per minute do I speak", "presentation speaking pace", "speech rate test online", "talking speed test"],
     steps: [
       "Press Start the timer.",
       "Read the passage aloud at your normal pace.",
       "Press I’m done to see your words per minute and what it means.",
     ],
     limits: ["Runs entirely in your browser", "No limit on use"],
-    inApp: ["Speaking is about 3x faster than typing", "Oravo turns that speed into finished text in any app", "Average users save an hour a day"],
+    inApp: ["Speaking is about 3x faster than typing", "Oravo turns that speed into finished text in any app", "Write emails and docs at the speed you talk"],
     faq: [
       { question: "What is a normal speaking speed?", answer: "Conversation runs at about 130 to 160 words per minute. Presentations land around 120 to 150; audiobooks around 150 to 160. Typing averages around 40." },
+      { question: "How do I test my speaking speed?", answer: "Press Start, read the passage aloud at your natural pace, then press I’m done. The test divides the words in the passage by the time you took and shows your words per minute (WPM)." },
+      { question: "Is 180 words per minute too fast?", answer: "For a presentation, usually yes. Above about 170 WPM listeners start to miss details, especially non-native speakers. For conversation or a podcast, 160 to 180 can feel lively. Add short pauses after key points to slow down." },
+      { question: "How do I calculate my words per minute when speaking?", answer: "Count the words you said and divide by the minutes it took. 450 words in 3 minutes is 150 WPM. Use the Calculate tab to enter a word count and a duration, or paste a script into our Speech Time Calculator." },
+      { question: "Is speaking faster than typing?", answer: "Yes, by about three times. Most people speak at 130 to 160 WPM but type at around 40. That gap is why dictation apps like Oravo can save so much writing time." },
       { question: "Does it record me?", answer: "No. The test only times you. Nothing is recorded or uploaded." },
     ],
   },
@@ -380,9 +400,10 @@ export const TOOLS: Tool[] = [
     category: "voice",
     engine: "browser",
     icon: MicVocal,
-    seoTitle: "Online Microphone Test — Check Your Mic in the Browser",
+    seoTitle: "Mic Test Online — Check If Your Microphone Works",
     seoDescription:
-      "Test your microphone online: see a live waveform, check the input level, pick a device and play back a 5-second sample. Free, nothing uploaded.",
+      "Test your mic online: see a live waveform and input level, pick a microphone, and play back a 5-second recording to hear how you sound. Free, nothing uploaded.",
+    h1Label: "Free online mic test",
     headline: ["Is your mic on?", "Find out in five seconds."],
     lede: "Allow the microphone, speak, and watch the meter. Switch devices, record a five-second sample, and hear how you sound.",
     keywords: ["microphone test", "mic test online", "test my mic", "check microphone", "online mic test", "is my microphone working", "mic checker", "test microphone on windows", "test microphone on mac", "test airpods microphone", "headset mic test online", "microphone not working check"],
@@ -407,7 +428,8 @@ export const TOOLS: Tool[] = [
     icon: Volume2,
     seoTitle: "Free Text to Speech Online — Read Text Aloud",
     seoDescription:
-      "Paste text and hear it read aloud with your device's built-in voices. Pick a voice, a language and a speed. Free, no sign-up, nothing uploaded.",
+      "Paste text and hear it read aloud online with natural built-in voices. Pick a voice, language and speed. Free text reader, no sign-up, nothing uploaded.",
+    h1Label: "Free text to speech reader",
     headline: ["Hear your draft", "before anyone else does."],
     lede: "Paste a script, an email or a paragraph. Pick a voice and a speed and listen for what reads awkwardly.",
     keywords: ["text to speech", "free text to speech online", "read text aloud", "tts online", "text reader", "text to voice", "read aloud online", "text to speech free no sign up", "read text aloud online free", "text to speech with natural voices", "listen to text online", "proofread by listening"],
@@ -431,9 +453,10 @@ export const TOOLS: Tool[] = [
     engine: "browser",
     icon: Keyboard,
     badge: "New",
-    seoTitle: "Typing Speed Test — Check Your WPM Free (1-Minute Test)",
+    seoTitle: "Typing Speed Test — Check Your WPM Free (1 Minute)",
     seoDescription:
-      "Take a free typing speed test in 30 seconds, 1 minute or 2 minutes. Get your words per minute (WPM) and accuracy instantly, and compare it with your speaking speed.",
+      "Take a free typing speed test in 30 seconds, 1 minute or 2 minutes. See your words per minute (WPM) and accuracy instantly, then compare it with how fast you speak.",
+    h1Label: "Free typing speed test",
     headline: ["How fast do you type?", "Now compare it with how fast you talk."],
     lede: "Pick a length, start typing, and get your words per minute and accuracy the moment you stop. Most people type about 40 WPM and speak about 150.",
     keywords: [
@@ -472,9 +495,10 @@ export const TOOLS: Tool[] = [
     engine: "browser",
     icon: Hash,
     badge: "New",
-    seoTitle: "Word Counter — Free Word & Character Count Tool Online",
+    seoTitle: "Word Counter — Free Word & Character Count Online",
     seoDescription:
       "Count words, characters (with and without spaces), sentences and paragraphs instantly. See reading time, speaking time, keyword density and limits for X, LinkedIn and meta descriptions.",
+    h1Label: "Free word & character counter",
     headline: ["Every word counted,", "as you write."],
     lede: "Type or paste anything. Words, characters, sentences, reading time and keyword density update live, with limits for social posts and meta descriptions.",
     keywords: [
@@ -513,14 +537,19 @@ export const TOOLS: Tool[] = [
     engine: "browser",
     icon: Timer,
     badge: "New",
-    seoTitle: "Speech Time Calculator — Words to Minutes Converter",
+    seoTitle: "Speech Time Calculator — Words to Minutes",
     seoDescription:
-      "Paste your speech or enter a word count to see how long it takes to say at a slow, average or fast pace. Plus how many words you need for a 1 to 60-minute speech.",
+      "How long is your speech? Paste a script or enter a word count. 600 words takes about 4 minutes and 1,800 words about 12 minutes at an average 150 WPM. Free speaking time calculator.",
+    h1Label: "Speech & speaking time calculator",
     headline: ["How long is your speech?", "Know before you take the stage."],
     lede: "Paste a script or enter a word count. See the speaking time at your pace, and how many words fit a 3, 5 or 10-minute slot.",
     keywords: [
       "speech time calculator",
+      "speaking time calculator",
       "words to minutes",
+      "words to minutes speech",
+      "600 words to minutes",
+      "1800 words speaking time",
       "words per minute speech",
       "how long is my speech",
       "how many words is a 5 minute speech",
@@ -542,6 +571,11 @@ export const TOOLS: Tool[] = [
       { question: "How many words is a 5-minute speech?", answer: "About 750 words at an average pace of 150 words per minute: 600 if you speak slowly, around 850 if you speak fast." },
       { question: "How many words is a 10-minute speech?", answer: "About 1,500 words at an average pace. Allow for pauses, laughter and slides by cutting 10% if timing is strict." },
       { question: "How long does it take to say 1,000 words?", answer: "About 6 minutes 40 seconds at 150 words per minute, a little over 8 minutes at a slow 120 WPM, and just under 6 minutes at a fast 170 WPM." },
+      { question: "How long does it take to say 600 words?", answer: "About 4 minutes at an average 150 words per minute: 5 minutes at a slow 120 WPM, and about 3.5 minutes at a fast 170 WPM." },
+      { question: "How long is a 1,800-word speech?", answer: "About 12 minutes at 150 WPM, 15 minutes at a slow pace, and around 10.5 minutes at a fast pace. A 1,700-word speech takes about 11 to 11.5 minutes at an average pace." },
+      { question: "How many words is a 3-minute speech?", answer: "About 450 words at an average pace (360 slow, 510 fast). A 2-minute speech is about 300 words and a 1-minute speech about 150." },
+      { question: "How many words is a 20-minute speech?", answer: "About 3,000 words at 150 WPM. A 15-minute speech is about 2,250 words and a 30-minute talk about 4,500." },
+      { question: "How do I convert words to minutes?", answer: "Divide the word count by your speaking rate. At 150 words per minute, 900 words ÷ 150 = 6 minutes. This calculator does it for you at a slow, average, fast or custom pace." },
       { question: "What speaking pace should I use?", answer: "Most presenters speak at 130 to 160 words per minute. Measure your own with our Speaking Speed Test, then enter it as a custom pace." },
     ],
   },
@@ -553,9 +587,10 @@ export const TOOLS: Tool[] = [
     engine: "browser",
     icon: Voicemail,
     badge: "New",
-    seoTitle: "Online Voice Recorder — Free, No Download, Save as WAV",
+    seoTitle: "Online Voice Recorder — Free, Record & Save as WAV",
     seoDescription:
-      "Record audio from your microphone in the browser. Pause and resume, keep multiple takes, and download each as WebM, M4A or WAV. Free, no sign-up, nothing uploaded.",
+      "Record your voice online from your microphone. Pause and resume, keep multiple takes, and download each as WAV, M4A or WebM. Free, no download, no sign-up, nothing uploaded.",
+    h1Label: "Free online voice recorder",
     headline: ["Press record.", "Keep every take."],
     lede: "Record a voice memo, an audition, a podcast intro or a quick idea. Pause when you need to, then download each take as audio or WAV.",
     keywords: [
@@ -592,9 +627,10 @@ export const TOOLS: Tool[] = [
     engine: "browser",
     icon: Speech,
     badge: "New",
-    seoTitle: "Free Online Dictation — Voice Typing in Your Browser",
+    seoTitle: "Free Online Dictation — Dictate & Voice Type Online",
     seoDescription:
-      "Dictate text online for free: speak and your words appear live as you talk. Voice commands for punctuation, 20 languages, copy or save as TXT. No sign-up.",
+      "Dictate online free: speak and your words appear live as you talk. Voice typing in your browser with spoken punctuation in 20 languages. Copy or save as TXT, no sign-up.",
+    h1Label: "Free online dictation & voice typing",
     headline: ["Talk, and watch it type.", "Live, in your browser."],
     lede: "Press start and speak. Your words appear as you say them. Say \"comma\", \"period\" or \"new line\" for punctuation, then copy or download the text.",
     keywords: [
@@ -632,9 +668,10 @@ export const TOOLS: Tool[] = [
     engine: "lite-ai",
     icon: SpellCheck,
     badge: "New",
-    seoTitle: "Free AI Grammar Checker — Fix Grammar, Spelling & Punctuation",
+    seoTitle: "Free AI Grammar Checker — Grammar, Spelling & Tone",
     seoDescription:
-      "Check grammar, spelling and punctuation free with AI. Every correction is highlighted so you can see what changed. No sign-up, up to 5,000 characters.",
+      "Check grammar, spelling and punctuation free with AI. Every correction is highlighted so you can see what changed and why. No sign-up, up to 5,000 characters.",
+    h1Label: "Free AI grammar checker",
     headline: ["Fix the mistakes.", "Keep your voice."],
     lede: "Paste an email, essay or post. The checker fixes grammar, spelling and punctuation, changes as little as possible, and highlights every correction.",
     keywords: [
@@ -673,9 +710,10 @@ export const TOOLS: Tool[] = [
     engine: "lite-ai",
     icon: Repeat2,
     badge: "New",
-    seoTitle: "Free Paraphrasing Tool — AI Rewriter for Sentences & Paragraphs",
+    seoTitle: "Free Paraphrasing Tool — AI Rewriter, Casual to Formal",
     seoDescription:
-      "Paraphrase sentences and paragraphs free with AI. Choose standard, formal, casual, shorter or simpler wording. Keeps your meaning, names and numbers. No sign-up.",
+      "Paraphrase sentences and paragraphs free with AI. Make text more formal, casual, shorter or simpler while keeping your meaning, names and numbers. No sign-up.",
+    h1Label: "Free AI paraphrasing tool",
     headline: ["Same meaning.", "Better words."],
     lede: "Paste a sentence or a paragraph and pick a style. You get a rewrite that keeps your meaning, names and numbers, in the tone you need.",
     keywords: [
@@ -714,9 +752,10 @@ export const TOOLS: Tool[] = [
     engine: "lite-ai",
     icon: ListCollapse,
     badge: "New",
-    seoTitle: "Free AI Text Summarizer — Summarize Articles & Paragraphs",
+    seoTitle: "Free AI Text Summarizer — Shorten Articles & Paragraphs",
     seoDescription:
-      "Summarize long text free with AI: articles, reports, essays and emails. Choose a 2-sentence summary, bullet points or a detailed overview. Up to 15,000 characters, no sign-up.",
+      "Summarize and shorten long text free with AI: articles, reports, essays and emails. Get a 2-sentence summary, bullet points or a detailed overview. Up to 15,000 characters.",
+    h1Label: "Free AI text summarizer",
     headline: ["The long version in,", "the point out."],
     lede: "Paste an article, a report or a long email thread. Pick a short summary, bullet points or a detailed overview.",
     keywords: [
@@ -733,16 +772,16 @@ export const TOOLS: Tool[] = [
       "summarize long email",
     ],
     steps: [
-      "Paste the text you want summarised, up to 15,000 characters.",
+      "Paste the text you want summarized, up to 15,000 characters.",
       "Pick short, bullet points or detailed.",
       "Press Summarize, then copy the summary.",
     ],
     limits: ["Up to 15,000 characters a run", "30 AI runs a day", "Runs on a lighter, lower-cost model"],
-    inApp: ["Notetaker summarises every meeting automatically", "Ask questions of your notes later", "Dictate your own summaries into any app"],
+    inApp: ["Notetaker summarizes every meeting automatically", "Ask questions of your notes later", "Dictate your own summaries into any app"],
     faq: [
-      { question: "How long can the text be?", answer: "Up to 15,000 characters, about 2,500 words, per summary. For longer documents, summarise them in parts." },
+      { question: "How long can the text be?", answer: "Up to 15,000 characters, about 2,500 words, per summary. For longer documents, summarize them in parts." },
       { question: "What summary formats are there?", answer: "Short (two or three sentences), bullet points (three to seven key points) and detailed (one to three paragraphs)." },
-      { question: "Can it summarise meetings?", answer: "Yes, if you paste the transcript. For decisions and action items, use our AI Meeting Summarizer, or Oravo Notetaker for every meeting." },
+      { question: "Can it summarize meetings?", answer: "Yes, if you paste the transcript. For decisions and action items, use our AI Meeting Summarizer, or Oravo Notetaker for every meeting." },
       LITE_FAQ,
       PRIVACY_FAQ,
     ],
@@ -757,7 +796,8 @@ export const TOOLS: Tool[] = [
     badge: "New",
     seoTitle: "PDF to Text Converter — Extract Text from PDF Free",
     seoDescription:
-      "Extract text from PDF files free in your browser. Copy the text or download it as TXT or DOCX. Up to 300 pages, no upload, no sign-up, no watermark.",
+      "Extract text from a PDF free in your browser. Copy the text or download it as TXT or DOCX. Up to 300 pages, no upload, no sign-up, no watermark.",
+    h1Label: "Free PDF to text converter",
     headline: ["Get the words", "out of the PDF."],
     lede: "Drop in a PDF. The text from every page comes out in readable paragraphs, ready to copy or download, without the file ever leaving your device.",
     keywords: [
@@ -792,9 +832,10 @@ export const TOOLS: Tool[] = [
     engine: "browser",
     icon: FileText,
     badge: "New",
-    seoTitle: "PDF to Word Converter — Free, No Upload, Editable DOCX",
+    seoTitle: "PDF to Word Converter — Free, Editable DOCX, No Upload",
     seoDescription:
-      "Convert PDF to Word free and privately: the text and paragraphs become an editable DOCX that opens in Word, Google Docs and LibreOffice. No upload, no sign-up, no watermark.",
+      "Convert PDF to Word free and privately: text and paragraphs become an editable DOCX for Word, Google Docs and LibreOffice. No upload, no sign-up, no watermark.",
+    h1Label: "Free PDF to Word converter",
     headline: ["PDF in.", "Editable Word document out."],
     lede: "Drop in a PDF and download a DOCX with its text and paragraphs, ready to edit in Word, Google Docs or LibreOffice. The file never leaves your device.",
     keywords: [

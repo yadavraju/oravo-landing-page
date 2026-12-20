@@ -12,9 +12,9 @@ import { AppDeckHero, DevEditorDemo, PersonalizeBento, PlatformShelf, RefineShow
 import { faqJsonLd, type FaqItem } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Voice to Text Features | AI Dictation & Speech Recognition | Oravo",
+  title: "Features — AI Dictation, Translation & Formatting",
   description:
-    "Discover Oravo's powerful voice-to-text features: real-time transcription, automatic punctuation, 60+ languages, smart formatting, custom vocabulary, and seamless app integration. Type 4x faster with AI dictation.",
+    "System-wide AI dictation, voice typing from 60+ languages into English, tone that matches each app, custom vocabulary and filler-word removal. See everything Oravo does.",
   keywords: [
     "voice to text features",
     "speech to text software",
@@ -59,17 +59,17 @@ export const metadata: Metadata = {
     "write English like a native speaker",
   ],
   openGraph: {
-    title: "Voice to Text Features | AI Dictation & Speech Recognition | Oravo",
+    title: "Features — AI Dictation, Translation & Formatting",
     description:
-      "Speak naturally. Oravo transcribes, formats, and translates your words into polished text — in any app, any language. 4x faster than typing.",
+      "System-wide AI dictation, voice typing from 60+ languages into English, tone that matches each app, custom vocabulary and filler-word removal. See everything Oravo does.",
     url: "https://oravo.ai/features",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Voice to Text Features | Oravo AI",
+    title: "Features — AI Dictation, Translation & Formatting",
     description:
-      "Discover Oravo's powerful voice-to-text features. Perfect transcription with automatic punctuation, 60+ languages, and seamless integration.",
+      "System-wide AI dictation, voice typing from 60+ languages into English, tone that matches each app, custom vocabulary and filler-word removal. See everything Oravo does.",
   },
   alternates: {
     canonical: "https://oravo.ai/features",
@@ -85,7 +85,7 @@ const FAQS: FaqItem[] = [
   {
     question: "How accurate is Oravo's transcription?",
     answer:
-      "Oravo is built for real speech, including strong accents. It uses context to spell names, dates, and technical terms, learns your vocabulary, and cleans up the text as it types, so there is far less to fix afterwards. We're publishing an accent benchmark so you can inspect the method and results.",
+      "Oravo is built for real speech, including strong accents. It uses context to spell names, dates, and technical terms, learns your vocabulary, and cleans up the text as it types, so there is far less to fix afterward. We're publishing an accent benchmark so you can inspect the method and results.",
   },
   {
     question: "Can I dictate in languages other than English?",
@@ -173,11 +173,11 @@ export default function FeaturesPage() {
       <PageHero
         eyebrow="Feature highlights"
         eyebrowIcon={<Sparkles aria-hidden="true" className="h-3.5 w-3.5 text-brand" />}
-        title="Voice to Text, Perfected"
+        title="AI Dictation That Types, Fixes and Translates"
         description="Speak naturally. Oravo transcribes, formats, and translates your words into polished text — in any app, any language."
         primary={{ label: "Download free", href: "/download" }}
         secondary={{ label: "See how it works", href: "/how-to-use" }}
-        note="4x faster than typing · Works everywhere · Mac, Windows and Android"
+        note="3x faster than typing · Works everywhere · Mac, Windows and Android"
         doodles={["sparkle", "windows"]}
         visual={<AppDeckHero />}
       />
@@ -386,7 +386,7 @@ export default function FeaturesPage() {
       <ClosingBand
         from="var(--o-canvas)"
         eyebrow="Free to start"
-        title="4x Faster Than Typing"
+        title="3x Faster Than Typing"
         description="Try in your next email, Slack message, or AI prompt. It's free and works everywhere."
         primary={{ label: "Download free", href: "/download" }}
         footnote={["No credit card required", "2-minute setup", "Works everywhere"]}

@@ -126,7 +126,7 @@ function NotetakerTry() {
         <div className="flex items-center justify-between border-b border-[var(--t-line)] bg-[var(--t-panel)] px-4 py-2.5">
           <span className="font-display text-[12px] font-semibold text-ink-soft">Oravo notes</span>
           <span className="font-display text-[11.5px] tabular-nums text-ink-faint">
-            {phase === "processing" ? `Summarising… ${clock.toFixed(1)}s` : phase === "ready" ? "Ready · linked to transcript" : "Waiting for the meeting to end"}
+            {phase === "processing" ? `Summarizing… ${clock.toFixed(1)}s` : phase === "ready" ? "Ready · linked to transcript" : "Waiting for the meeting to end"}
           </span>
         </div>
         <div className="relative min-h-[300px] flex-1 p-5">

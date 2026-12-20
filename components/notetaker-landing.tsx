@@ -170,13 +170,11 @@ export default function NotetakerLanding() {
             <Parallax speed={24}>
               <Doodle name="notebook" className="mb-5 w-28" />
             </Parallax>
-            <Reveal>
-              <p className="eyebrow">Oravo Notetaker</p>
-            </Reveal>
-            <h1 className="display-1 mt-4 text-ink">
+            <h1 className="display-1 text-ink">
+              <span className="eyebrow mb-4 block leading-normal">Oravo Notetaker · AI meeting notes for Zoom, Meet &amp; Teams</span>{" "}
               <span className="block">
                 <RevealWords text="The meeting ends." delay={0.05} />
-              </span>
+              </span>{" "}
               <span className="block text-accent">
                 <RevealWords text="The work is ready." delay={0.25} />
               </span>
@@ -237,7 +235,7 @@ export default function NotetakerLanding() {
             <Reveal delay={0.15}>
               <ul className="grid grid-cols-3 divide-x divide-line rounded-xl bg-raised/70 ring-1 ring-line">
                 {[
-                  ["Speakers", "labelled"],
+                  ["Speakers", "labeled"],
                   ["Timestamps", "on every line"],
                   ["Search", "word or name"],
                 ].map(([k, v]) => (

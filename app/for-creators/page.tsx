@@ -11,9 +11,9 @@ import { MarketingShell } from "@/components/landing/MarketingShell";
 import { faqJsonLd } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Voice to Text for Creators | Dictate Scripts & Content | Oravo AI",
+  title: "Voice to Text for Creators — Dictate Scripts & Captions",
   description:
-    "Dictate video scripts, podcast notes, and social media content at the speed of thought. Keep your creative flow uninterrupted with Oravo's AI voice typing for content creators.",
+    "Dictate video scripts, captions, newsletters and posts at the speed you talk. Oravo turns rambling ideas into clean, punctuated drafts in any app. Free to start.",
   keywords: [
     "voice to text for creators",
     "dictation for content creators",
@@ -32,17 +32,17 @@ export const metadata: Metadata = {
     "hands-free content creation",
   ],
   openGraph: {
-    title: "Voice to Text for Creators | Dictate Scripts & Content | Oravo AI",
+    title: "Voice to Text for Creators — Dictate Scripts & Captions",
     description:
-      "Dictate video scripts, podcast notes, and social media content at the speed of thought. Keep your creative flow uninterrupted.",
+      "Dictate video scripts, captions, newsletters and posts at the speed you talk. Oravo turns rambling ideas into clean, punctuated drafts in any app. Free to start.",
     url: "https://oravo.ai/for-creators",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Voice to Text for Creators | Oravo AI",
+    title: "Voice to Text for Creators — Dictate Scripts & Captions",
     description:
-      "Dictate video scripts, podcast notes, and social media content at the speed of thought.",
+      "Dictate video scripts, captions, newsletters and posts at the speed you talk. Oravo turns rambling ideas into clean, punctuated drafts in any app. Free to start.",
   },
   alternates: {
     canonical: "https://oravo.ai/for-creators",

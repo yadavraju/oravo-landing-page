@@ -3,7 +3,7 @@ import { LegalDocument, type LegalSection } from "@/components/legal/LegalDocume
 import styles from "@/components/legal/legal.module.css";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Oravo",
+  title: "Privacy Policy",
   description:
     "What personal data Oravo processes, why, which service providers help us, how long we keep it, and how to delete it.",
   alternates: { canonical: "https://oravo.ai/privacy" },
@@ -98,7 +98,7 @@ const PROVIDERS: { name: string; data: string; purpose: string }[] = [
   },
   {
     name: "OpenAI",
-    data: "Transcribed text you ask Oravo to summarise or transform",
+    data: "Transcribed text you ask Oravo to summarize or transform",
     purpose: "AI summaries and text features.",
   },
   {

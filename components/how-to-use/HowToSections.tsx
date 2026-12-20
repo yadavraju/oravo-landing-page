@@ -135,7 +135,7 @@ function ReleaseArt() {
       <div className="paper-ruled relative mt-4 rotate-[-1.5deg] rounded-xl p-4 shadow-[0_0_0_1px_var(--o-line),0_14px_28px_-20px_rgba(51,48,42,0.45)] sm:ml-10">
         <span className="absolute -top-2 left-6 h-4 w-12 rotate-[-4deg] rounded-sm bg-sand-deep/80" aria-hidden="true" />
         <p className="text-[13.5px] leading-relaxed text-ink-soft">
-          <strong className="font-semibold text-ink">P.S.</strong> If you press <Kbd size="sm">Esc</Kbd>, your transcript is cancelled. Don&apos;t worry, you can still find it on the
+          <strong className="font-semibold text-ink">P.S.</strong> If you press <Kbd size="sm">Esc</Kbd>, your transcript is canceled. Don&apos;t worry, you can still find it on the
           Recent Activity page.
         </p>
       </div>

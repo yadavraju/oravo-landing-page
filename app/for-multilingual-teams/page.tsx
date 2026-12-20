@@ -11,9 +11,9 @@ import { MarketingShell } from "@/components/landing/MarketingShell";
 import { faqJsonLd } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Voice Typing With Real-Time Translation for Global Teams | Oravo AI",
+  title: "Voice Typing with Translation for Global Teams",
   description:
-    "Break language barriers with AI voice typing that translates in real time. Speak your language, get perfect text in any language. Built for multilingual teams.",
+    "Let everyone speak their own language and write in clear English. Oravo translates as your team dictates into Slack, Teams, Gmail and Jira, so global teams communicate faster.",
   keywords: [
     "multilingual voice typing",
     "real-time translation voice typing",
@@ -32,17 +32,17 @@ export const metadata: Metadata = {
     "speak one language type another",
   ],
   openGraph: {
-    title: "Voice Typing With Real-Time Translation for Global Teams | Oravo AI",
+    title: "Voice Typing with Translation for Global Teams",
     description:
-      "Break language barriers with AI voice typing that translates in real time. Speak your language, get perfect text in any language.",
+      "Let everyone speak their own language and write in clear English. Oravo translates as your team dictates into Slack, Teams, Gmail and Jira, so global teams communicate faster.",
     url: "https://oravo.ai/for-multilingual-teams",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Voice Typing With Real-Time Translation | Oravo AI",
+    title: "Voice Typing with Translation for Global Teams",
     description:
-      "Break language barriers with AI voice typing that translates in real time.",
+      "Let everyone speak their own language and write in clear English. Oravo translates as your team dictates into Slack, Teams, Gmail and Jira, so global teams communicate faster.",
   },
   alternates: {
     canonical: "https://oravo.ai/for-multilingual-teams",

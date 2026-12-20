@@ -9,12 +9,12 @@ import { Reveal, RevealWords } from "@/components/landing/Reveal";
 import { FAQ_ITEMS, FAQ_LEDE, FAQ_TITLE, faqJsonLd } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "FAQ — Accents, Translation and Privacy",
+  title: "FAQ — Dictation, Accents, Translation & Pricing",
   description:
-    "Answers about Oravo: accent support, speaking your native language to get English, how it compares to Wispr Flow and Dragon, supported apps, context awareness, privacy, and the free plan.",
+    "Answers about Oravo: accent support, speaking your native language to get English, how it compares to Wispr Flow and Dragon, supported apps, privacy and the free plan.",
   alternates: { canonical: "https://oravo.ai/faq" },
   openGraph: {
-    title: "Oravo FAQ",
+    title: "FAQ — Dictation, Accents, Translation & Pricing",
     description: FAQ_LEDE,
     url: "https://oravo.ai/faq",
   },

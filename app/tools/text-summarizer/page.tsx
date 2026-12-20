@@ -22,7 +22,7 @@ export default function TextSummarizerPage() {
         action="Summarize"
         outputLabel="Summary"
         sample={SAMPLE}
-        upsell="Oravo Notetaker summarises every meeting for you, and you can ask questions of your notes afterwards."
+        upsell="Oravo Notetaker summarizes every meeting for you, and you can ask questions of your notes afterward."
       />
     </ToolPageLayout>
   );

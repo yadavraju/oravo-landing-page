@@ -9,18 +9,18 @@ import { Band } from "@/components/landing/Band";
 import { MarketingShell } from "@/components/landing/MarketingShell";
 
 export const metadata: Metadata = {
-  title: "Oravo for Students",
-  description: "Voice typing for students and academics. Get Oravo Pro at 50% off with your .edu email.",
+  title: { absolute: "Student Discount — 50% Off Oravo Pro Voice Typing" },
+  description: "Students and academics get Oravo Pro at 50% off with a .edu email. Dictate essays, notes and research in any app on Mac, Windows and Android, in any accent or language.",
   openGraph: {
-    title: "Oravo for Students",
-    description: "Voice typing for students and academics",
+    title: "Student Discount — 50% Off Oravo Pro Voice Typing",
+    description: "Students and academics get Oravo Pro at 50% off with a .edu email. Dictate essays, notes and research in any app on Mac, Windows and Android, in any accent or language.",
     url: "https://oravo.ai/students",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Oravo for Students",
-    description: "Voice typing for students and academics",
+    title: "Student Discount — 50% Off Oravo Pro Voice Typing",
+    description: "Students and academics get Oravo Pro at 50% off with a .edu email. Dictate essays, notes and research in any app on Mac, Windows and Android, in any accent or language.",
   },
   alternates: {
     canonical: "https://oravo.ai/students",

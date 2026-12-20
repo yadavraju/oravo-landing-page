@@ -11,9 +11,9 @@ import { MarketingShell } from "@/components/landing/MarketingShell";
 import { faqJsonLd } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Voice Typing for Sales Teams | CRM Dictation | Oravo AI",
+  title: "Voice Typing for Sales — Dictate CRM Notes & Emails",
   description:
-    "Follow up faster, close deals quicker. Dictate emails and CRM updates between meetings. Voice to text built for sales professionals.",
+    "Dictate call notes into Salesforce and HubSpot, follow-up emails and LinkedIn messages right after the call. Oravo types clean, structured text in any accent.",
   keywords: [
     "voice typing for sales",
     "sales team dictation",
@@ -33,15 +33,15 @@ export const metadata: Metadata = {
     "SDR productivity",
   ],
   openGraph: {
-    title: "Voice Typing for Sales Teams | CRM Dictation | Oravo AI",
-    description: "Follow up faster, close deals quicker. Dictate emails and CRM updates between meetings.",
+    title: "Voice Typing for Sales — Dictate CRM Notes & Emails",
+    description: "Dictate call notes into Salesforce and HubSpot, follow-up emails and LinkedIn messages right after the call. Oravo types clean, structured text in any accent.",
     url: "https://oravo.ai/for-sales",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Voice Typing for Sales Teams | Oravo AI",
-    description: "Follow up faster, close deals quicker with voice dictation.",
+    title: "Voice Typing for Sales — Dictate CRM Notes & Emails",
+    description: "Dictate call notes into Salesforce and HubSpot, follow-up emails and LinkedIn messages right after the call. Oravo types clean, structured text in any accent.",
   },
   alternates: {
     canonical: "https://oravo.ai/for-sales",

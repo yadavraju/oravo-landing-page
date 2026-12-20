@@ -11,9 +11,9 @@ import { MarketingShell } from "@/components/landing/MarketingShell";
 import { faqJsonLd } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Write Professional English by Speaking Your Language | Oravo AI",
+  title: "Dictation App for Non-Native English Speakers",
   description:
-    "AI voice typing for non-native English speakers. Speak in your language, get perfect professional English. Built for real accents, with real-time translation in any app.",
+    "Speak in your accent or your native language and Oravo writes natural, professional English: fixed grammar, no filler words, the right tone. Works in Gmail, Slack and any app.",
   keywords: [
     "voice typing for non-native speakers",
     "english dictation non-native",
@@ -33,17 +33,17 @@ export const metadata: Metadata = {
     "non-native speaker productivity",
   ],
   openGraph: {
-    title: "Write Professional English by Speaking Your Language | Oravo AI",
+    title: "Dictation App for Non-Native English Speakers",
     description:
-      "AI voice typing for non-native English speakers. Speak in your language, get perfect professional English.",
+      "Speak in your accent or your native language and Oravo writes natural, professional English: fixed grammar, no filler words, the right tone. Works in Gmail, Slack and any app.",
     url: "https://oravo.ai/for-non-native-speakers",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Write Professional English by Speaking Your Language | Oravo AI",
+    title: "Dictation App for Non-Native English Speakers",
     description:
-      "AI voice typing for non-native English speakers. Speak in your language, get perfect professional English.",
+      "Speak in your accent or your native language and Oravo writes natural, professional English: fixed grammar, no filler words, the right tone. Works in Gmail, Slack and any app.",
   },
   alternates: {
     canonical: "https://oravo.ai/for-non-native-speakers",

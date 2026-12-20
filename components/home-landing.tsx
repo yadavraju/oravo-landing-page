@@ -14,6 +14,8 @@ import { Band } from "./landing/Band";
 import { Doodle } from "./landing/Doodle";
 import { Parallax } from "./landing/Parallax";
 import { Reveal, RevealWords } from "./landing/Reveal";
+import { FaqAccordion } from "./landing/FaqAccordion";
+import { HOME_FAQ_ITEMS } from "@/lib/faq";
 
 const DocumentationSection = dynamic(() => import("../components/documentation-section"));
 const SiteFooter = dynamic(() => import("./landing/SiteFooter"));
@@ -79,23 +81,23 @@ export default function HomeLanding({ blogSection }: { blogSection?: React.React
           <Parallax speed={-30}>
             <div className="mx-auto flex max-w-[62rem] flex-col items-center text-center">
               <Doodle name="speech" className="mb-5 w-28 xl:hidden" />
+              {/* The eyebrow sits inside the h1 so the heading names the product category
+                  people search for ("AI dictation app", "voice typing") before the promise.
+                  The display lines stay short and plain: you speak, Oravo types. */}
               <h1 className="display-1 text-ink">
+                <span className="eyebrow mb-5 block leading-normal">AI dictation &amp; voice typing · Mac, Windows, Android</span>{" "}
                 <span className="block text-balance">
-                  <RevealWords text="Speak in your accent." delay={0.05} />
-                </span>
-                <span className="block text-balance">
-                  <RevealWords text="Write in" delay={0.25} />{" "}
-                  <span className="text-accent">
-                    <RevealWords text="flawless business English." delay={0.37} />
-                  </span>
+                  <RevealWords text="Speak naturally." delay={0.05} />
+                </span>{" "}
+                <span className="block text-balance text-accent">
+                  <RevealWords text="Oravo types it." delay={0.25} />
                 </span>
               </h1>
 
               <Reveal delay={0.5}>
                 <p className="subtitle mx-auto mt-5 max-w-[640px] text-balance">
-                  The AI dictation tool built specifically for non-native English speakers. Speak in
-                  your natural accent or directly in your native language, and Oravo instantly types
-                  perfect, professional English into the apps you already use.
+                  AI voice dictation that actually works. Speak into any app, and Oravo turns it into
+                  perfect text — no editing required.
                 </p>
               </Reveal>
 
@@ -178,9 +180,9 @@ export default function HomeLanding({ blogSection }: { blogSection?: React.React
             <Parallax speed={18} className="mb-4">
               <Doodle name="bubbles" className="w-32 sm:w-36" />
             </Parallax>
-            <Reveal><p className="eyebrow">Accent in, business English out</p></Reveal>
+            <Reveal><p className="eyebrow">Built for every accent</p></Reveal>
             <h2 id="slack-demo-heading" className="display-2 mt-3 text-ink">
-              <RevealWords text="Say it your way. Send it the right way." />
+              <RevealWords text="Speak like you. Send like a pro." />
             </h2>
             <Reveal delay={0.12}>
               <p className="subtitle mt-4 max-w-xl">
@@ -271,15 +273,34 @@ export default function HomeLanding({ blogSection }: { blogSection?: React.React
         <SwitchAndAsk />
       </Band>
 
+      {/* ───────────── FAQ: answers the questions people search for ───────────── */}
+      <Band color={PAPER} from={CLAY} blend={200} className="pt-24 pb-16 sm:pt-28 sm:pb-20" aria-labelledby="home-faq-heading">
+        <div className={SHELL}>
+          <div className="mx-auto flex max-w-[760px] flex-col items-center text-center">
+            <Reveal><p className="eyebrow">FAQ</p></Reveal>
+            <h2 id="home-faq-heading" className="display-2 mt-3 text-ink">
+              <RevealWords text="Questions about AI dictation, answered." />
+            </h2>
+          </div>
+          <Reveal delay={0.1} className="mx-auto mt-12 block max-w-3xl">
+            <FaqAccordion items={HOME_FAQ_ITEMS} />
+            <p className="mt-6 text-center text-sm text-ink-soft">
+              More answers on accents, translation and privacy in the{" "}
+              <a href="/faq" className="font-semibold text-primary-500 underline-offset-4 hover:underline">full FAQ</a>.
+            </p>
+          </Reveal>
+        </div>
+      </Band>
+
       {/* From the blog: before the close, so the page ends on the CTA. */}
       {blogSection && (
-        <Band color={PAPER} from={CLAY} blend={200} className="pt-24 pb-20 sm:pt-28 sm:pb-24">
+        <Band color={PAPER} className="pt-8 pb-20 sm:pt-12 sm:pb-24">
           {blogSection}
         </Band>
       )}
 
       {/* The closing CTA; the footer's rounded top tucks over the end of it. */}
-      <Band color={BLUSH} from={blogSection ? PAPER : CLAY} blend={200} className="pt-20 pb-24 sm:pt-28 sm:pb-32">
+      <Band color={BLUSH} from={PAPER} blend={200} className="pt-20 pb-24 sm:pt-28 sm:pb-32">
         <div className={SHELL}>
           <CTASection />
         </div>

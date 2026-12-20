@@ -110,7 +110,7 @@ const featuredPersonas = [
     label: "Healthcare",
     title: "Healthcare",
     description:
-      "Faster documentation with privacy in mind. HIPAA-ready with medical terminology recognition built-in.",
+      "Faster documentation with privacy in mind. Compliance-ready, with medical terminology recognition built in.",
     href: "/for-healthcare",
     icon: (
       <svg

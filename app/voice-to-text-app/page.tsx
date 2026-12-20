@@ -11,9 +11,9 @@ import { SHELL } from "@/components/product-pages/shell";
 import { faqJsonLd, type FaqItem } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Voice to Text App | Best Speech Recognition App 2024",
+  title: "Voice to Text App — Talk to Text on Mac, PC & Android",
   description:
-    "Best voice to text app for Mac & Windows. AI-powered speech recognition with accent support. 4x faster than typing. Free download.",
+    "Talk to text in any app with Oravo, the voice to text app for Mac, Windows and Android. Speak naturally and get clean, punctuated text, even with a strong accent. Free to start.",
   keywords: [
     "voice to text app",
     "voice to text",
@@ -46,15 +46,15 @@ export const metadata: Metadata = {
     "voice to text for non-native speakers",
   ],
   openGraph: {
-    title: "Voice to Text App | Best Speech Recognition App 2024",
-    description: "Best voice to text app with AI accuracy. Works with any accent. 4x faster than typing.",
+    title: "Voice to Text App — Talk to Text on Mac, PC & Android",
+    description: "Talk to text in any app with Oravo, the voice to text app for Mac, Windows and Android. Speak naturally and get clean, punctuated text, even with a strong accent. Free to start.",
     url: "https://oravo.ai/voice-to-text-app",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Voice to Text App | Oravo",
-    description: "Best voice to text app with AI accuracy. Works with any accent.",
+    title: "Voice to Text App — Talk to Text on Mac, PC & Android",
+    description: "Talk to text in any app with Oravo, the voice to text app for Mac, Windows and Android. Speak naturally and get clean, punctuated text, even with a strong accent. Free to start.",
   },
   alternates: {
     canonical: "https://oravo.ai/voice-to-text-app",
@@ -113,7 +113,7 @@ export default function VoiceToTextAppPage() {
         eyebrow="Voice to text"
         eyebrowIcon={<AudioLines aria-hidden="true" className="h-3.5 w-3.5 text-brand" />}
         title="Voice to Text App"
-        description="The best voice to text app for converting speech to text. AI-powered accuracy that understands every accent. Type 4x faster with your voice."
+        description="The best voice to text app for converting speech to text. AI-powered accuracy that understands every accent. Type 3x faster with your voice."
         primary={{ label: "Download free", href: "/download" }}
         secondary={{ label: "See how it works", href: "/how-to-use" }}
         note="Works in any app · Mac, Windows and Android · Free tier available"
@@ -155,7 +155,7 @@ export default function VoiceToTextAppPage() {
         from="var(--o-canvas)"
         eyebrow="Free tier"
         title="Try Our Voice to Text App"
-        description="Convert voice to text 4x faster. Free to try, no credit card required."
+        description="Convert voice to text 3x faster. Free to try, no credit card required."
         primary={{ label: "Download free", href: "/download" }}
         footnote={["Mac, Windows & Android", "60+ languages", "Free tier"]}
       />

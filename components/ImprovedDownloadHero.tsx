@@ -155,7 +155,7 @@ export default function ImprovedDownloadHero() {
               </span>
             </h1>
             <p className="text-lg sm:text-xl text-gray-600 max-w-[600px] mx-auto">
-              Install in 30 seconds. Type 4× faster with AI-powered voice dictation.
+              Install in 30 seconds. Type 3× faster with AI-powered voice dictation.
             </p>
           </motion.div>
 

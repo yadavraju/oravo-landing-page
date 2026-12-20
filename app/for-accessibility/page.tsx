@@ -11,9 +11,9 @@ import { MarketingShell } from "@/components/landing/MarketingShell";
 import { faqJsonLd } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Voice Typing for Accessibility | Hands-Free Dictation | Oravo AI",
+  title: "Hands-Free Typing & Dictation for RSI and Accessibility",
   description:
-    "Type hands-free with accuracy and independence. Perfect for RSI, mobility challenges, or visual impairments. Accessible voice to text for everyone.",
+    "Type hands-free with your voice in any app. Oravo helps people with RSI, carpal tunnel, dyslexia or limited mobility write emails, documents and messages by speaking.",
   keywords: [
     "voice typing for accessibility",
     "accessible dictation software",
@@ -33,15 +33,15 @@ export const metadata: Metadata = {
     "voice input accessibility",
   ],
   openGraph: {
-    title: "Voice Typing for Accessibility | Hands-Free Dictation | Oravo AI",
-    description: "Type hands-free with accuracy and independence. Perfect for RSI, mobility challenges, or visual impairments.",
+    title: "Hands-Free Typing & Dictation for RSI and Accessibility",
+    description: "Type hands-free with your voice in any app. Oravo helps people with RSI, carpal tunnel, dyslexia or limited mobility write emails, documents and messages by speaking.",
     url: "https://oravo.ai/for-accessibility",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Voice Typing for Accessibility | Oravo AI",
-    description: "Type hands-free with accuracy and independence.",
+    title: "Hands-Free Typing & Dictation for RSI and Accessibility",
+    description: "Type hands-free with your voice in any app. Oravo helps people with RSI, carpal tunnel, dyslexia or limited mobility write emails, documents and messages by speaking.",
   },
   alternates: {
     canonical: "https://oravo.ai/for-accessibility",

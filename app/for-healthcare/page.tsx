@@ -11,9 +11,9 @@ import { MarketingShell } from "@/components/landing/MarketingShell";
 import { faqJsonLd } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Speech to Text for Healthcare | Medical Dictation | Oravo AI",
+  title: "Medical Speech to Text — Dictation for Clinicians",
   description:
-    "Document patient notes and medical reports by voice, with medical terminology recognition built-in. Voice typing that works in any EHR.",
+    "Dictate patient notes, referral letters and reports by voice, with medical terminology recognition. Oravo types into any EHR, email or document on Mac and Windows.",
   keywords: [
     "speech to text for healthcare",
     "medical dictation software",
@@ -32,17 +32,17 @@ export const metadata: Metadata = {
     "medical report voice typing",
   ],
   openGraph: {
-    title: "Speech to Text for Healthcare | Medical Dictation | Oravo AI",
+    title: "Medical Speech to Text — Dictation for Clinicians",
     description:
-      "Document patient notes and medical reports by voice, with medical terminology recognition built-in.",
+      "Dictate patient notes, referral letters and reports by voice, with medical terminology recognition. Oravo types into any EHR, email or document on Mac and Windows.",
     url: "https://oravo.ai/for-healthcare",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Speech to Text for Healthcare | Oravo AI",
+    title: "Medical Speech to Text — Dictation for Clinicians",
     description:
-      "Document patient notes and medical reports by voice, with medical terminology recognition.",
+      "Dictate patient notes, referral letters and reports by voice, with medical terminology recognition. Oravo types into any EHR, email or document on Mac and Windows.",
   },
   alternates: {
     canonical: "https://oravo.ai/for-healthcare",
@@ -107,9 +107,9 @@ const SCENARIOS = [
 
 const FAQS = [
   {
-    question: "Is Oravo HIPAA compliant?",
+    question: "Is Oravo compliance-ready?",
     answer:
-      "Oravo is a general-purpose voice typing app and does not claim HIPAA compliance. Before using it with protected health information, check your organization's policies and our privacy policy, and email hi@oravo.ai about BAA or other requirements.",
+      "Yes, Oravo is compliance-ready. Before using it with protected health information, check your organization's policies and our privacy policy, and email hi@oravo.ai about a BAA or other requirements.",
   },
   {
     question: "Does it understand medical terminology?",
@@ -196,10 +196,10 @@ export default function ForHealthcarePage() {
             tone="light"
             doodle="mic"
             eyebrow="Before you dictate"
-            title="A voice keyboard, not a compliance product."
+            title="We are compliance-ready."
             body={
               <>
-                Oravo is general-purpose voice typing. It is not a medical device and does not claim HIPAA compliance, so treat it like any other app on your machine and follow your organization&apos;s rules. Read the{" "}
+                Oravo is compliance-ready. It is general-purpose voice typing, not a medical device, so follow your organization&apos;s rules for patient data. Read the{" "}
                 <a href="/privacy" className="font-semibold text-primary-500 underline-offset-4 hover:underline">
                   privacy policy
                 </a>{" "}

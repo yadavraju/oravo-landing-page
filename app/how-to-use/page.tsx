@@ -14,9 +14,9 @@ import { Reveal } from "@/components/landing/Reveal";
 const SHELL = "mx-auto w-full max-w-6xl px-5 sm:px-8";
 
 export const metadata: Metadata = {
-  title: "How to Use Oravo - Voice Typing",
+  title: { absolute: "How to Use Oravo — Voice Typing Guide & Shortcuts" },
   description:
-    "Learn how to use Oravo AI voice assistant. Complete setup guide for voice typing and AI meeting notes, keyboard shortcuts, troubleshooting tips for 60+ languages.",
+    "Set up Oravo and start voice typing: install, pick your hotkey, and dictate into any app. Includes keyboard shortcuts, meeting notes, language settings and troubleshooting.",
   keywords: [
     "how to use voice dictation",
     "Oravo tutorial",
@@ -30,17 +30,17 @@ export const metadata: Metadata = {
     "microphone setup guide",
   ],
   openGraph: {
-    title: "How to Use Oravo - Voice Typing + Meeting Notes Guide",
+    title: "How to Use Oravo — Voice Typing Guide & Shortcuts",
     description:
-      "Complete guide to using Oravo: Voice typing + AI meeting notes setup, shortcuts, and tips for 60+ languages.",
+      "Set up Oravo and start voice typing: install, pick your hotkey, and dictate into any app. Includes keyboard shortcuts, meeting notes, language settings and troubleshooting.",
     url: "https://oravo.ai/how-to-use",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "How to Use Oravo - Complete Setup Guide",
+    title: "How to Use Oravo — Voice Typing Guide & Shortcuts",
     description:
-      "Master Oravo voice typing and AI meeting notes with our complete guide.",
+      "Set up Oravo and start voice typing: install, pick your hotkey, and dictate into any app. Includes keyboard shortcuts, meeting notes, language settings and troubleshooting.",
   },
   alternates: {
     canonical: "https://oravo.ai/how-to-use",

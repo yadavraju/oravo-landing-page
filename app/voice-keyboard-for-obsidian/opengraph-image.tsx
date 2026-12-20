@@ -6,5 +6,5 @@ export const size = ogSize;
 export const contentType = ogContentType;
 
 export default function Image() {
-  return createOgImage("Voice Typing for Obsidian", "Dictate in Obsidian 4x faster with AI");
+  return createOgImage("Voice Typing for Obsidian", "Dictate in Obsidian 3x faster with AI");
 }

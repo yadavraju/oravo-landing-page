@@ -6,5 +6,5 @@ export const size = ogSize;
 export const contentType = ogContentType;
 
 export default function Image() {
-  return createOgImage("Voice Typing for v0", "Dictate in v0 4x faster with AI");
+  return createOgImage("Voice Typing for v0", "Dictate in v0 3x faster with AI");
 }

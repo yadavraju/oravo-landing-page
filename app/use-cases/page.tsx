@@ -183,7 +183,7 @@ export default function UseCasesPage() {
         from="var(--o-paper)"
         eyebrow="Free to start"
         title="Ready to Type with Your Voice?"
-        description="Transform your productivity with Oravo. Speak naturally and communicate 4x faster in any app, with automatic formatting."
+        description="Transform your productivity with Oravo. Speak naturally and communicate 3x faster in any app, with automatic formatting."
         primary={{ label: "Download free", href: "/download" }}
         footnote={["Free to start", "2-minute setup", "Works everywhere"]}
       />

@@ -27,7 +27,7 @@ export default function AnimatedRoleText() {
   if (!isClient) {
     return (
       <span className="inline-block">
-        4× Faster—Just Speak in Your Language
+        3× Faster—Just Speak in Your Language
       </span>
     );
   }

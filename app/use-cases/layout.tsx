@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { buildBreadcrumbJsonLd } from "@/lib/breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "Voice Keyboard Use Cases: Slack, Gmail, Teams, Notion & More | Oravo AI",
+  title: "Voice Typing in Every App — Slack, Gmail, Docs & More",
   description:
-    "Explore Oravo voice keyboard use cases by category. Instant voice-to-text for Slack, Gmail, Teams, Notion, Google Docs, Discord & more. 4x faster than typing.",
+    "See how people use Oravo voice typing in Slack, Gmail, Outlook, Teams, Notion, Google Docs, ChatGPT, Cursor and 40+ more apps, with guides for each one.",
   keywords: [
     "voice to text apps",
     "voice keyboard use cases",
@@ -26,17 +26,17 @@ export const metadata: Metadata = {
     "write English like a native speaker",
   ],
   openGraph: {
-    title: "Voice Keyboard Use Cases | Oravo AI",
+    title: "Voice Typing in Every App — Slack, Gmail, Docs & More",
     description:
-      "Explore Oravo voice keyboard use cases. Voice-to-text for Slack, Gmail, Teams, Notion & more.",
+      "See how people use Oravo voice typing in Slack, Gmail, Outlook, Teams, Notion, Google Docs, ChatGPT, Cursor and 40+ more apps, with guides for each one.",
     url: "https://oravo.ai/use-cases",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Voice Keyboard Use Cases | Oravo AI",
+    title: "Voice Typing in Every App — Slack, Gmail, Docs & More",
     description:
-      "Voice-to-text for Slack, Gmail, Teams, Notion & more. 4x faster than typing.",
+      "See how people use Oravo voice typing in Slack, Gmail, Outlook, Teams, Notion, Google Docs, ChatGPT, Cursor and 40+ more apps, with guides for each one.",
   },
   alternates: {
     canonical: "https://oravo.ai/use-cases",

@@ -11,9 +11,9 @@ import { MarketingShell } from "@/components/landing/MarketingShell";
 import { faqJsonLd } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Dictation App for Students | Write Essays Faster | Oravo AI",
+  title: "Dictation App for Students — Write Essays by Voice",
   description:
-    "Write essays, research papers, and study notes at speaking speed. Focus on learning, not typing. The best voice to text app for students and academic writing.",
+    "Write essays, assignments and notes by talking. Oravo turns your spoken ideas into clean, punctuated paragraphs in Google Docs, Word and Notion. Students get 50% off Pro.",
   keywords: [
     "dictation app for students",
     "student voice to text",
@@ -45,15 +45,15 @@ export const metadata: Metadata = {
     "voice typing for international students",
   ],
   openGraph: {
-    title: "Dictation App for Students | Write Essays Faster | Oravo AI",
-    description: "Write essays, research papers, and study notes at speaking speed. Focus on learning, not typing.",
+    title: "Dictation App for Students — Write Essays by Voice",
+    description: "Write essays, assignments and notes by talking. Oravo turns your spoken ideas into clean, punctuated paragraphs in Google Docs, Word and Notion. Students get 50% off Pro.",
     url: "https://oravo.ai/for-students",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dictation App for Students | Oravo AI",
-    description: "Write essays and research papers faster with voice dictation.",
+    title: "Dictation App for Students — Write Essays by Voice",
+    description: "Write essays, assignments and notes by talking. Oravo turns your spoken ideas into clean, punctuated paragraphs in Google Docs, Word and Notion. Students get 50% off Pro.",
   },
   alternates: {
     canonical: "https://oravo.ai/for-students",

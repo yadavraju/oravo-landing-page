@@ -137,7 +137,8 @@ function getAppRoutes(): string[] {
           !item.name.startsWith(".") &&
           item.name !== "api" &&
           item.name !== "studio" &&
-          item.name !== "payment-success" // Transactional page - noindex
+          item.name !== "payment-success" && // Transactional page - noindex
+          item.name !== "mobile" // Same page as /android, which it canonicalizes to
         ) {
           // Check if this directory has a page.tsx
           const pagePath = path.join(itemPath, "page.tsx");

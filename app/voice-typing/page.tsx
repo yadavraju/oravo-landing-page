@@ -12,9 +12,9 @@ import { SHELL } from "@/components/product-pages/shell";
 import { faqJsonLd, type FaqItem } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Voice Typing — Type with Your Voice in Any App | Oravo",
+  title: "Voice Typing App — Type with Your Voice in Any App",
   description:
-    "Voice typing app that works everywhere — Gmail, Slack, Notion, Google Docs & 50+ apps. AI-powered, accent-friendly, supports 60+ languages. Free to try.",
+    "Type with your voice in Gmail, Slack, Google Docs and any app on Mac, Windows and Android. Oravo adds punctuation, fixes grammar and understands any accent. Free to start.",
   keywords: [
     "voice typing",
     "voice typing app",
@@ -38,17 +38,17 @@ export const metadata: Metadata = {
     "voice typing for PC",
   ],
   openGraph: {
-    title: "Voice Typing — Type with Your Voice in Any App | Oravo",
+    title: "Voice Typing App — Type with Your Voice in Any App",
     description:
-      "AI voice typing that works in every app. 60+ languages, accent support. 4x faster than keyboard typing.",
+      "Type with your voice in Gmail, Slack, Google Docs and any app on Mac, Windows and Android. Oravo adds punctuation, fixes grammar and understands any accent. Free to start.",
     url: "https://oravo.ai/voice-typing",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Voice Typing App | Oravo",
+    title: "Voice Typing App — Type with Your Voice in Any App",
     description:
-      "AI voice typing that works in every app. 60+ languages, accent support.",
+      "Type with your voice in Gmail, Slack, Google Docs and any app on Mac, Windows and Android. Oravo adds punctuation, fixes grammar and understands any accent. Free to start.",
   },
   alternates: {
     canonical: "https://oravo.ai/voice-typing",
@@ -94,7 +94,7 @@ const softwareJsonLd = {
   name: "Oravo",
   applicationCategory: "ProductivityApplication",
   operatingSystem: "macOS, Windows, Android",
-  description: "AI voice typing app that works in any application. 60+ languages, accent support. Type 4x faster with your voice.",
+  description: "AI voice typing app that works in any application. 60+ languages, accent support. Type 3x faster with your voice.",
   offers: {
     "@type": "Offer",
     price: "0",
@@ -105,7 +105,7 @@ const softwareJsonLd = {
 
 const FEATURES = [
   {
-    title: "4x Faster Than Typing",
+    title: "3x Faster Than Typing",
     description:
       "Average typing speed is 40 WPM. With Oravo voice typing, you hit 150+ WPM — compose emails, documents, and messages in a fraction of the time.",
   },
@@ -306,7 +306,7 @@ export default function VoiceTypingPage() {
         from="var(--o-canvas)"
         eyebrow="5,000 words free"
         title="Start Voice Typing Today"
-        description="Type 4x faster with your voice. 5,000 words free, no credit card required."
+        description="Type 3x faster with your voice. 5,000 words free, no credit card required."
         primary={{ label: "Download free", href: "/download" }}
         footnote={["Mac, Windows & Android", "60+ languages", "No credit card"]}
       />

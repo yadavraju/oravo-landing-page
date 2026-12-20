@@ -3,7 +3,8 @@ import { LegalDocument } from "@/components/legal/LegalDocument";
 import styles from "@/components/legal/legal.module.css";
 
 export const metadata: Metadata = {
-  title: "Subprocessors | Oravo",
+  title: "Subprocessors",
+  alternates: { canonical: "https://oravo.ai/subprocessors" },
   description: "Third-party services Oravo uses. Know exactly where your data is and how it is being used.",
   openGraph: {
     title: "Subprocessors | Oravo",

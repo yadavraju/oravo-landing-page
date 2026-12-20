@@ -9,13 +9,13 @@ import { Reveal, RevealWords } from "@/components/landing/Reveal";
 import { FAQ_ITEMS, FAQ_LEDE, FAQ_TITLE, faqJsonLd } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Pricing — Free Voice Typing, Pro From $9.99",
+  title: "Pricing — Free Voice Typing, Pro from $9.99/mo",
   description:
-    "Start free with 30 minutes a month, no credit card. Oravo Pro is $9.99/month or $99.99/year for unlimited voice typing and translation. Team plans from $8.99 per user.",
+    "Start free with 5,000 words, no credit card. Oravo Pro is $9.99/month or $99.99/year for unlimited voice typing and translation. Team plans from $8.99 per user.",
   alternates: { canonical: "https://oravo.ai/pricing" },
   openGraph: {
-    title: "Oravo Pricing — Free to start, Pro from $9.99",
-    description: "Unlimited voice typing for non-native English speakers. Free forever plan; cancel any time.",
+    title: "Pricing — Free Voice Typing, Pro from $9.99/mo",
+    description: "Start free with 5,000 words, no credit card. Oravo Pro is $9.99/month or $99.99/year for unlimited voice typing and translation. Team plans from $8.99 per user.",
     url: "https://oravo.ai/pricing",
   },
 };

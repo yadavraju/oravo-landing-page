@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Oravo Mobile App | Voice to Text for Android (iOS Coming Soon)",
+  title: { absolute: "Oravo Mobile — Voice to Text App for Android" },
   description:
-    "Voice-to-text that turns messy speech into ready-to-send text in any app. Auto punctuation, filler word removal, and real-time translation to English. Free during launch.",
+    "Voice to text for your phone: speak naturally and Oravo types ready-to-send text in any Android app, with auto punctuation and translation to English. iPhone coming soon.",
   keywords: [
     "oravo mobile app",
     "voice to text android",
@@ -17,22 +17,22 @@ export const metadata: Metadata = {
     "speech recognition android",
   ],
   openGraph: {
-    title: "Oravo Mobile App | Voice to Text",
+    title: "Oravo Mobile — Voice to Text App for Android",
     description:
-      "Voice-to-text that turns messy speech into ready-to-send text in any app. Free during launch.",
+      "Voice to text for your phone: speak naturally and Oravo types ready-to-send text in any Android app, with auto punctuation and translation to English. iPhone coming soon.",
     url: "https://oravo.ai/mobile",
     type: "website",
     images: ["/og-image.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Oravo Mobile App | Voice to Text",
+    title: "Oravo Mobile — Voice to Text App for Android",
     description:
-      "Speak naturally, send without editing. Voice-to-text for mobile.",
+      "Voice to text for your phone: speak naturally and Oravo types ready-to-send text in any Android app, with auto punctuation and translation to English. iPhone coming soon.",
     images: ["/og-image.png"],
   },
   alternates: {
-    canonical: "https://oravo.ai/mobile",
+    canonical: "https://oravo.ai/android",
   },
 };
 

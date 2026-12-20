@@ -9,6 +9,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { groq } from 'next-sanity'
 import { buildBreadcrumbJsonLd } from '@/lib/breadcrumbs'
+import { BLOG_SEO_OVERRIDES } from '@/lib/blogSeoOverrides'
 
 // Up to three other published posts, the ones sharing the most categories first.
 const relatedPostsQuery = groq`*[
@@ -52,16 +53,24 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     : '/og-image.png'
 
   // Use SEO fields if available, fallback to default values
-  const metaTitle = post.seo?.metaTitle || `${post.title} | Oravo.ai Blog`
-  const metaDescription = post.seo?.metaDescription || post.excerpt
+  // Sanity titles often already end in "| Oravo"; the root template would
+  // append it a second time, so strip it here and let the template add it once.
+  const override = BLOG_SEO_OVERRIDES[slug]
+  const metaTitle = override?.title ?? (post.seo?.metaTitle || post.title).replace(/\s*[|—–-]\s*Oravo(\.ai)?(\s+Blog)?\s*$/i, '')
+  const metaDescription = override?.description ?? (post.seo?.metaDescription || post.excerpt)
   const keywords = post.seo?.keywords || []
+  const canonical = `https://oravo.ai/blog/${slug}`
 
   return {
     title: metaTitle,
     description: metaDescription,
     keywords: keywords,
+    // Without this the post inherits no canonical; before, it inherited the
+    // homepage's, which told Google every post was a duplicate of "/".
+    alternates: { canonical },
     openGraph: {
-      title: post.seo?.metaTitle || post.title,
+      url: canonical,
+      title: metaTitle,
       description: metaDescription,
       type: 'article',
       publishedTime: post.publishedAt,
@@ -70,7 +79,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     twitter: {
       card: 'summary_large_image',
-      title: post.seo?.metaTitle || post.title,
+      title: metaTitle,
       description: metaDescription,
       images: [ogImage],
     },

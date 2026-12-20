@@ -9,9 +9,9 @@ import type { Metadata } from "next";
 import { buildBreadcrumbJsonLd } from "@/lib/breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "Blog - Oravo.ai",
+  title: "Voice Typing & Dictation Blog — Guides and Tips",
   description:
-    "Learn about voice dictation, productivity tips, and AI-powered writing tools from the Oravo.ai team. Write in English like a native speaker — just by talking.",
+    "Guides to voice typing and AI dictation: how to dictate in Gmail, Google Docs, Word and WhatsApp, the best dictation apps for Mac, Windows, Android and Linux, and tips for any accent.",
   keywords: [
     "voice dictation blog",
     "voice typing tips",
@@ -29,14 +29,14 @@ export const metadata: Metadata = {
     "Notta alternative",
   ],
   openGraph: {
-    title: "Blog - Oravo.ai",
+    title: "Oravo Blog — Voice Typing & Dictation Guides",
     description: "Tips, guides, and updates on AI voice typing and dictation.",
     url: "https://oravo.ai/blog",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Blog - Oravo.ai",
+    title: "Oravo Blog — Voice Typing & Dictation Guides",
     description: "Tips, guides, and updates on AI voice typing and dictation.",
   },
   alternates: {

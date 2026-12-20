@@ -10,7 +10,7 @@ import { DropCap, EssayPart, PullQuote } from "@/components/seo-pages/Essay";
 import { BLUSH, CANVAS, CLAY, PAPER, SAND, SHELL } from "@/components/seo-pages/SeoSections";
 
 export const metadata: Metadata = {
-  title: "Our Manifesto | Oravo",
+  title: "Our Manifesto",
   description:
     "Why voice? Why now? Discover how Oravo is transforming the way we interact with technology through privacy-focused, lightning-fast AI voice dictation.",
   openGraph: {
@@ -64,7 +64,7 @@ export default function ManifestoPage() {
           <h1 className="mt-6 font-serif text-[clamp(3.2rem,9vw,7rem)] font-normal leading-[0.98] tracking-[-0.035em] text-ink">
             <span className="block">
               <RevealWords text="Why Voice?" delay={0.05} />
-            </span>
+            </span>{" "}
             <span className="block text-accent">
               <DrawnUnderline>
                 <RevealWords text="Why Now?" delay={0.25} />

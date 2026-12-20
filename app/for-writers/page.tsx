@@ -11,9 +11,9 @@ import { MarketingShell } from "@/components/landing/MarketingShell";
 import { faqJsonLd } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Voice Typing for Writers | Beat Writer's Block | Oravo AI",
+  title: "Dictation Software for Writers — Draft by Voice",
   description:
-    "Beat writer's block by speaking your first draft. Get words flowing at the natural pace of human thought. Draft at speaking speed with AI voice dictation for authors and writers.",
+    "Draft novels, articles and blog posts by speaking. Oravo turns your spoken ideas into clean, punctuated prose in Google Docs, Word, Scrivener and any app. Beat the blank page.",
   keywords: [
     "voice typing for writers",
     "dictation for authors",
@@ -33,16 +33,16 @@ export const metadata: Metadata = {
     "writer productivity app",
   ],
   openGraph: {
-    title: "Voice Typing for Writers | Beat Writer's Block | Oravo AI",
+    title: "Dictation Software for Writers — Draft by Voice",
     description:
-      "Beat writer's block by speaking your first draft. Get words flowing at the natural pace of human thought.",
+      "Draft novels, articles and blog posts by speaking. Oravo turns your spoken ideas into clean, punctuated prose in Google Docs, Word, Scrivener and any app. Beat the blank page.",
     url: "https://oravo.ai/for-writers",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Voice Typing for Writers | Oravo AI",
-    description: "Beat writer's block by speaking your first draft. Draft at speaking speed.",
+    title: "Dictation Software for Writers — Draft by Voice",
+    description: "Draft novels, articles and blog posts by speaking. Oravo turns your spoken ideas into clean, punctuated prose in Google Docs, Word, Scrivener and any app. Beat the blank page.",
   },
   alternates: {
     canonical: "https://oravo.ai/for-writers",
@@ -109,7 +109,7 @@ const FAQS = [
   {
     question: "Does speaking really help with writer's block?",
     answer:
-      "For many writers, yes. Talking through an idea skips the pressure of the blank page: you explain the scene or argument the way you would to a friend, then shape it on the page afterwards.",
+      "For many writers, yes. Talking through an idea skips the pressure of the blank page: you explain the scene or argument the way you would to a friend, then shape it on the page afterward.",
   },
   {
     question: "Will my writing still sound like me?",
