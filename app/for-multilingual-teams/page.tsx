@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { AppWindow, ArrowLeftRight, Globe2, Hash, Mic2, Users, UsersRound, Zap } from "lucide-react";
+import { AppWindow, ArrowLeftRight, Globe2, Hash, Mic2, UsersRound, Zap } from "lucide-react";
 import { AudienceDemo } from "@/components/audience/AudienceDemo";
 import { AudienceHero } from "@/components/audience/AudienceHero";
 import { AudienceCta, AudienceFaq, LanguageRibbon, Statement } from "@/components/audience/AudienceSections";
@@ -71,11 +71,6 @@ const FEATURES = [
     description: "Slack, Gmail, Notion, Google Docs, Teams — Oravo works in any app with a text field. Your multilingual team can dictate anywhere they work.",
   },
   {
-    icon: <Users />,
-    title: "Enterprise Plan",
-    description: "See pricing for the Enterprise plan and the privacy policy for how voice is processed.",
-  },
-  {
     icon: <Zap />,
     title: "Faster Than Typing",
     description: "Most people speak far faster than they type. Multiply that by every team member across every language and the time adds up.",
@@ -123,11 +118,6 @@ const FAQS = [
     question: "Can team members use different languages simultaneously?",
     answer:
       "Yes. Each team member configures their own source and target language. One person speaks Japanese, another speaks Spanish — both output professional English (or any target language).",
-  },
-  {
-    question: "Is there a team/enterprise plan?",
-    answer:
-      "Yes. The Enterprise plan is $8.99 per user per month (minimum 3 users). See the pricing page, or contact us at hi@oravo.ai for larger teams.",
   },
 ];
 
@@ -236,7 +226,7 @@ export default function ForMultilingualTeamsPage() {
             title="Break Language Barriers Today"
             description="Give your global team the power to communicate in any language — effortlessly. Start with the free plan."
             primary={{ label: "Try Oravo free", href: "/download" }}
-            secondary={{ label: "Team pricing", href: "/pricing" }}
+            secondary={{ label: "See pricing", href: "/pricing" }}
             bullets={["multiple languages", "Real accents", "Works everywhere"]}
           />
         </div>

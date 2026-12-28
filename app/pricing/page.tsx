@@ -11,11 +11,11 @@ import { FAQ_ITEMS, FAQ_LEDE, FAQ_TITLE, faqJsonLd } from "@/lib/faq";
 export const metadata: Metadata = {
   title: "Pricing — Free Voice Typing, Pro from $9.99/mo",
   description:
-    "Start free with 5,000 words per month, no credit card. Oravo Pro is $9.99/month or $99.99/year for unlimited words for dictation and meetings. Team plans from $8.99 per user.",
+    "Start free with 5,000 words per month, no credit card. Oravo Pro is $9.99/month or $99.99/year for unlimited words for dictation and meetings.",
   alternates: { canonical: "https://oravo.ai/pricing" },
   openGraph: {
     title: "Pricing — Free Voice Typing, Pro from $9.99/mo",
-    description: "Start free with 5,000 words per month, no credit card. Oravo Pro is $9.99/month or $99.99/year for unlimited words for dictation and meetings. Team plans from $8.99 per user.",
+    description: "Start free with 5,000 words per month, no credit card. Oravo Pro is $9.99/month or $99.99/year for unlimited words for dictation and meetings.",
     url: "https://oravo.ai/pricing",
   },
 };

@@ -270,7 +270,7 @@ This website is heavily optimized for search engines with a focus on voice typin
 ### 2. Pricing Section
 - Monthly/Annual billing toggle
 - Animated price transitions
-- Pricing for Free, Pro, and Enterprise
+- Pricing for Free and Pro
 - All CTAs link to `/download`
 
 ### 3. FAQ Section

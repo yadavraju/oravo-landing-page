@@ -1,13 +1,13 @@
 "use client";
 
-import { Check, CircleHelp, LifeBuoy, Mic, Sparkles, Users } from "lucide-react";
+import { Check, CircleHelp, LifeBuoy, Mic, Sparkles } from "lucide-react";
 import { useState } from "react";
 import { Reveal } from "./Reveal";
 
 type Cycle = "month" | "year";
 
 type Plan = {
-  id: "starter" | "pro" | "team";
+  id: "starter" | "pro";
   label: string;
   blurb: string;
   monthly: number;
@@ -51,20 +51,6 @@ const PLANS: Plan[] = [
     ],
     cta: { label: "Start free trial", href: "/download" },
     note: "Trial starts on install · No credit card",
-  },
-  {
-    id: "team",
-    label: "Enterprise",
-    blurb: "Enterprise plan for teams. Minimum 3 users.",
-    monthly: 8.99,
-    yearly: 89.99,
-    unit: "/user/month",
-    allowance: { icon: Users, title: "Unlimited for every seat", detail: "Billed per user, 3 seats minimum" },
-    features: [
-      "Everything in Free",
-    ],
-    cta: { label: "Contact sales", href: "mailto:hi@oravo.ai?subject=Oravo%20Enterprise%20inquiry" },
-    note: "We reply within one business day",
   },
 ];
 
@@ -117,7 +103,7 @@ function PlanCard({ plan, cycle, index }: { plan: Plan; cycle: Cycle; index: num
   const { dollars, cents } = splitPrice(perMonth);
 
   return (
-    <Reveal delay={index * 0.06} className="flex w-full flex-col text-left sm:w-[19.5rem] sm:shrink-0">
+    <Reveal delay={index * 0.06} className="flex w-full flex-col text-left sm:w-[19.5rem] sm:shrink">
       {/* The strip above every card, filled on one, so all cards start their content on one line. */}
       <div
         className={`flex h-[3.25rem] items-start justify-between gap-2 rounded-t-2xl px-4 pt-2.5 font-display text-[11.5px] font-semibold ${
@@ -159,7 +145,7 @@ function PlanCard({ plan, cycle, index }: { plan: Plan; cycle: Cycle; index: num
         </p>
         {/* Fixed height so switching cycle does not shunt the cards. */}
         <p className="mt-1.5 h-4 font-display text-[11.5px] tabular-nums text-ink-faint">
-          {yearly && !free ? `$${plan.yearly.toFixed(2)} billed yearly${plan.id === "team" ? " per user" : ""}` : ""}
+          {yearly && !free ? `$${plan.yearly.toFixed(2)} billed yearly` : ""}
         </p>
 
         <a href={plan.cta.href} className={`mt-4 w-full !h-11 !text-[14px] ${featured ? "btn-primary" : "btn-secondary !border-line"}`}>
@@ -197,7 +183,7 @@ export function PricingPlans() {
       </Reveal>
 
       <div className="mt-10 w-full overflow-x-auto sm:mt-12 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-        <div className="mx-auto flex w-full flex-col gap-4 px-5 sm:w-max sm:flex-row sm:gap-5 sm:px-8">
+        <div className="mx-auto flex w-full flex-col gap-4 px-5 sm:max-w-[708px] sm:flex-row sm:gap-5 sm:px-8">
           {PLANS.map((plan, i) => (
             <PlanCard key={plan.id} plan={plan} cycle={cycle} index={i} />
           ))}

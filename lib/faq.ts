@@ -101,7 +101,7 @@ export const HOME_FAQ_ITEMS: FaqItem[] = [
   {
     question: "Is Oravo free?",
     answer:
-      "Yes. The Free plan gives you 5,000 words per month, with no credit card. Oravo Pro is $9.99 a month or $99.99 a year for unlimited words for dictation and meetings, and team plans start at $8.99 per user.",
+      "Yes. The Free plan gives you 5,000 words per month, with no credit card. Oravo Pro is $9.99 a month or $99.99 a year for unlimited words for dictation and meetings.",
   },
   {
     question: "Is Oravo available on iPhone?",
