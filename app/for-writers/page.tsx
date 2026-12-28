@@ -77,8 +77,8 @@ const FEATURES = [
   },
   {
     icon: <Languages />,
-    title: "60+ Languages",
-    description: "Write in any of 60+ languages. Perfect for multilingual authors or translation workflows.",
+    title: "Multiple Languages",
+    description: "Write in many languages. Perfect for multilingual authors or translation workflows.",
   },
 ];
 

@@ -77,7 +77,7 @@ const FEATURES = [
   {
     title: "Privacy First",
     description:
-      "Built with privacy in mind, with an offline dictation mode on Pro. Our privacy policy spells out exactly how audio is processed.",
+      "Privacy Mode keeps dictation history on your device. Our privacy policy explains how audio is processed.",
   },
   {
     title: "Universal Compatibility",
@@ -114,7 +114,7 @@ const FAQS: FaqItem[] = [
   },
   {
     question: "Can I use it offline?",
-    answer: "Yes. Oravo Pro includes an offline dictation mode, so you can keep dictating on your Windows PC without an internet connection.",
+    answer: "No. Oravo requires an internet connection for dictation.",
   },
 ];
 

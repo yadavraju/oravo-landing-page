@@ -136,7 +136,7 @@ const FAQS = [
   {
     question: "Which languages can I speak in?",
     answer:
-      "Oravo supports 60+ languages including Spanish, Hindi, Mandarin, Japanese, Korean, Arabic, Portuguese, French, German, Italian, Russian, and more. New languages are added regularly.",
+      "Oravo supports multiple languages including Spanish, Hindi, Mandarin, Japanese, Korean, Arabic, Portuguese, French, German, Italian, Russian, and more. New languages are added regularly.",
   },
   {
     question: "Will it understand my accent when I speak English?",
@@ -212,7 +212,7 @@ export default function ForNonNativeSpeakersPage() {
             title="You know exactly what you mean. Now it reads that way."
             body="Your expertise shouldn't be hidden behind second-guessed grammar. Say it the way you'd explain it to a colleague in your own language, and send English you're proud of."
             pointsLabel="Every time you speak"
-            points={["Translated from 60+ languages", "Grammar and phrasing fixed", "Tone matched to the app", "Typed where your cursor is"]}
+            points={["Translated from multiple languages", "Grammar and phrasing fixed", "Tone matched to the app", "Typed where your cursor is"]}
           />
         </div>
       </Band>

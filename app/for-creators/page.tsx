@@ -124,7 +124,7 @@ const FAQS = [
   },
   {
     question: "Can I dictate in different languages?",
-    answer: "Yes, Oravo supports 60+ languages. Perfect for multilingual creators or reaching global audiences.",
+    answer: "Yes, Oravo supports multiple languages. Perfect for multilingual creators or reaching global audiences.",
   },
   {
     question: "Will it work with my content management tools?",

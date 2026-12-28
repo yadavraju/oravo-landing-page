@@ -17,7 +17,7 @@ const REASONS = [
   },
   {
     title: "Real translation, not just dictation",
-    body: "Speak in 60+ languages, including Spanish, Hindi, Mandarin and Arabic, and get polished English where your cursor is. Two-way, in real time.",
+    body: "Speak in multiple languages, including Spanish, Hindi, Mandarin and Arabic, and get polished English where your cursor is. Two-way, in real time.",
   },
   {
     title: "Custom vocabulary on the free plan",

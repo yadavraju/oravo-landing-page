@@ -78,7 +78,7 @@ const FAQS: FaqItem[] = [
   },
   {
     question: "Can I use it offline?",
-    answer: "Yes. Oravo Pro includes an offline dictation mode, so you can keep dictating on your Mac without an internet connection.",
+    answer: "No. Oravo requires an internet connection for dictation.",
   },
 ];
 
@@ -134,8 +134,8 @@ export default function SpeechToTextMacPage() {
                   description: "AI speech recognition built to beat Apple's built-in dictation, especially for accents.",
                 },
                 {
-                  title: "60+ Languages",
-                  description: "Speak in any of 60+ languages and get clean text, or polished English if you prefer.",
+                  title: "Multiple Languages",
+                  description: "Speak in many languages and get clean text, or polished English if you prefer.",
                 },
                 {
                   title: "Auto Formatting",
@@ -143,7 +143,7 @@ export default function SpeechToTextMacPage() {
                 },
                 {
                   title: "Privacy First",
-                  description: "Built with privacy in mind, plus an offline dictation mode on Pro for when you'd rather stay off the network.",
+                  description: "Privacy Mode keeps your dictation history on your device.",
                 },
                 {
                   title: "Works Everywhere",
@@ -210,9 +210,9 @@ export default function SpeechToTextMacPage() {
                 { feature: "Accuracy with accents", values: ["Built for accented speech", "Tuned for standard accents"] },
                 { feature: "Real-time translation", values: [true, false] },
                 { feature: "Auto punctuation", values: ["Smart AI", "Basic"] },
-                { feature: "Languages supported", values: ["60+, with translation", "Dictation only"] },
+                { feature: "Languages supported", values: ["Multiple, with translation", "Dictation only"] },
                 { feature: "Tone that matches the app", values: [true, false] },
-                { feature: "Works offline", values: ["Offline mode (Pro)", "Limited"] },
+                { feature: "Works offline", values: [false, "Limited"] },
               ]}
             />
             <Reveal delay={0.1}>

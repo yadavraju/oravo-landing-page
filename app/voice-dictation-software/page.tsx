@@ -71,13 +71,13 @@ const FAQS: FaqItem[] = [
 ];
 
 const FEATURES = [
-  { icon: Target, title: "AI-Powered Accuracy", description: "State-of-the-art speech recognition that learns your voice and holds up with accents." },
+  { icon: Target, title: "AI-Powered Accuracy", description: "AI dictation built for multilingual speakers." },
   { icon: Languages, title: "Real-Time Translation", description: "Dictate in Spanish, Chinese, Hindi—get perfect English text. Built for global teams." },
   { icon: PenLine, title: "Smart Formatting", description: "Automatic punctuation, paragraphs, and capitalization. Professional output with minimal editing." },
   {
     icon: Lock,
     title: "Privacy-First",
-    description: "Your dictation is never used to train our models, and the privacy policy spells out how voice is processed, so your team can review it first.",
+    description: "Privacy Mode keeps dictation history on your device. Review the privacy policy for details on processing and retention.",
   },
   { icon: Briefcase, title: "Works Everywhere", description: "Google Docs, Microsoft Office, Slack, Gmail, CRM systems—dictate in any application." },
   { icon: BookA, title: "Custom Vocabulary", description: "Add industry terms, names, and jargon to your dictionary for perfect recognition." },
@@ -91,7 +91,7 @@ const MADE_FOR = [
 ];
 
 const DRAGON = [
-  { label: "Translation", oravo: "Speak 60+ languages, type English", other: "Not included" },
+  { label: "Translation", oravo: "Speak multiple languages, type English", other: "Not included" },
   { label: "Platforms", oravo: "Mac, Windows and Android", other: "Windows-first" },
   { label: "Pricing", oravo: "Free plan, Pro from $9.99/mo", other: "Paid license" },
 ];
@@ -117,7 +117,7 @@ export default function VoiceDictationSoftwarePage() {
         description="Professional voice dictation software powered by AI. Dictate documents, emails, and notes 3x faster than typing. Perfect for non-native English speakers."
         primary={{ label: "Try free", href: "/download" }}
         secondary={{ label: "See demo", href: "/how-to-use" }}
-        note="Mac & Windows · 60+ languages · Custom vocabulary"
+        note="Mac & Windows · multiple languages · Custom vocabulary"
         doodles={["notebook", "scales"]}
         visual={<MemoDictationDemo />}
       />

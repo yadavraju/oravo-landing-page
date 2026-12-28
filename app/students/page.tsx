@@ -36,7 +36,7 @@ const STEPS = [
   {
     time: "Step 2",
     title: "Download the App",
-    description: "Choose where you want to use Oravo: available now on macOS, Windows and Android, with iOS and Linux coming soon.",
+    description: "Choose where you want to use Oravo: available now on macOS, Windows and Android, with iOS coming soon.",
   },
   {
     time: "Step 3",
@@ -93,7 +93,7 @@ export default function StudentsPage() {
             title="Everything in Pro, at half the price."
             body={
               <>
-                Dictate essays, lecture notes and discussion posts at speaking speed, in 60+ languages.{" "}
+                Dictate essays, lecture notes and discussion posts at speaking speed, in multiple languages.{" "}
                 <a href="/for-students" className="font-semibold text-primary-500 underline-offset-4 hover:underline">
                   See how students use Oravo
                 </a>

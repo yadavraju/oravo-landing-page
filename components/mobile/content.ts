@@ -9,21 +9,21 @@ export const MOBILE_FAQS: FaqItem[] = [
   {
     question: "What devices and Android versions are supported?",
     answer:
-      "Oravo supports Android OS 13 or newer on phones and tablets from all major manufacturers. While Oravo supports tablets and foldables, the experience is optimized for phones.",
+      "Oravo supports Android OS 7 or newer on phones and tablets from all major manufacturers. While Oravo supports tablets and foldables, the experience is optimized for phones.",
   },
   {
     question: "How much does Oravo for Android cost?",
-    answer: "Unlimited dictation on Android is free for all users at launch. Pro features will be available on our paid plans in the future.",
+    answer: "The Free plan includes 5,000 words per month. Pro includes unlimited words for dictation and meetings.",
   },
   {
     question: "Which features are available on Android at launch?",
     answer:
-      "Android supports the core Oravo experience including: unlimited dictation, auto punctuation, filler word removal, self-corrections, numbered lists, and 60+ languages with real-time translation.",
+      "Android supports the core Oravo experience including dictation, auto punctuation, filler word removal, self-corrections, numbered lists, and multiple languages with real-time translation.",
   },
   {
     question: "What languages does Oravo support?",
     answer:
-      "Oravo supports 60+ languages including Spanish, Portuguese, French, Italian, Hindi, Chinese, Japanese, Korean, Russian, Arabic, and more. For best results, we recommend selecting your preferred language(s) in Settings.",
+      "Oravo supports multiple languages including Spanish, Portuguese, French, Italian, Hindi, Chinese, Japanese, Korean, Russian, Arabic, and more. For best results, we recommend selecting your preferred language(s) in Settings.",
   },
   {
     question: "Is Oravo available on iPhone?",

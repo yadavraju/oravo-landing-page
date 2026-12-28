@@ -7,7 +7,7 @@ export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: { absolute: "Download Oravo — Free for Mac, Windows & Android" },
-  description: "Download Oravo free for macOS, Windows and Android. AI voice typing in any app plus AI meeting notes, in 60+ languages. Start with the free plan, no credit card.",
+  description: "Download Oravo free for macOS, Windows and Android. AI voice typing in any app plus AI meeting notes, in multiple languages. Start with the free plan, no credit card.",
   keywords: [
     'download voice dictation software',
     'Oravo download',
@@ -22,14 +22,14 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Download Oravo — Free for Mac, Windows & Android",
-    description: "Download Oravo free for macOS, Windows and Android. AI voice typing in any app plus AI meeting notes, in 60+ languages. Start with the free plan, no credit card.",
+    description: "Download Oravo free for macOS, Windows and Android. AI voice typing in any app plus AI meeting notes, in multiple languages. Start with the free plan, no credit card.",
     url: 'https://oravo.ai/download',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: "Download Oravo — Free for Mac, Windows & Android",
-    description: "Download Oravo free for macOS, Windows and Android. AI voice typing in any app plus AI meeting notes, in 60+ languages. Start with the free plan, no credit card.",
+    description: "Download Oravo free for macOS, Windows and Android. AI voice typing in any app plus AI meeting notes, in multiple languages. Start with the free plan, no credit card.",
   },
   alternates: {
     canonical: 'https://oravo.ai/download',

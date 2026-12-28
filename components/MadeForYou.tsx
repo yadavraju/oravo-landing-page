@@ -110,7 +110,7 @@ const featuredPersonas = [
     label: "Healthcare",
     title: "Healthcare",
     description:
-      "Faster documentation with privacy in mind. Compliance-ready, with medical terminology recognition built in.",
+      "Dictate documentation and add medical terms to your dictionary.",
     href: "/for-healthcare",
     icon: (
       <svg

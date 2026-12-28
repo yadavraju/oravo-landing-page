@@ -13,7 +13,7 @@ import { faqJsonLd, type FaqItem } from "@/lib/faq";
 export const metadata: Metadata = {
   title: "Voice Typing with Translation — Speak Any Language",
   description:
-    "Speak Spanish, French, German, Hindi or 60+ other languages and Oravo types fluent English straight into Gmail, Slack or any app. Real-time voice typing with translation.",
+    "Speak Spanish, French, German, Hindi or other supported languages and Oravo types fluent English straight into Gmail, Slack or any app. Real-time voice typing with translation.",
   keywords: [
     "voice typing translation",
     "voice typing with translation",
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Voice Typing with Translation — Speak Any Language",
-    description: "Speak Spanish, French, German, Hindi or 60+ other languages and Oravo types fluent English straight into Gmail, Slack or any app. Real-time voice typing with translation.",
+    description: "Speak Spanish, French, German, Hindi or other supported languages and Oravo types fluent English straight into Gmail, Slack or any app. Real-time voice typing with translation.",
     url: "https://oravo.ai/voice-typing-with-translation",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Voice Typing with Translation — Speak Any Language",
-    description: "Speak Spanish, French, German, Hindi or 60+ other languages and Oravo types fluent English straight into Gmail, Slack or any app. Real-time voice typing with translation.",
+    description: "Speak Spanish, French, German, Hindi or other supported languages and Oravo types fluent English straight into Gmail, Slack or any app. Real-time voice typing with translation.",
   },
   alternates: {
     canonical: "https://oravo.ai/voice-typing-with-translation",
@@ -103,7 +103,7 @@ const FAQS: FaqItem[] = [
   },
   {
     question: "Can I speak in one language and get text in another (not English)?",
-    answer: "Yes! While English is the most popular target, you can translate between Oravo's 60+ supported languages. Speak in Spanish, get German text, for example.",
+    answer: "Yes. Choose a supported target language in Settings > Target Language to translate your speech into a language other than English.",
   },
   {
     question: "Is there a delay in translation?",
@@ -135,12 +135,12 @@ export default function VoiceTypingWithTranslationPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbs) }} />
 
       <SeoHero
-        eyebrow="60+ Languages"
+        eyebrow="Multiple languages"
         lines={[{ text: "Voice Typing" }, { text: "with Translation", accent: true }]}
         description="Speak in Spanish, Hindi, Chinese, and get perfect English text. Real-time translation as you dictate. Built for non-native English speakers."
         primary={{ label: "Try Free", href: "/download" }}
         secondary={{ label: "See Demo", href: "/how-to-use" }}
-        ticks={["60+ languages", "Real-time translation", "Free trial"]}
+        ticks={["multiple languages", "Real-time translation", "Free trial"]}
         doodle="globe"
         visual={<TranslationDemo />}
       />
@@ -174,7 +174,7 @@ export default function VoiceTypingWithTranslationPage() {
             />
             <Reveal delay={0.1}>
               <p className="max-w-[260px] font-display text-[13.5px] leading-relaxed text-ink-soft lg:text-right">
-                <span className="font-serif text-[40px] leading-none text-ink">60+</span>
+                <span className="font-serif text-[40px] leading-none text-ink">Many</span>
                 <br />
                 languages, including Korean, Vietnamese, Thai, Polish, Turkish, and more.
               </p>
@@ -229,7 +229,7 @@ export default function VoiceTypingWithTranslationPage() {
         description="Speak your language, type English, and communicate faster."
         primary={{ label: "Download Free", href: "/download" }}
         doodle="globe"
-        footnote={["60+ languages", "Real-time translation", "Free trial"]}
+        footnote={["multiple languages", "Real-time translation", "Free trial"]}
       />
     </MarketingShell>
   );

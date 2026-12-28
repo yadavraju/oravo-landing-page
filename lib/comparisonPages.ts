@@ -51,12 +51,11 @@ export const wispFlowConfig: ComparisonPageConfig = {
     { feature: "Auto formatting", oravo: true, competitor: true },
     { feature: "Filler word removal", oravo: true, competitor: true },
     { feature: "Style / tone matching", oravo: true, competitor: true },
-    { feature: "Real-time two-way translation", oravo: "60+ languages", competitor: false },
-    { feature: "Accent optimization", oravo: "100+ accents", competitor: "Limited" },
+    { feature: "Real-time two-way translation", oravo: "multiple languages", competitor: false },
     { feature: "Custom dictionary", oravo: true, competitor: true },
-    { feature: "Cross-platform (Mac, Windows, Android, iOS, Linux)", oravo: true, competitor: true },
+    { feature: "Cross-platform (Mac, Windows, Android)", oravo: true, competitor: true },
     { feature: "Monthly price", oravo: "$9.99/mo", competitor: "$15/mo" },
-    { feature: "Free plan", oravo: "5,000 words free", competitor: "2,000 words free" },
+    { feature: "Free plan", oravo: "5,000 words free per month", competitor: "2,000 words free" },
   ],
 
   differentiatorTitle: "Where Oravo Pulls Ahead",
@@ -66,12 +65,12 @@ export const wispFlowConfig: ComparisonPageConfig = {
     {
       title: "Real-Time Translation",
       description:
-        "Speak in your native language and get perfect English output — or translate between 60+ language pairs in real time. Wispr Flow doesn't offer translation.",
+        "Speak in your native language and get perfect English output — with translation into English. Wispr Flow doesn't offer translation.",
     },
     {
-      title: "100+ Accent Profiles",
+      title: "Accent Support",
       description:
-        "Oravo is optimized for non-native speakers with 100+ accent profiles for higher accuracy. No voice training required.",
+        "Oravo supports multilingual dictation and smart formatting across your apps.",
     },
     {
       title: "33% Lower Price",
@@ -79,20 +78,20 @@ export const wispFlowConfig: ComparisonPageConfig = {
         "Oravo Pro is $9.99/mo vs Wispr Flow at $15/mo — with more features included. Same quality, better value.",
     },
     {
-      title: "Zero Data Retention",
+      title: "Privacy Mode",
       description:
-        "Your voice data is never stored. Oravo processes everything locally with end-to-end encryption and privacy-first architecture.",
+        "Privacy Mode keeps dictation history on your device. Read the privacy policy for processing and retention details.",
     },
   ],
 
-  oravoPricing: { plan: "Pro — unlimited voice typing", price: "$9.99/mo", note: "5,000 words free on the free plan" },
+  oravoPricing: { plan: "Pro — unlimited voice typing", price: "$9.99/mo", note: "5,000 words free per month on the free plan" },
   competitorPricing: { plan: "Pro plan", price: "$15/mo", note: "2,000 words on free plan" },
 
   faqs: [
     {
       question: "Is Oravo really better than Wispr Flow?",
       answer:
-        "Both are excellent voice typing tools. Oravo offers additional features like real-time translation, 100+ accent profiles, and cross-platform support — all at a lower price point ($9.99/mo vs $15/mo).",
+        "Oravo supports multilingual dictation and smart formatting across your apps.",
     },
     {
       question: "Can I switch from Wispr Flow to Oravo easily?",
@@ -107,13 +106,13 @@ export const wispFlowConfig: ComparisonPageConfig = {
     {
       question: "Is Oravo good for non-native English speakers?",
       answer:
-        "This is where Oravo truly shines. With 100+ accent profiles and real-time translation from 60+ languages, it's built specifically for multilingual users and non-native speakers.",
+        "Oravo supports multilingual dictation and smart formatting across your apps.",
     },
   ],
 
   ctaTitle: "Try Oravo Free",
   ctaDescription:
-    "See why thousands are switching from Wispr Flow. Get real-time translation, accent support, and cross-platform voice typing — all at a lower price.",
+    "Try translation, accent support, and cross-platform voice typing.",
   ctaButtonText: "Try Oravo Free",
   ctaButtonHref: "/download",
 };
@@ -136,13 +135,12 @@ export const willowVoiceConfig: ComparisonPageConfig = {
     { feature: "Style matching", oravo: true, competitor: true },
     { feature: "Context awareness", oravo: true, competitor: true },
     { feature: "System-wide voice typing", oravo: true, competitor: true },
-    { feature: "Real-time two-way translation", oravo: "60+ languages", competitor: false },
-    { feature: "Accent profiles", oravo: "100+", competitor: "Limited" },
+    { feature: "Real-time two-way translation", oravo: "multiple languages", competitor: false },
     { feature: "Android app", oravo: true, competitor: false },
-    { feature: "iOS app", oravo: true, competitor: true },
+    { feature: "iOS app", oravo: false, competitor: true },
     { feature: "Windows support", oravo: true, competitor: false },
     { feature: "Monthly price", oravo: "$9.99/mo", competitor: "$15/mo" },
-    { feature: "Free plan", oravo: "5,000 words free", competitor: "Limited trial" },
+    { feature: "Free plan", oravo: "5,000 words free per month", competitor: "Limited trial" },
   ],
 
   differentiatorTitle: "Why Users Choose Oravo",
@@ -152,17 +150,17 @@ export const willowVoiceConfig: ComparisonPageConfig = {
     {
       title: "Two-Way Translation",
       description:
-        "Speak in Spanish, get English. Speak in Japanese, get French. Oravo translates between 60+ language pairs in real time — Willow Voice doesn't.",
+        "Speak in a supported language and get English text.",
     },
     {
-      title: "100+ Accent Profiles",
+      title: "Accent Support",
       description:
-        "Oravo adapts to your accent automatically. Whether you speak English with an Indian, Brazilian, or Korean accent, accuracy stays above 97%.",
+        "Oravo is built for multilingual speakers and supports custom vocabulary.",
     },
     {
       title: "Windows Support",
       description:
-        "Oravo works on both Mac and Windows. Willow Voice has an iOS app advantage, but Oravo covers the desktop platforms where most professional work happens.",
+        "Oravo is available on Mac, Windows and Android.",
     },
     {
       title: "Better Value",
@@ -172,18 +170,18 @@ export const willowVoiceConfig: ComparisonPageConfig = {
     {
       title: "Privacy First",
       description:
-        "Zero data retention, local processing, and end-to-end encryption. Your voice and text never leave your device.",
+        "Privacy Mode keeps dictation history on your device. Read the privacy policy for processing and retention details.",
     },
   ],
 
-  oravoPricing: { plan: "Pro — unlimited voice typing", price: "$9.99/mo", note: "5,000 words free on the free plan" },
+  oravoPricing: { plan: "Pro — unlimited voice typing", price: "$9.99/mo", note: "5,000 words free per month on the free plan" },
   competitorPricing: { plan: "Pro plan", price: "$15/mo", note: "Limited free trial" },
 
   faqs: [
     {
       question: "How does Oravo compare to Willow Voice?",
       answer:
-        "Both offer AI dictation with style matching and context awareness. Oravo adds real-time translation (60+ languages), 100+ accent profiles, and Windows support — at $9.99/mo vs $15/mo.",
+        "Oravo supports multilingual dictation and smart formatting across your apps.",
     },
     {
       question: "Does Willow Voice have features Oravo doesn't?",
@@ -193,7 +191,7 @@ export const willowVoiceConfig: ComparisonPageConfig = {
     {
       question: "Can I use Oravo if I'm a non-native English speaker?",
       answer:
-        "Absolutely — Oravo is built for non-native speakers. With 100+ accent profiles and real-time translation, you can speak in your native language and get professionally written English.",
+        "Oravo supports multilingual dictation and smart formatting across your apps.",
     },
   ],
 
@@ -221,13 +219,13 @@ export const dragonConfig: ComparisonPageConfig = {
     { feature: "Voice dictation", oravo: true, competitor: true },
     { feature: "Specialized vocabularies", oravo: "Context-aware AI", competitor: "Manual training" },
     { feature: "Voice training required", oravo: "None", competitor: "Hours of training" },
-    { feature: "Real-time translation", oravo: "60+ languages", competitor: false },
+    { feature: "Real-time translation", oravo: "multiple languages", competitor: false },
     { feature: "AI auto-formatting", oravo: true, competitor: "Basic" },
     { feature: "Cross-platform", oravo: "Mac + Windows", competitor: "Windows only" },
-    { feature: "Cloud-free / local processing", oravo: true, competitor: true },
+    { feature: "Cloud-free / local processing", oravo: false, competitor: true },
     { feature: "Setup time", oravo: "2 minutes", competitor: "Hours" },
     { feature: "Price", oravo: "$9.99/mo", competitor: "$500+ one-time" },
-    { feature: "Free plan", oravo: "5,000 words free", competitor: false },
+    { feature: "Free plan", oravo: "5,000 words free per month", competitor: false },
     { feature: "Regular AI updates", oravo: true, competitor: "Discontinued updates" },
   ],
 
@@ -248,7 +246,7 @@ export const dragonConfig: ComparisonPageConfig = {
     {
       title: "Real-Time Translation",
       description:
-        "Something Dragon never offered: speak in one language, type in another. Oravo translates between 60+ language pairs instantly.",
+        "Speak in a supported language and get English text.",
     },
     {
       title: "Works on Mac",
@@ -267,19 +265,19 @@ export const dragonConfig: ComparisonPageConfig = {
     },
   ],
 
-  oravoPricing: { plan: "Pro — unlimited voice typing", price: "$9.99/mo", note: "5,000 words free on the free plan" },
+  oravoPricing: { plan: "Pro — unlimited voice typing", price: "$9.99/mo", note: "5,000 words free per month on the free plan" },
   competitorPricing: { plan: "One-time purchase", price: "$500+", note: "Medical editions $1,500+" },
 
   faqs: [
     {
       question: "Is Oravo as accurate as Dragon?",
       answer:
-        "Oravo achieves 97%+ accuracy out of the box — without the hours of voice training Dragon requires. Modern AI transcription has surpassed traditional speech recognition in both accuracy and ease of use.",
+        "Oravo is built for multilingual speakers and supports custom vocabulary.",
     },
     {
       question: "Can Oravo handle medical terminology like Dragon Medical?",
       answer:
-        "Yes. Oravo's AI recognizes medical terminology, drug names, and clinical abbreviations automatically. Oravo is compliance-ready on every plan, so there is no separate medical edition to buy.",
+        "You can add medical terms to your dictionary. Review your organization’s policies and the privacy policy before using patient information.",
     },
     {
       question: "Is Dragon still being updated?",
@@ -321,11 +319,11 @@ export const otterAiConfig: ComparisonPageConfig = {
     { feature: "Meeting recorder (no bot joins)", oravo: true, competitor: "Bot joins meeting" },
     { feature: "AI auto-formatting", oravo: true, competitor: false },
     { feature: "Style / tone matching", oravo: true, competitor: false },
-    { feature: "Real-time translation", oravo: "60+ languages", competitor: false },
+    { feature: "Real-time translation", oravo: "multiple languages", competitor: false },
     { feature: "System-wide voice keyboard", oravo: true, competitor: false },
     { feature: "Works in Slack, Gmail, Notion", oravo: true, competitor: false },
     { feature: "Price", oravo: "$9.99/mo", competitor: "$16.99/mo" },
-    { feature: "Free plan", oravo: "5,000 words free", competitor: "Limited" },
+    { feature: "Free plan", oravo: "5,000 words free per month", competitor: "Limited" },
   ],
 
   differentiatorTitle: "Voice Typing + Meeting Notes — All in One",
@@ -335,7 +333,7 @@ export const otterAiConfig: ComparisonPageConfig = {
     {
       title: "Meeting Recording Without the Bot",
       description:
-        "Oravo records and transcribes your meetings without an awkward bot joining the call. Your colleagues won't even know you're recording — it captures audio directly from your device.",
+        "Oravo records through your microphone. Remote voices may be missed when you wear headphones. Obtain participants’ consent before recording.",
     },
     {
       title: "Voice Typing + Meeting Notes",
@@ -350,12 +348,12 @@ export const otterAiConfig: ComparisonPageConfig = {
     {
       title: "Translation Built In",
       description:
-        "Speak in your language, get output in another. 60+ language pairs with real-time translation. Otter.ai only supports English transcription.",
+        "Speak in your language, get output in another. Translate speech into English. Otter.ai only supports English transcription.",
     },
     {
       title: "Privacy First",
       description:
-        "Oravo processes locally with zero data retention. No bot joining your calls, no recordings stored in the cloud. Your meetings stay private.",
+        "Read the privacy policy for details about how meeting data is processed and retained.",
     },
     {
       title: "One Tool, Not Two",
@@ -364,19 +362,19 @@ export const otterAiConfig: ComparisonPageConfig = {
     },
   ],
 
-  oravoPricing: { plan: "Pro — voice typing + meeting notes", price: "$9.99/mo", note: "5,000 words free on the free plan" },
+  oravoPricing: { plan: "Pro — voice typing + meeting notes", price: "$9.99/mo", note: "5,000 words free per month on the free plan" },
   competitorPricing: { plan: "Pro plan", price: "$16.99/mo", note: "Free plan with limits" },
 
   faqs: [
     {
       question: "Should I use Oravo or Otter.ai?",
       answer:
-        "Oravo does everything Otter.ai does — meeting transcription, speaker identification, and summaries — plus system-wide voice typing in any app. And Oravo's meeting recorder doesn't join as a bot, so there's no awkward notification for other participants.",
+        "Oravo offers meeting transcription, summaries and voice typing. Obtain participants’ consent before recording.",
     },
     {
       question: "How does Oravo record meetings without a bot?",
       answer:
-        "Oravo captures audio directly from your device — no bot needs to join the call. This means no awkward 'Otter.ai is joining' notification, no permission issues, and a more natural meeting experience for everyone.",
+        "Oravo records through your microphone. Remote voices may be missed when you wear headphones. Obtain participants’ consent before recording.",
     },
     {
       question: "Can Oravo transcribe meetings like Otter.ai?",
@@ -386,7 +384,7 @@ export const otterAiConfig: ComparisonPageConfig = {
     {
       question: "Is Oravo cheaper than Otter.ai?",
       answer:
-        "Yes. Oravo Pro is $9.99/mo vs Otter.ai Pro at $16.99/mo. Oravo also includes 5,000 words free on the free plan, and you get both voice typing and meeting notes in one tool.",
+        "Yes. Oravo Pro is $9.99/mo vs Otter.ai Pro at $16.99/mo. Oravo also includes 5,000 words free per month on the free plan, and you get both voice typing and meeting notes in one tool.",
     },
   ],
 
@@ -414,12 +412,11 @@ export const googleVoiceTypingConfig: ComparisonPageConfig = {
     { feature: "Auto formatting & punctuation", oravo: true, competitor: "Basic" },
     { feature: "Filler word removal", oravo: true, competitor: false },
     { feature: "Style / tone matching", oravo: true, competitor: false },
-    { feature: "Real-time two-way translation", oravo: "60+ languages", competitor: false },
-    { feature: "Accent optimization", oravo: "100+ accents", competitor: false },
+    { feature: "Real-time two-way translation", oravo: "multiple languages", competitor: false },
     { feature: "Custom dictionary", oravo: true, competitor: false },
-    { feature: "Cross-platform (Mac, Windows, Android, iOS)", oravo: true, competitor: "Chrome / Android only" },
+    { feature: "Cross-platform (Mac, Windows, Android)", oravo: true, competitor: "Chrome / Android only" },
     { feature: "Monthly price", oravo: "$9.99/mo", competitor: "Free" },
-    { feature: "Free plan", oravo: "5,000 words free", competitor: "Fully free" },
+    { feature: "Free plan", oravo: "5,000 words free per month", competitor: "Fully free" },
   ],
 
   differentiatorTitle: "Beyond Basic Dictation",
@@ -434,12 +431,12 @@ export const googleVoiceTypingConfig: ComparisonPageConfig = {
     {
       title: "Real-Time Translation",
       description:
-        "Speak in your native language and get output in English — or any of 60+ language pairs. Google Voice Typing has zero translation capability.",
+        "Speak in your native language and get output in English — using translation. Google Voice Typing has zero translation capability.",
     },
     {
       title: "Accent Optimization",
       description:
-        "Oravo is optimized for 100+ accents, delivering 97%+ accuracy for non-native speakers. Google Voice Typing struggles with heavy accents and offers no accent profiles.",
+        "Oravo is built for multilingual speakers and supports custom vocabulary.",
     },
     {
       title: "Intelligent Formatting",
@@ -448,7 +445,7 @@ export const googleVoiceTypingConfig: ComparisonPageConfig = {
     },
   ],
 
-  oravoPricing: { plan: "Pro — unlimited voice typing", price: "$9.99/mo", note: "5,000 words free on the free plan" },
+  oravoPricing: { plan: "Pro — unlimited voice typing", price: "$9.99/mo", note: "5,000 words free per month on the free plan" },
   competitorPricing: { plan: "Free (built into Chrome/Android)", price: "Free", note: "No premium tier available" },
 
   faqs: [
@@ -465,12 +462,12 @@ export const googleVoiceTypingConfig: ComparisonPageConfig = {
     {
       question: "Is Oravo more accurate than Google Voice Typing?",
       answer:
-        "For native English speakers, both are highly accurate. For non-native speakers, Oravo is significantly better thanks to 100+ accent profiles. It also handles technical terminology and proper nouns more reliably with custom dictionary support.",
+        "Oravo supports multilingual dictation and smart formatting across your apps.",
     },
     {
       question: "Can I use Oravo on Android like Google Voice Typing?",
       answer:
-        "Yes. Oravo works on Android, iOS, Mac, Windows, and Linux — with the same features across all platforms. Google Voice Typing is limited to Chrome and Android.",
+        "Oravo is available on Mac, Windows and Android.",
     },
   ],
 
@@ -498,13 +495,12 @@ export const appleDictationConfig: ComparisonPageConfig = {
     { feature: "Auto formatting & punctuation", oravo: true, competitor: "Basic" },
     { feature: "Filler word removal", oravo: true, competitor: false },
     { feature: "Style / tone matching", oravo: true, competitor: false },
-    { feature: "Real-time two-way translation", oravo: "60+ languages", competitor: false },
-    { feature: "Accent optimization", oravo: "100+ accents", competitor: false },
+    { feature: "Real-time two-way translation", oravo: "multiple languages", competitor: false },
     { feature: "Custom dictionary", oravo: true, competitor: false },
-    { feature: "Cross-platform", oravo: "Mac, Windows, Android, iOS, Linux", competitor: "Apple devices only" },
-    { feature: "Offline mode", oravo: true, competitor: true },
+    { feature: "Cross-platform", oravo: "Mac, Windows, Android", competitor: "Apple devices only" },
+    { feature: "Offline mode", oravo: false, competitor: true },
     { feature: "Monthly price", oravo: "$9.99/mo", competitor: "Free" },
-    { feature: "Free plan", oravo: "5,000 words free", competitor: "Fully free" },
+    { feature: "Free plan", oravo: "5,000 words free per month", competitor: "Fully free" },
   ],
 
   differentiatorTitle: "Why Power Users Switch to Oravo",
@@ -514,12 +510,12 @@ export const appleDictationConfig: ComparisonPageConfig = {
     {
       title: "Real-Time Translation",
       description:
-        "Speak in Spanish, get English. Translate between 60+ language pairs instantly. Apple Dictation only transcribes — it never translates.",
+        "Speak in Spanish, get English. Translate speech into English. Apple Dictation only transcribes — it never translates.",
     },
     {
       title: "Accent Optimization",
       description:
-        "Oravo recognizes 100+ accents with 97%+ accuracy. Apple Dictation has no accent profiles, and non-native speakers often see significantly lower accuracy.",
+        "Oravo is built for multilingual speakers and supports custom vocabulary.",
     },
     {
       title: "App-Aware Tone Matching",
@@ -529,28 +525,28 @@ export const appleDictationConfig: ComparisonPageConfig = {
     {
       title: "Cross-Platform Freedom",
       description:
-        "Apple Dictation locks you into the Apple ecosystem. Oravo works on Mac, Windows, Android, iOS, and Linux — same features everywhere.",
+        "Oravo is available on Mac, Windows and Android.",
     },
   ],
 
-  oravoPricing: { plan: "Pro — unlimited voice typing", price: "$9.99/mo", note: "5,000 words free on the free plan" },
+  oravoPricing: { plan: "Pro — unlimited voice typing", price: "$9.99/mo", note: "5,000 words free per month on the free plan" },
   competitorPricing: { plan: "Free (built into macOS/iOS)", price: "Free", note: "No premium tier available" },
 
   faqs: [
     {
       question: "Why should I use Oravo instead of Apple Dictation?",
       answer:
-        "Apple Dictation handles basic transcription. Oravo adds real-time translation (60+ languages), 100+ accent profiles, intelligent formatting, filler word removal, and app-aware tone matching. If you dictate more than casually, the upgrade is worth it.",
+        "Oravo supports multilingual dictation and smart formatting across your apps.",
     },
     {
       question: "Does Oravo work offline like Apple Dictation?",
       answer:
-        "Yes. Oravo supports offline voice typing with local processing. Your voice data stays on your device, just like Apple Dictation — but with more features and higher accuracy for non-native speakers.",
+        "No. Oravo requires an internet connection for dictation.",
     },
     {
       question: "Can I use Oravo on my iPhone and Mac?",
       answer:
-        "Absolutely. Oravo works on macOS, iOS, Windows, Android, and Linux. Unlike Apple Dictation, you get the same full feature set on every platform.",
+        "Oravo is available on Mac, Windows and Android.",
     },
     {
       question: "Is Apple Dictation accurate enough for professional work?",
@@ -583,13 +579,12 @@ export const nottaConfig: ComparisonPageConfig = {
     { feature: "System-wide voice keyboard", oravo: true, competitor: false },
     { feature: "Meeting transcription", oravo: true, competitor: true },
     { feature: "Speaker identification", oravo: true, competitor: true },
-    { feature: "Real-time two-way translation", oravo: "60+ languages", competitor: "42 languages" },
-    { feature: "Accent optimization", oravo: "100+ accents", competitor: false },
+    { feature: "Real-time two-way translation", oravo: "multiple languages", competitor: "42 languages" },
     { feature: "Auto formatting & tone matching", oravo: true, competitor: false },
     { feature: "Filler word removal", oravo: true, competitor: false },
     { feature: "Custom dictionary", oravo: true, competitor: false },
     { feature: "Monthly price", oravo: "$9.99/mo", competitor: "$14.99/mo" },
-    { feature: "Free plan", oravo: "5,000 words free", competitor: "Limited (120 min/mo)" },
+    { feature: "Free plan", oravo: "5,000 words free per month", competitor: "Limited (120 min/mo)" },
   ],
 
   differentiatorTitle: "More Than Meeting Notes",
@@ -609,7 +604,7 @@ export const nottaConfig: ComparisonPageConfig = {
     {
       title: "Accent Optimization",
       description:
-        "Oravo adapts to 100+ accents for 97%+ accuracy. Non-native speakers get significantly better results than with Notta's standard transcription engine.",
+        "Oravo is built for multilingual speakers and supports custom vocabulary.",
     },
     {
       title: "33% Lower Price",
@@ -618,7 +613,7 @@ export const nottaConfig: ComparisonPageConfig = {
     },
   ],
 
-  oravoPricing: { plan: "Pro — voice typing + meeting notes", price: "$9.99/mo", note: "5,000 words free on the free plan" },
+  oravoPricing: { plan: "Pro — voice typing + meeting notes", price: "$9.99/mo", note: "5,000 words free per month on the free plan" },
   competitorPricing: { plan: "Pro plan", price: "$14.99/mo", note: "Free plan: 120 min/month" },
 
   faqs: [
@@ -640,7 +635,7 @@ export const nottaConfig: ComparisonPageConfig = {
     {
       question: "Which is cheaper, Oravo or Notta?",
       answer:
-        "Oravo Pro is $9.99/mo vs Notta Pro at $14.99/mo. Oravo's free plan includes 5,000 words, while Notta's free plan limits you to 120 minutes per month with shorter transcription lengths.",
+        "Oravo Pro is $9.99/mo vs Notta Pro at $14.99/mo. Oravo's free plan includes 5,000 words per month, while Notta's free plan limits you to 120 minutes per month with shorter transcription lengths.",
     },
   ],
 
@@ -668,8 +663,7 @@ export const speechnotesConfig: ComparisonPageConfig = {
     { feature: "Auto formatting & punctuation", oravo: true, competitor: "Basic" },
     { feature: "Filler word removal", oravo: true, competitor: false },
     { feature: "Style / tone matching", oravo: true, competitor: false },
-    { feature: "Real-time two-way translation", oravo: "60+ languages", competitor: false },
-    { feature: "Accent optimization", oravo: "100+ accents", competitor: false },
+    { feature: "Real-time two-way translation", oravo: "multiple languages", competitor: false },
     { feature: "Custom dictionary", oravo: true, competitor: false },
     { feature: "Desktop app (system-wide)", oravo: true, competitor: false },
     { feature: "No signup required", oravo: "Free plan available", competitor: true },
@@ -688,7 +682,7 @@ export const speechnotesConfig: ComparisonPageConfig = {
     {
       title: "Real-Time Translation",
       description:
-        "Speak in your native language and get output in English — or any of 60+ language pairs. Speechnotes only transcribes in the language you speak.",
+        "Speak in your native language and get output in English — using translation. Speechnotes only transcribes in the language you speak.",
     },
     {
       title: "Intelligent Formatting",
@@ -698,18 +692,18 @@ export const speechnotesConfig: ComparisonPageConfig = {
     {
       title: "Accent Support",
       description:
-        "With 100+ accent profiles, Oravo delivers 97%+ accuracy for non-native speakers. Speechnotes relies on standard browser speech recognition with no accent optimization.",
+        "Oravo is built for multilingual speakers and supports custom vocabulary.",
     },
   ],
 
-  oravoPricing: { plan: "Pro — unlimited voice typing", price: "$9.99/mo", note: "5,000 words free on the free plan" },
+  oravoPricing: { plan: "Pro — unlimited voice typing", price: "$9.99/mo", note: "5,000 words free per month on the free plan" },
   competitorPricing: { plan: "Free / Premium", price: "Free ($1.63/mo premium)", note: "Premium removes ads, adds export" },
 
   faqs: [
     {
       question: "Why pay for Oravo when Speechnotes is free?",
       answer:
-        "Speechnotes is a basic browser dictation pad — you type in its window and copy text elsewhere. Oravo works directly in any app, auto-formats your text, removes filler words, translates in real time, and supports 100+ accents. The free plan gives you 5,000 words to try it.",
+        "Oravo works across your apps with smart formatting and translation. The Free plan includes 5,000 words per month.",
     },
     {
       question: "Is Speechnotes good enough for professional work?",
@@ -724,7 +718,7 @@ export const speechnotesConfig: ComparisonPageConfig = {
     {
       question: "Can Oravo handle multiple languages like Speechnotes?",
       answer:
-        "Oravo goes much further. While Speechnotes supports multiple input languages, Oravo offers real-time translation between 60+ language pairs — speak in one language and get output in another instantly.",
+        "Oravo goes much further. While Speechnotes supports multiple input languages, Oravo offers translation from supported languages into English.",
     },
   ],
 

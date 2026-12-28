@@ -107,9 +107,9 @@ const SCENARIOS = [
 
 const FAQS = [
   {
-    question: "Is Oravo compliance-ready?",
+    question: "How should I evaluate Oravo for healthcare use?",
     answer:
-      "Yes, Oravo is compliance-ready. Before using it with protected health information, check your organization's policies and our privacy policy, and email hi@oravo.ai about a BAA or other requirements.",
+      "Before using Oravo with patient information, review your organization's policies and the privacy policy.",
   },
   {
     question: "Does it understand medical terminology?",
@@ -196,10 +196,10 @@ export default function ForHealthcarePage() {
             tone="light"
             doodle="mic"
             eyebrow="Before you dictate"
-            title="We are compliance-ready."
+            title="Review your data requirements."
             body={
               <>
-                Oravo is compliance-ready. It is general-purpose voice typing, not a medical device, so follow your organization&apos;s rules for patient data. Read the{" "}
+                Oravo is general-purpose voice typing, not a medical device. Follow your organization&apos;s rules for patient data. Read the{" "}
                 <a href="/privacy" className="font-semibold text-primary-500 underline-offset-4 hover:underline">
                   privacy policy
                 </a>{" "}

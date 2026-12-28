@@ -22,8 +22,6 @@ const SiteFooter = dynamic(() => import("./landing/SiteFooter"));
 const MadeForYou = dynamic(() => import("../components/MadeForYou"));
 const SwitchAndAsk = dynamic(() => import("./landing/SwitchAndAsk"));
 const FinishedTextBento = dynamic(() => import("./landing/FinishedTextBento"));
-const TechCompanyMarquee = dynamic(() => import("../components/TechCompanyMarquee"));
-const TestimonialDeck = dynamic(() => import("./landing/TestimonialDeck"));
 const ProductDuo = dynamic(() => import("./landing/ProductDuo"));
 const TranslationShowcase = dynamic(() => import("./landing/TranslationShowcase"));
 
@@ -121,35 +119,7 @@ export default function HomeLanding({ blogSection }: { blogSection?: React.React
             </Parallax>
           </Reveal>
 
-          <div className="mt-16 sm:mt-20">
-            <p className="eyebrow mb-4 text-center">Used by professionals at</p>
-            <TechCompanyMarquee />
-              {/* Social proof as a caption, not a control: no box, no border. */}
-              <Reveal>
-                <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
-                  <div className="flex -space-x-2" aria-hidden="true">
-                    {[
-                      ["AR", "#f6dccd", "#9a4424"],
-                      ["LM", "#e3f0f8", "#0f6a9e"],
-                      ["RS", "#efe4d3", "#6b5a3e"],
-                      ["KO", "#f0dcca", "#7a4d2c"],
-                    ].map(([initials, bg, fg]) => (
-                      <span
-                        key={initials}
-                        className="flex h-8 w-8 items-center justify-center rounded-full font-display text-[10px] font-bold ring-2 ring-[var(--o-paper)]"
-                        style={{ background: bg, color: fg }}
-                      >
-                        {initials}
-                      </span>
-                    ))}
-                  </div>
-                  <p className="max-w-[420px] text-[13.5px] leading-snug text-ink-soft sm:text-left">
-                    Trusted by <span className="font-semibold text-ink">10,000+</span> remote
-                    developers, international founders, and global agency owners.
-                  </p>
-                </div>
-              </Reveal>
-          </div>
+
         </div>
       </Band>
 
@@ -263,13 +233,8 @@ export default function HomeLanding({ blogSection }: { blogSection?: React.React
         <MadeForYou />
       </Band>
 
-      {/* ───────────── Testimonials: a deck of notes ───────────── */}
-      <Band color={PAPER} from={CANVAS} className="py-20 sm:py-28">
-        <TestimonialDeck />
-      </Band>
-
       {/* ───────────── Why switch + Ask an AI ───────────── */}
-      <Band color={CLAY} from={PAPER} blend={200} className="pt-24 pb-20 sm:pt-28 sm:pb-28" aria-labelledby="switch-heading">
+      <Band color={CLAY} from={CANVAS} blend={200} className="pt-24 pb-20 sm:pt-28 sm:pb-28" aria-labelledby="switch-heading">
         <SwitchAndAsk />
       </Band>
 

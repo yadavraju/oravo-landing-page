@@ -135,7 +135,7 @@ const configs: LanguagePairConfig[] = [
       {
         title: "Install Oravo",
         description:
-          "Download Oravo for Mac, Windows, iOS, or Android. Setup takes about 2 minutes.",
+          "Download Oravo for Mac, Windows, or Android. Setup takes about 2 minutes.",
       },
       {
         title: "Select Hindi \u2192 English",
@@ -167,12 +167,12 @@ const configs: LanguagePairConfig[] = [
       {
         question: "Does it work offline?",
         answer:
-          "Yes, Oravo can run offline on your Mac or Windows PC, ensuring privacy and speed even without internet.",
+          "No. Oravo requires an internet connection for dictation.",
       },
     ],
     ctaTitle: "Speak Hindi, Write Perfect English",
     ctaDescription:
-      "Join thousands of Hindi speakers writing in English 3x faster. No more struggling with English keyboards.",
+      "Write in English by speaking Hindi. No more struggling with English keyboards.",
   },
 
   // Arabic
@@ -243,7 +243,7 @@ const configs: LanguagePairConfig[] = [
       {
         title: "Install Oravo",
         description:
-          "Download Oravo for Mac, Windows, iOS, or Android. Setup takes about 2 minutes.",
+          "Download Oravo for Mac, Windows, or Android. Setup takes about 2 minutes.",
       },
       {
         title: "Select Arabic \u2192 English",
@@ -280,7 +280,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak Arabic, Write Perfect English",
     ctaDescription:
-      "Join thousands of Arabic speakers writing in English 3x faster. No more RTL/LTR keyboard switching.",
+      "Write in English by speaking Arabic. No more RTL/LTR keyboard switching.",
   },
 
   // Chinese
@@ -293,7 +293,7 @@ const configs: LanguagePairConfig[] = [
     accentColor: "#DE2910",
     metaTitle: "Chinese to English Voice Typing & Translation | Oravo",
     metaDescription:
-      "Voice typing from Chinese to English. Speak Mandarin or Cantonese, get perfect English text. Tonal recognition, no Pinyin input needed. AI-powered with 99% accuracy.",
+      "Voice typing from Chinese to English. Speak Mandarin or Cantonese, get perfect English text. Tonal recognition, no Pinyin input needed.",
     keywords: [
       "voice typing chinese to english",
       "chinese to english voice typing",
@@ -351,7 +351,7 @@ const configs: LanguagePairConfig[] = [
       {
         title: "Install Oravo",
         description:
-          "Download Oravo for Mac, Windows, iOS, or Android. Setup takes about 2 minutes.",
+          "Download Oravo for Mac, Windows, or Android. Setup takes about 2 minutes.",
       },
       {
         title: "Select Chinese \u2192 English",
@@ -388,7 +388,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak Chinese, Write Perfect English",
     ctaDescription:
-      "Join thousands of Chinese speakers writing in English 3x faster. No Pinyin, no character selection\u2014just speak.",
+      "Write in English by speaking Chinese. No Pinyin, no character selection\u2014just speak.",
   },
 
   // Japanese
@@ -401,7 +401,7 @@ const configs: LanguagePairConfig[] = [
     accentColor: "#BC002D",
     metaTitle: "Japanese to English Voice Typing & Translation | Oravo",
     metaDescription:
-      "Voice typing from Japanese to English. Speak Japanese naturally, get perfect English text. No Kanji input needed, handles keigo formality levels. AI-powered with 99% accuracy.",
+      "Voice typing from Japanese to English. Speak Japanese naturally, get perfect English text. No Kanji input needed, handles keigo formality levels.",
     keywords: [
       "voice typing japanese to english",
       "japanese to english voice typing",
@@ -459,7 +459,7 @@ const configs: LanguagePairConfig[] = [
       {
         title: "Install Oravo",
         description:
-          "Download Oravo for Mac, Windows, iOS, or Android. Setup takes about 2 minutes.",
+          "Download Oravo for Mac, Windows, or Android. Setup takes about 2 minutes.",
       },
       {
         title: "Select Japanese \u2192 English",
@@ -496,7 +496,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak Japanese, Write Perfect English",
     ctaDescription:
-      "Join thousands of Japanese speakers writing in English 3x faster. No Kanji input\u2014just speak naturally.",
+      "Write in English by speaking Japanese. No Kanji input\u2014just speak naturally.",
   },
 
   // Korean
@@ -509,7 +509,7 @@ const configs: LanguagePairConfig[] = [
     accentColor: "#003478",
     metaTitle: "Korean to English Voice Typing & Translation | Oravo",
     metaDescription:
-      "Voice typing from Korean to English. Speak Korean naturally, get perfect English text. Handles Hangul, Korean business context, and all regional accents. 99% accuracy.",
+      "Voice typing from Korean to English. Speak Korean naturally, get perfect English text. Handles Hangul, Korean business context, and all regional accents.",
     keywords: [
       "voice typing korean to english",
       "korean to english voice typing",
@@ -567,7 +567,7 @@ const configs: LanguagePairConfig[] = [
       {
         title: "Install Oravo",
         description:
-          "Download Oravo for Mac, Windows, iOS, or Android. Setup takes about 2 minutes.",
+          "Download Oravo for Mac, Windows, or Android. Setup takes about 2 minutes.",
       },
       {
         title: "Select Korean \u2192 English",
@@ -604,7 +604,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak Korean, Write Perfect English",
     ctaDescription:
-      "Join thousands of Korean speakers writing in English 3x faster. No keyboard switching\u2014just speak.",
+      "Write in English by speaking Korean. No keyboard switching\u2014just speak.",
   },
 
   // Portuguese
@@ -617,7 +617,7 @@ const configs: LanguagePairConfig[] = [
     accentColor: "#009739",
     metaTitle: "Portuguese to English Voice Typing & Translation | Oravo",
     metaDescription:
-      "Voice typing from Portuguese to English. Speak Brazilian or European Portuguese, get perfect English text. Handles all dialects and accents. AI-powered with 99% accuracy.",
+      "Voice typing from Portuguese to English. Speak Brazilian or European Portuguese, get perfect English text. Handles all dialects and accents.",
     keywords: [
       "voice typing portuguese to english",
       "portuguese to english voice typing",
@@ -675,7 +675,7 @@ const configs: LanguagePairConfig[] = [
       {
         title: "Install Oravo",
         description:
-          "Download Oravo for Mac, Windows, iOS, or Android. Setup takes about 2 minutes.",
+          "Download Oravo for Mac, Windows, or Android. Setup takes about 2 minutes.",
       },
       {
         title: "Select Portuguese \u2192 English",
@@ -707,12 +707,12 @@ const configs: LanguagePairConfig[] = [
       {
         question: "Does it work offline?",
         answer:
-          "Yes, Oravo can run offline on your Mac or Windows PC, ensuring privacy and speed even without internet.",
+          "No. Oravo requires an internet connection for dictation.",
       },
     ],
     ctaTitle: "Speak Portuguese, Write Perfect English",
     ctaDescription:
-      "Join thousands of Portuguese speakers writing in English 3x faster. Brazilian or European\u2014we understand both.",
+      "Write in English by speaking Portuguese. Brazilian or European\u2014we understand both.",
   },
 
   // French
@@ -725,7 +725,7 @@ const configs: LanguagePairConfig[] = [
     accentColor: "#002395",
     metaTitle: "French to English Voice Typing & Translation | Oravo",
     metaDescription:
-      "Voice typing from French to English. Speak French naturally with liaison pronunciation, get perfect English text. Handles all French accents and dialects. 99% accuracy.",
+      "Voice typing from French to English. Speak French naturally with liaison pronunciation, get perfect English text. Handles all French accents and dialects.",
     keywords: [
       "voice typing french to english",
       "french to english voice typing",
@@ -783,7 +783,7 @@ const configs: LanguagePairConfig[] = [
       {
         title: "Install Oravo",
         description:
-          "Download Oravo for Mac, Windows, iOS, or Android. Setup takes about 2 minutes.",
+          "Download Oravo for Mac, Windows, or Android. Setup takes about 2 minutes.",
       },
       {
         title: "Select French \u2192 English",
@@ -820,7 +820,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak French, Write Perfect English",
     ctaDescription:
-      "Join thousands of French speakers writing in English 3x faster. Parlez fran\u00E7ais, \u00E9crivez en anglais.",
+      "Write in English by speaking French. Parlez fran\u00E7ais, \u00E9crivez en anglais.",
   },
 
   // German
@@ -891,7 +891,7 @@ const configs: LanguagePairConfig[] = [
       {
         title: "Install Oravo",
         description:
-          "Download Oravo for Mac, Windows, iOS, or Android. Setup takes about 2 minutes.",
+          "Download Oravo for Mac, Windows, or Android. Setup takes about 2 minutes.",
       },
       {
         title: "Select German \u2192 English",
@@ -928,7 +928,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak German, Write Perfect English",
     ctaDescription:
-      "Join thousands of German speakers writing in English 3x faster. Sprechen Sie Deutsch, schreiben Sie Englisch.",
+      "Write in English by speaking German. Sprechen Sie Deutsch, schreiben Sie Englisch.",
   },
 
   // Tagalog
@@ -941,7 +941,7 @@ const configs: LanguagePairConfig[] = [
     accentColor: "#0038A8",
     metaTitle: "Tagalog to English Voice Typing & Translation | Oravo",
     metaDescription:
-      "Voice typing from Tagalog to English. Speak Tagalog or Taglish, get perfect English text. Built for the Filipino diaspora\u2014handles code-switching naturally. 99% accuracy.",
+      "Voice typing from Tagalog to English. Speak Tagalog or Taglish, get perfect English text. Built for the Filipino diaspora\u2014handles code-switching naturally.",
     keywords: [
       "voice typing tagalog to english",
       "tagalog to english voice typing",
@@ -999,7 +999,7 @@ const configs: LanguagePairConfig[] = [
       {
         title: "Install Oravo",
         description:
-          "Download Oravo for Mac, Windows, iOS, or Android. Setup takes about 2 minutes.",
+          "Download Oravo for Mac, Windows, or Android. Setup takes about 2 minutes.",
       },
       {
         title: "Select Tagalog \u2192 English",
@@ -1036,7 +1036,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak Tagalog, Write Perfect English",
     ctaDescription:
-      "Join thousands of Filipinos writing in English 3x faster. Taglish welcome\u2014we understand how you really speak.",
+      "Speak Tagalog and write in English. Taglish welcome\u2014we understand how you really speak.",
   },
 
   // Vietnamese
@@ -1107,7 +1107,7 @@ const configs: LanguagePairConfig[] = [
       {
         title: "Install Oravo",
         description:
-          "Download Oravo for Mac, Windows, iOS, or Android. Setup takes about 2 minutes.",
+          "Download Oravo for Mac, Windows, or Android. Setup takes about 2 minutes.",
       },
       {
         title: "Select Vietnamese \u2192 English",
@@ -1144,7 +1144,7 @@ const configs: LanguagePairConfig[] = [
     ],
     ctaTitle: "Speak Vietnamese, Write Perfect English",
     ctaDescription:
-      "Join thousands of Vietnamese speakers writing in English 3x faster. All tones, all dialects\u2014perfectly understood.",
+      "Write in English by speaking Vietnamese. All tones, all dialects\u2014perfectly understood.",
   },
 ];
 

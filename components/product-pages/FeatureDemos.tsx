@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { Check, CornerDownLeft, FileCode2, Folder, Moon } from "lucide-react";
+import { Check, CornerDownLeft, FileCode2, Folder } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import { siGmail, siGoogledocs, siNotion, siSlack, siWhatsapp } from "simple-icons";
 import { Reveal } from "@/components/landing/Reveal";
@@ -139,14 +139,9 @@ const SPEAK = [
     description: "Oravo uses surrounding context to spell names, technical terms, and product names correctly. No manual corrections.",
   },
   {
-    title: "60+ Languages",
-    short: "60+ languages",
+    title: "Multiple Languages",
+    short: "multiple languages",
     description: "Dictate in Spanish, Hindi, Chinese, Korean, Arabic, French, German, and dozens more languages.",
-  },
-  {
-    title: "Whisper Mode",
-    short: "Whisper mode",
-    description: "Works even when you're whispering. Dictate in shared spaces, quiet offices, or late at night.",
   },
 ];
 
@@ -201,7 +196,6 @@ export function SpeakShowcase({ intro }: { intro?: ReactNode }) {
               {index === 0 && <AnyAppStage />}
               {index === 1 && <SpellingStage />}
               {index === 2 && <LanguagesStage />}
-              {index === 3 && <WhisperStage />}
             </motion.div>
           </AnimatePresence>
         </div>
@@ -336,41 +330,6 @@ function LanguagesStage() {
   );
 }
 
-function WhisperStage() {
-  const text = "Running ten minutes late. Start without me and I'll catch up on the notes.";
-  const { ref, t } = useSlotClock(1, 7000);
-  const typed = text.slice(0, Math.floor(Math.max(0, t - 1200) / 40));
-  const reduce = useReducedMotion();
-  return (
-    <div ref={ref}>
-      <div className="flex items-center justify-between">
-        <p className="eyebrow">Whisper mode</p>
-        <span className="inline-flex items-center gap-1.5 rounded-md bg-canvas px-2 py-1 font-display text-[11px] font-semibold text-ink-soft ring-1 ring-line">
-          <Moon aria-hidden="true" className="h-3 w-3" /> Shared office · 11:40 pm
-        </span>
-      </div>
-      <div className="mt-6 flex h-24 items-center justify-center gap-[3px] rounded-xl bg-canvas px-4 ring-1 ring-line" aria-hidden="true">
-        {Array.from({ length: 42 }).map((_, i) => (
-          <motion.span
-            key={i}
-            className="w-[3px] rounded-full bg-brand/70"
-            initial={{ height: 3 }}
-            animate={reduce ? { height: 6 } : { height: [3, 4 + ((i * 5) % 9), 3] }}
-            transition={{ duration: 1.1, repeat: reduce ? 0 : Infinity, delay: (i % 7) * 0.08 }}
-          />
-        ))}
-      </div>
-      <div className="mt-2 flex justify-between font-display text-[11px] text-ink-faint">
-        <span>Input level: a whisper</span>
-        <span>Still understood</span>
-      </div>
-      <p className="mt-5 min-h-[56px] text-[16.5px] leading-relaxed text-ink">
-        {typed}
-        {typed.length < text.length && <Caret className="bg-brand" />}
-      </p>
-    </div>
-  );
-}
 
 /* ------------------------------------------------------------------------ */
 /* Refine: what you said, what Oravo wrote.                                  */
@@ -593,7 +552,7 @@ function DictionaryCard() {
           <span className="mt-1 font-display text-[11.5px] font-semibold text-ink-faint">{learned}/{TERMS.length} learned</span>
         </div>
         <p className="mt-2 text-[14.5px] leading-relaxed text-ink-soft">
-          Medical terms, legal phrases, tech acronyms—Oravo memorizes your specialized vocabulary after hearing it once.
+          Add specialized terms to your dictionary, and Oravo can learn some technical terms.
         </p>
         <ul className="mt-5 flex flex-wrap gap-2">
           {TERMS.map((term, i) => {

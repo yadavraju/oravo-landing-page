@@ -31,7 +31,7 @@ export default function CTASection() {
         </h2>
         <Reveal delay={0.12}>
           <p className="subtitle mx-auto mt-4 max-w-lg text-balance">
-            5,000 words free.&nbsp;· No credit card.&nbsp;· Install in 30 seconds.
+            5,000 words free per month.&nbsp;· No credit card.&nbsp;· Install in 30 seconds.
           </p>
         </Reveal>
         <Reveal delay={0.2} className="mt-9 w-full">

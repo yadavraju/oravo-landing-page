@@ -51,7 +51,7 @@ const softwareAppJsonLd = {
   featureList: [
     "AI dictation in any app with a hotkey",
     "Accent-friendly speech recognition for non-native English speakers",
-    "Speak 60+ languages, get polished English",
+    "Speak multiple languages, get polished English",
     "Handles Hinglish, Spanglish and other code-switched speech",
     "Removes filler words and fixes grammar automatically",
     "Context-aware tone for email, chat and docs",
@@ -60,17 +60,17 @@ const softwareAppJsonLd = {
   offers: [
     {
       "@type": "Offer",
-      name: "Starter",
+      name: "Free",
       price: "0",
       priceCurrency: "USD",
-      description: "5,000 words of dictation free, no credit card.",
+      description: "5,000 words per month, no credit card.",
     },
     {
       "@type": "Offer",
       name: "Pro",
       price: "9.99",
       priceCurrency: "USD",
-      description: "Unlimited voice typing and translation.",
+      description: "Unlimited words for dictation and meetings.",
       priceSpecification: {
         "@type": "UnitPriceSpecification",
         price: "9.99",

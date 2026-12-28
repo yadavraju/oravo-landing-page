@@ -147,7 +147,7 @@ export function createOgImage(title: string, subtitle: string) {
           <span>·</span>
           <span>Free to start</span>
           <span>·</span>
-          <span>60+ languages</span>
+          <span>multiple languages</span>
         </div>
       </div>
     ),
