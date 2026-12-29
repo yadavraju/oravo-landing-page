@@ -43,10 +43,10 @@ const IN_TAB = [
 ];
 
 const IN_APP = [
-  "Dictate straight into whatever you are typing in, on Mac, Windows, Android and iPhone",
-  "Our best models: accent-aware, context-aware, 100+ languages",
+  "Dictate straight into whatever you are typing in, on Mac, Windows and Android",
+  "Multilingual dictation with smart formatting",
   "Fillers removed and punctuation added as you speak",
-  "Notetaker summarizes every meeting, with no limit",
+  "Free includes 5,000 words per month; Pro includes unlimited words for dictation and meetings",
   "Studio transcribes long audio and video offline, to text or SRT",
   "Read any text aloud with natural AI voices",
 ];

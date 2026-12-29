@@ -88,8 +88,8 @@ const FEATURES = [
   },
   {
     icon: <Languages />,
-    title: "60+ Languages",
-    description: "Perfect for ESL students or foreign language courses. Dictate in any of 60+ languages.",
+    title: "Multiple Languages",
+    description: "Perfect for ESL students or foreign language courses. Dictate in many languages.",
   },
 ];
 

@@ -135,7 +135,7 @@ export default function ImprovedDownloadHero() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
             </span>
-            <span className="text-sm font-medium text-gray-700">5,000 words free • No credit card</span>
+            <span className="text-sm font-medium text-gray-700">5,000 words free per month • No credit card</span>
           </motion.div>
 
           {/* Main Headline */}
@@ -290,7 +290,7 @@ export default function ImprovedDownloadHero() {
               <svg className="w-5 h-5 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
-              <span>Free 5,000 words</span>
+              <span>Free 5,000 words per month</span>
             </div>
             <div className="flex items-center gap-2">
               <svg className="w-5 h-5 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">

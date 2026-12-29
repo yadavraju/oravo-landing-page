@@ -109,7 +109,7 @@ export function TranslationDemo() {
 /* ------------------------------------------------------------------------ */
 
 const STAGES = [
-  { icon: Mic, title: "Speak Your Language", body: "Talk naturally in Spanish, Hindi, Chinese, or any of 60+ languages." },
+  { icon: Mic, title: "Speak Your Language", body: "Talk naturally in Spanish, Hindi, Chinese, or many languages." },
   { icon: Languages, title: "AI Translates", body: "Our AI translates your speech into professional English as you talk." },
   { icon: Type, title: "Text Appears", body: "Perfectly formatted English text types into any app instantly." },
 ];

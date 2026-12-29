@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { AppWindow, ArrowLeftRight, Globe2, Hash, Mic2, Users, UsersRound, Zap } from "lucide-react";
+import { AppWindow, ArrowLeftRight, Globe2, Hash, Mic2, UsersRound, Zap } from "lucide-react";
 import { AudienceDemo } from "@/components/audience/AudienceDemo";
 import { AudienceHero } from "@/components/audience/AudienceHero";
 import { AudienceCta, AudienceFaq, LanguageRibbon, Statement } from "@/components/audience/AudienceSections";
@@ -53,7 +53,7 @@ const FEATURES = [
   {
     icon: <ArrowLeftRight />,
     title: "Two-Way Translation",
-    description: "Speak Spanish, get English. Speak Japanese, get German. Translate across 60+ languages in real time while you dictate.",
+    description: "Speak Spanish, get English. Speak Japanese, get German. Translate across multiple languages in real time while you dictate.",
   },
   {
     icon: <Mic2 />,
@@ -69,11 +69,6 @@ const FEATURES = [
     icon: <AppWindow />,
     title: "Works in Every App",
     description: "Slack, Gmail, Notion, Google Docs, Teams — Oravo works in any app with a text field. Your multilingual team can dictate anywhere they work.",
-  },
-  {
-    icon: <Users />,
-    title: "Team Plan & Admin Controls",
-    description: "Centralized billing, administrative controls and team-wide personalization on the Enterprise plan. See the privacy policy for how voice is processed.",
   },
   {
     icon: <Zap />,
@@ -112,7 +107,7 @@ const FAQS = [
   {
     question: "Which languages does Oravo translate between?",
     answer:
-      "Oravo supports real-time translation across 60+ languages including English, Spanish, French, German, Japanese, Korean, Chinese, Hindi, Portuguese, Arabic, and more. New languages are added regularly.",
+      "Oravo supports real-time translation across multiple languages including English, Spanish, French, German, Japanese, Korean, Chinese, Hindi, Portuguese, Arabic, and more. New languages are added regularly.",
   },
   {
     question: "How accurate is the translation?",
@@ -123,11 +118,6 @@ const FAQS = [
     question: "Can team members use different languages simultaneously?",
     answer:
       "Yes. Each team member configures their own source and target language. One person speaks Japanese, another speaks Spanish — both output professional English (or any target language).",
-  },
-  {
-    question: "Is there a team/enterprise plan?",
-    answer:
-      "Yes. The Enterprise plan is $8.99 per user per month (minimum 3 users) with centralized billing, admin controls, and priority support. See the pricing page, or contact us at hi@oravo.ai for larger teams.",
   },
 ];
 
@@ -162,9 +152,9 @@ export default function ForMultilingualTeamsPage() {
         icon={<Globe2 />}
         lead="Voice Typing With Real-Time Translation"
         accent="for Global Teams"
-        description="Speak in your language. Get polished text in the language your team works in. Oravo translates across 60+ languages in real time — no copy-paste, no extra tools."
+        description="Speak in your language. Get polished text in the language your team works in. Oravo translates across multiple languages in real time — no copy-paste, no extra tools."
         primary={{ label: "Try Oravo free", href: "/download" }}
-        proof={["60+ languages", "Real-time translation", "Built for real accents"]}
+        proof={["multiple languages", "Real-time translation", "Built for real accents"]}
         doodles={["globe", "bubbles"]}
         visual={
           <AudienceDemo
@@ -214,7 +204,7 @@ export default function ForMultilingualTeamsPage() {
         <div className={SHELL}>
           <Statement
             doodle="globe"
-            eyebrow="60+ languages"
+            eyebrow="Multiple languages"
             title="Everyone writes in their best language: the one they think in."
             body="Your strongest people shouldn't sound hesitant just because English is their second or third language. They speak naturally; the team reads clear, professional text."
             aside={<LanguageRibbon languages={LANGUAGES} />}
@@ -236,8 +226,8 @@ export default function ForMultilingualTeamsPage() {
             title="Break Language Barriers Today"
             description="Give your global team the power to communicate in any language — effortlessly. Start with the free plan."
             primary={{ label: "Try Oravo free", href: "/download" }}
-            secondary={{ label: "Team pricing", href: "/pricing" }}
-            bullets={["60+ languages", "Real accents", "Works everywhere"]}
+            secondary={{ label: "See pricing", href: "/pricing" }}
+            bullets={["multiple languages", "Real accents", "Works everywhere"]}
           />
         </div>
       </Band>

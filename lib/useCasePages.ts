@@ -412,7 +412,7 @@ function makeConfig(seed: AppSeed): UseCasePageConfig {
         {
           question: "Does it handle names and terminology?",
           answer:
-            "Oravo learns your vocabulary over time and supports custom terms for better accuracy.",
+            "Add terms to your dictionary, and Oravo can learn some technical terms.",
         },
         {
           question: "Is it secure?",
@@ -542,7 +542,7 @@ function makeConfig(seed: AppSeed): UseCasePageConfig {
         {
           title: "Technical vocabulary support",
           description:
-            "Oravo recognizes developer terminology and learns your project language.",
+            "Add technical terms to your dictionary.",
         },
         {
           title: "Faster documentation",
@@ -931,7 +931,7 @@ function makeConfig(seed: AppSeed): UseCasePageConfig {
         {
           question: "Does it support multiple languages?",
           answer:
-            "Yes—Oravo supports 60+ languages.",
+            "Yes—Oravo supports multiple languages.",
         },
         {
           question: "Is it private?",
@@ -971,7 +971,7 @@ function makeConfig(seed: AppSeed): UseCasePageConfig {
         {
           title: "Multi-language support",
           description:
-            "Dictate in 60+ languages for global workflows.",
+            "Dictate in multiple languages for global workflows.",
         },
         {
           title: "Privacy-first",
@@ -1028,7 +1028,7 @@ function makeConfig(seed: AppSeed): UseCasePageConfig {
         {
           question: "Does it support multiple languages?",
           answer:
-            "Yes—60+ languages supported.",
+            "Yes—multiple languages supported.",
         },
         {
           question: "Can I edit before submitting a form?",
@@ -1240,7 +1240,7 @@ function makeConfig(seed: AppSeed): UseCasePageConfig {
         {
           question: "Does it support multiple languages?",
           answer:
-            "Yes—60+ languages supported for global support teams.",
+            "Yes—multiple languages supported for global support teams.",
         },
         {
           question: "Does it work across other tools too?",

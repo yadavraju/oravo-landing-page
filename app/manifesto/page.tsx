@@ -129,7 +129,7 @@ export default function ManifestoPage() {
               finally closing the gap between how fast you think and how quickly you can capture those thoughts.
             </p>
             <p>
-              Oravo&apos;s AI engine recognizes context, learns your unique vocabulary, and adapts to your communication style. The result? Transcription that feels
+              Oravo lets you choose a writing style and add technical terms to your dictionary. The result is dictation that feels
               effortless, natural, and reliable enough to trust with your most important work, while keeping your data private and secure.
             </p>
           </EssayPart>

@@ -76,8 +76,8 @@ const FEATURES = [
   },
   {
     icon: <Languages />,
-    title: "60+ Languages",
-    description: "Speak in your native language. Oravo supports 60+ languages.",
+    title: "Multiple Languages",
+    description: "Speak in your native language. Oravo supports multiple languages.",
   },
 ];
 

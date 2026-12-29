@@ -59,17 +59,17 @@ const FAQS: FaqItem[] = [
   {
     question: "What is voice typing?",
     answer:
-      "Voice typing is the process of converting spoken words into written text in real-time. Instead of pressing keys on a keyboard, you speak naturally and the software transcribes your voice into text. Oravo uses AI-powered voice typing across 60+ languages, adding punctuation and formatting as it goes.",
+      "Voice typing is the process of converting spoken words into written text in real-time. Instead of pressing keys on a keyboard, you speak naturally and the software transcribes your voice into text. Oravo uses AI-powered voice typing across multiple languages, adding punctuation and formatting as it goes.",
   },
   {
     question: "What is the best voice typing app?",
     answer:
-      "Oravo is the best voice typing app for professionals and non-native English speakers. It works in any application (Gmail, Slack, Notion, Google Docs, and 50+ more), supports 60+ languages with real-time translation, and is built to handle accents.",
+      "Oravo is the best voice typing app for professionals and non-native English speakers. It works in any application (Gmail, Slack, Notion, Google Docs, and 50+ more), supports multiple languages with real-time translation, and is built to handle accents.",
   },
   {
     question: "Is voice typing free?",
     answer:
-      "Yes! Oravo has a free plan, and Pro starts with 5,000 free words, no credit card required. You can use voice typing in any app immediately after installing. Pro plans start at $9.99/month for unlimited voice typing.",
+      "Yes! The Free plan includes 5,000 words per month, no credit card required. You can use voice typing in any app immediately after installing. Pro plans start at $9.99/month for unlimited voice typing.",
   },
   {
     question: "Does voice typing work with accents?",
@@ -94,12 +94,12 @@ const softwareJsonLd = {
   name: "Oravo",
   applicationCategory: "ProductivityApplication",
   operatingSystem: "macOS, Windows, Android",
-  description: "AI voice typing app that works in any application. 60+ languages, accent support. Type 3x faster with your voice.",
+  description: "AI voice typing app that works in any application. Multiple languages, accent support. Type 3x faster with your voice.",
   offers: {
     "@type": "Offer",
     price: "0",
     priceCurrency: "USD",
-    description: "Free plan; Pro starts with 5,000 free words, no credit card required",
+    description: "Free plan includes 5,000 words per month, no credit card required",
   },
 };
 
@@ -118,8 +118,8 @@ const FEATURES = [
     description: "Gmail, Slack, Notion, Google Docs, Word, WhatsApp, LinkedIn, Salesforce — Oravo voice typing works in any text field on your computer.",
   },
   {
-    title: "60+ Languages",
-    description: "Voice type in English, Spanish, Hindi, Chinese, Arabic, and 60+ more. Or speak one language and get text in another with real-time translation.",
+    title: "Multiple Languages",
+    description: "Voice type in English, Spanish, Hindi, Chinese, Arabic, and more. Or speak one language and get text in another with real-time translation.",
   },
   {
     title: "Accent-Friendly",
@@ -127,7 +127,7 @@ const FEATURES = [
   },
   {
     title: "Privacy-First",
-    description: "Your voice is processed to write your text and is never used to train our models. The privacy policy spells out exactly how it's handled.",
+    description: "Privacy Mode keeps dictation history on your device. The privacy policy explains processing and retention.",
   },
 ];
 
@@ -178,7 +178,7 @@ export default function VoiceTypingPage() {
         description="Voice typing for Mac, Windows and Android, with iOS coming soon. Press a hotkey, speak naturally, and get perfectly formatted text in Gmail, Slack, Notion, Google Docs, and 50+ apps."
         primary={{ label: "Try voice typing free", href: "/download" }}
         secondary={{ label: "See how it works", href: "/how-to-use" }}
-        note="5,000 words free · Works in any app · 60+ languages"
+        note="5,000 words free per month · Works in any app · multiple languages"
         doodles={["hotkey", "speech"]}
         visual={<HotkeyTypingDemo />}
       />
@@ -212,7 +212,7 @@ export default function VoiceTypingPage() {
               <Reveal delay={0.22}>
                 <p>
                   Oravo&apos;s voice typing is built for professionals and non-native English speakers. It handles accents, adds punctuation and formatting
-                  automatically, and even translates from 60+ languages to English in real-time.
+                  automatically, and even translates from multiple languages to English in real-time.
                 </p>
               </Reveal>
             </div>
@@ -304,11 +304,11 @@ export default function VoiceTypingPage() {
 
       <ClosingBand
         from="var(--o-canvas)"
-        eyebrow="5,000 words free"
+        eyebrow="5,000 words free per month"
         title="Start Voice Typing Today"
-        description="Type 3x faster with your voice. 5,000 words free, no credit card required."
+        description="Type 3x faster with your voice. 5,000 words free per month, no credit card required."
         primary={{ label: "Download free", href: "/download" }}
-        footnote={["Mac, Windows & Android", "60+ languages", "No credit card"]}
+        footnote={["Mac, Windows & Android", "multiple languages", "No credit card"]}
       />
     </MarketingShell>
   );

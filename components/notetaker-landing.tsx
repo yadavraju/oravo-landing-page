@@ -171,7 +171,7 @@ export default function NotetakerLanding() {
               <Doodle name="notebook" className="mb-5 w-28" />
             </Parallax>
             <h1 className="display-1 text-ink">
-              <span className="eyebrow mb-4 block leading-normal">Oravo Notetaker · AI meeting notes for Zoom, Meet &amp; Teams</span>{" "}
+              <span className="eyebrow mb-4 block leading-normal">Oravo Notetaker · AI meeting notes</span>{" "}
               <span className="block">
                 <RevealWords text="The meeting ends." delay={0.05} />
               </span>{" "}
@@ -181,7 +181,7 @@ export default function NotetakerLanding() {
             </h1>
             <Reveal delay={0.3}>
               <p className="subtitle mt-5 max-w-[540px]">
-                Jot rough notes while you talk. When the meeting ends, Oravo turns your notes and the transcript into a clear summary, decisions and action items, every point linked back to the moment it was said.
+                Oravo records through your microphone. Remote voices may be missed when you wear headphones. Obtain participants’ consent before recording.
               </p>
             </Reveal>
             <Reveal delay={0.4}>

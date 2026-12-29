@@ -26,7 +26,7 @@ export function LanguagePairPageTemplate({ config }: { config: LanguagePairConfi
         }
         primary={{ label: "Download free", href: "/download" }}
         secondary={{ label: "See how it works", href: "/how-to-use" }}
-        note="Real-time translation · 60+ languages · Mac, Windows and Android"
+        note="Real-time translation · multiple languages · Mac, Windows and Android"
         doodles={["globe", "bubbles"]}
         visual={<LanguagePairDemo language={language} flag={config.flag} accent={config.accentColor} />}
       />

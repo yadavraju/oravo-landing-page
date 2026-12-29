@@ -2,8 +2,7 @@
 //
 // Wording follows the homepage's structured data, which was deliberately kept
 // to claims Oravo can stand behind: no accuracy numbers until the accent
-// benchmark is published. Compliance is stated only as "compliance-ready":
-// no SOC 2, HIPAA or other certification names.
+// benchmark is published.
 export type FaqItem = { question: string; answer: string };
 
 export const FAQ_TITLE = "Frequently Asked Questions";
@@ -18,7 +17,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Can I speak my native language and get English text?",
     answer:
-      "Yes. Speak Spanish, Hindi, Mandarin, Arabic, French, Portuguese, Russian, German, Japanese, Korean, or 20+ other languages, and Oravo writes fluent, context-aware English.",
+      "Yes. Speak Spanish, Hindi, Mandarin, Arabic, French, Portuguese, Russian, German, Japanese, Korean, or other languages, and Oravo writes fluent, context-aware English.",
   },
   {
     question: "How is this different from Wispr Flow or Dragon?",
@@ -43,7 +42,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Can I try before I pay?",
     answer:
-      "Yes. The Starter plan is free, and Pro starts with a trial when you install the app, with no credit card. Current trial details are shown in the app at signup.",
+      "Yes. The Free plan is free, and Pro starts with a trial when you install the app, with no credit card. Current trial details are shown in the app at signup.",
   },
   {
     question: "What if I speak multiple languages in one sentence?",
@@ -87,7 +86,7 @@ export const HOME_FAQ_ITEMS: FaqItem[] = [
   {
     question: "Can I speak Spanish, Spanglish, or Hinglish and get English text?",
     answer:
-      "Yes. Speak Spanish, French, German, Portuguese, Mandarin, Arabic, Hindi, or 20+ other languages and Oravo writes fluent English. It also handles code-switching, so a sentence that mixes Spanish and English (Spanglish) or Hindi and English (Hinglish) comes out as clean English.",
+      "Yes. Speak Spanish, French, German, Portuguese, Mandarin, Arabic, Hindi, or other languages and Oravo writes fluent English. It also handles code-switching, so a sentence that mixes Spanish and English (Spanglish) or Hindi and English (Hinglish) comes out as clean English.",
   },
   {
     question: "Is Oravo a good Wispr Flow alternative?",
@@ -102,7 +101,7 @@ export const HOME_FAQ_ITEMS: FaqItem[] = [
   {
     question: "Is Oravo free?",
     answer:
-      "Yes. The Starter plan gives you 5,000 words of dictation free, with no credit card. Oravo Pro is $9.99 a month or $99.99 a year for unlimited voice typing and translation, and team plans start at $8.99 per user.",
+      "Yes. The Free plan gives you 5,000 words per month, with no credit card. Oravo Pro is $9.99 a month or $99.99 a year for unlimited words for dictation and meetings.",
   },
   {
     question: "Is Oravo available on iPhone?",
@@ -112,6 +111,6 @@ export const HOME_FAQ_ITEMS: FaqItem[] = [
   {
     question: "Is my voice data private?",
     answer:
-      "Oravo is compliance-ready. Our subprocessors page lists every provider we use, and the privacy policy explains what is processed and how long it is kept.",
+      "Our privacy policy explains how voice data is processed and retained, and our subprocessors page lists providers we use.",
   },
 ];

@@ -267,7 +267,7 @@ function TrialUsed({ afterResult = false }: { afterResult?: boolean }) {
           {afterResult ? "That was your free summary, made with the lite model." : "You have used your free meeting summary."}
         </p>
         <p className="mt-1 font-display text-[13.5px] leading-snug text-ink-soft">
-          Oravo Notetaker summarizes every meeting with our best models: it joins Zoom, Meet and Teams, names who said what, and keeps notes you can search.
+          Oravo Notetaker records through your microphone and creates meeting notes. Remote voices may be missed when you wear headphones. Obtain participants’ consent before recording.
         </p>
       </div>
       <div className="flex flex-wrap gap-2">

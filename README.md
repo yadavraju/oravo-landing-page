@@ -6,22 +6,21 @@
 
 ## What is Oravo.ai?
 
-Oravo is a **privacy-first AI voice typing and speech-to-text application** that's 4x faster than keyboard typing (220 WPM vs 45 WPM). Built with security and speed at its core, Oravo provides real-time AI-powered dictation across 100+ languages with zero data retention.
+Oravo is an AI voice typing and speech-to-text application with smart formatting. Privacy Mode keeps dictation history on your device.
 
 ### Key Features
 
 - **⚡ Lightning Fast**: 4x faster than traditional typing with <1 second latency
-- **🔒 Privacy-First**: Zero data retention, HIPAA-ready, end-to-end encrypted
-- **🌍 100+ Languages**: Multilingual support including rare dialects with mid-sentence language switching
-- **🎯 40% More Accurate**: AI learns your writing style and recognizes technical terms automatically
+- **🔒 Privacy Mode**: Dictation history stays on your device
+- **🌍 Multilingual**: Multilingual support including rare dialects with mid-sentence language switching
+- **🎯 Personalization**: Select a writing style and add technical terms to your dictionary
 - **🚀 Universal Integration**: Works in Google Docs, Gmail, Slack, Notion, and 1000+ apps
-- **🧠 Industry Jargon**: Learns medical, legal, tech terminology after hearing it once
+- **🧠 Industry Jargon**: Add specialized terms to your dictionary
 - **🔓 Open Source Models**: Built on open-source AI models for transparency
-- **✅ SOC 2 Type II**: Enterprise-grade security compliance
 
 ### Target Use Cases
 
-- **Medical Professionals**: HIPAA-compliant medical dictation and EMR documentation
+- **Medical Professionals**: Voice typing for documentation
 - **Legal Professionals**: Legal transcription, case notes, and deposition documentation
 - **Content Creators**: Blog posts, articles, and long-form content creation
 - **Software Engineers**: Code documentation and technical writing
@@ -196,7 +195,7 @@ This website is heavily optimized for search engines with a focus on voice typin
 ### SEO Features
 
 #### Metadata & Structured Data
-- **135+ targeted keywords**: Voice typing, speech-to-text, dictation, HIPAA-compliant, etc.
+- **135+ targeted keywords**: Voice typing, speech-to-text, dictation, etc.
 - **JSON-LD schemas**: Organization, SoftwareApplication, FAQPage, HowTo, Product
 - **OpenGraph & Twitter Cards**: Social media optimization
 - **Canonical URLs**: Proper URL canonicalization with middleware
@@ -209,7 +208,7 @@ This website is heavily optimized for search engines with a focus on voice typin
 
 #### Content Strategy
 - **Consumer keywords**: "voice typing app", "Google Docs voice typing"
-- **Professional keywords**: "medical dictation", "legal transcription", "HIPAA voice typing"
+- **Professional keywords**: "medical dictation", "legal transcription", "voice typing"
 - **Long-tail keywords**: "fastest voice typing app", "secure speech-to-text"
 - **Industry-specific**: Medical, legal, engineering, finance terminology
 
@@ -271,7 +270,7 @@ This website is heavily optimized for search engines with a focus on voice typin
 ### 2. Pricing Section
 - Monthly/Annual billing toggle
 - Animated price transitions
-- Three-tier pricing (Starter, Professional, Enterprise)
+- Pricing for Free and Pro
 - All CTAs link to `/download`
 
 ### 3. FAQ Section
@@ -321,8 +320,7 @@ Oravo uses the following trusted subprocessors (see `/subprocessors` page):
 
 ### Security Features
 
-- **Zero Data Retention**: Voice data is not stored
-- **HIPAA-Ready**: Compliant with healthcare regulations
+- **Privacy Mode**: Dictation history stays on your device
 - **Open Source Models**: Transparent AI processing
 
 ---
@@ -340,7 +338,6 @@ Oravo uses the following trusted subprocessors (see `/subprocessors` page):
 ### Industry-Specific Keywords
 - Medical dictation software
 - Legal transcription app
-- HIPAA-compliant voice typing
 - Medical terminology dictation
 - Legal document transcription
 

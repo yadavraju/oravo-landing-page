@@ -78,7 +78,7 @@ export default function TranslationShowcase() {
         </h2>
         <Reveal delay={0.12}>
           <p className="subtitle mt-4 max-w-md">
-            Speak Spanish, Hindi, Portuguese, or any of 60+ languages. Oravo writes fluent, context-aware
+            Speak Spanish, Hindi, Portuguese, or many languages. Oravo writes fluent, context-aware
             English, and works in reverse when you need it to.
           </p>
         </Reveal>

@@ -14,7 +14,7 @@ import { faqJsonLd, type FaqItem } from "@/lib/faq";
 export const metadata: Metadata = {
   title: "Features — AI Dictation, Translation & Formatting",
   description:
-    "System-wide AI dictation, voice typing from 60+ languages into English, tone that matches each app, custom vocabulary and filler-word removal. See everything Oravo does.",
+    "System-wide AI dictation, voice typing from multiple languages into English, tone that matches each app, custom vocabulary and filler-word removal. See everything Oravo does.",
   keywords: [
     "voice to text features",
     "speech to text software",
@@ -41,7 +41,6 @@ export const metadata: Metadata = {
     "voice shortcuts",
     "developer dictation",
     "code dictation",
-    "whisper mode dictation",
     "backtrack voice correction",
     "voice snippets",
     "team dictation tools",
@@ -61,7 +60,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Features — AI Dictation, Translation & Formatting",
     description:
-      "System-wide AI dictation, voice typing from 60+ languages into English, tone that matches each app, custom vocabulary and filler-word removal. See everything Oravo does.",
+      "System-wide AI dictation, voice typing from multiple languages into English, tone that matches each app, custom vocabulary and filler-word removal. See everything Oravo does.",
     url: "https://oravo.ai/features",
     type: "website",
   },
@@ -69,7 +68,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Features — AI Dictation, Translation & Formatting",
     description:
-      "System-wide AI dictation, voice typing from 60+ languages into English, tone that matches each app, custom vocabulary and filler-word removal. See everything Oravo does.",
+      "System-wide AI dictation, voice typing from multiple languages into English, tone that matches each app, custom vocabulary and filler-word removal. See everything Oravo does.",
   },
   alternates: {
     canonical: "https://oravo.ai/features",
@@ -90,7 +89,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Can I dictate in languages other than English?",
     answer:
-      "Yes. Oravo supports 60+ languages including Spanish, Hindi, Chinese, Korean, Arabic, French, German, and more. You can also translate your speech in real time—speak in Spanish, get text in English.",
+      "Yes. Oravo supports multiple languages including Spanish, Hindi, Chinese, Korean, Arabic, French, German, and more. You can also translate your speech in real time—speak in Spanish, get text in English.",
   },
   {
     question: "Does Oravo clean up my speech automatically?",
@@ -100,12 +99,12 @@ const FAQS: FaqItem[] = [
   {
     question: "Can I add industry-specific terminology?",
     answer:
-      "Absolutely. Oravo learns your specialized vocabulary—medical terminology, legal phrases, tech acronyms—after hearing them once. Add terms manually or let Oravo learn from your corrections.",
+      "You can add specialized terms to your dictionary, and Oravo can learn some technical terms.",
   },
   {
     question: "Is my data secure with Oravo?",
     answer:
-      "Oravo is designed privacy-first: your dictation isn't used to train our models, and you stay in control of your history. Read the privacy policy for exact details on how voice is processed and retained.",
+      "Privacy Mode keeps dictation history on your device. Read the privacy policy for details on processing and retention.",
   },
 ];
 
@@ -144,7 +143,7 @@ const EXPLORE: { heading: string; links: { title: string; href: string }[] }[] =
 ];
 
 const PRIVACY = [
-  "Your dictation is never used to train our models",
+  "Privacy Mode keeps dictation history on your device",
   "Encrypted processing",
   "Complete control over your information",
   "A plain-language privacy policy you can check",
@@ -156,8 +155,8 @@ const DEV_POINTS = [
     description: "Using Cursor or VS Code? Oravo recognizes filenames as you speak and automatically tags the right file in your workspace.",
   },
   {
-    title: "Syntax Awareness",
-    description: "Preserves exact spacing, formatting, camelCase, snake_case, acronyms, and CLI commands. Code stays code.",
+    title: "Smart formatting",
+    description: "Dictate text with automatic formatting.",
   },
   {
     title: "Dev Terminology",
@@ -228,12 +227,12 @@ export default function FeaturesPage() {
               align="left"
               doodle="notebook"
               eyebrow="Personalization"
-              title="Learns Your Style. Speaks Your Language."
-              lede="AI learns your writing style, recognizes names, dates, and technical terms automatically."
+              title="Choose Your Style. Speak Your Language."
+              lede="Choose a writing style and add technical terms to your dictionary."
             />
             <Reveal delay={0.15} className="hidden lg:block">
               <p className="ml-auto max-w-sm border-l-2 border-brand pl-5 font-serif text-[1.2rem] leading-snug text-ink-soft">
-                The more you speak, the more it sounds like you, and the less you edit.
+                Choose a style that fits the way you write.
               </p>
             </Reveal>
           </div>
@@ -255,7 +254,7 @@ export default function FeaturesPage() {
               doodle="windows"
               eyebrow="For developers"
               title="Built for Code, Not Just Prose"
-              lede="Oravo understands syntax, file names, and code formatting—so your voice fits seamlessly into your IDE."
+              lede="Dictate into your editor and add technical terms to your dictionary."
             />
             <ul className="mt-8 divide-y divide-ink/10 border-y border-ink/10">
               {DEV_POINTS.map((p, i) => (

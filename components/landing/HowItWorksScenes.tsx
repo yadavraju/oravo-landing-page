@@ -229,7 +229,7 @@ export function StyleScene() {
 
       <div className="rounded-lg bg-raised/80 px-3 py-2.5 ring-1 ring-line">
         <div className="flex items-center justify-between font-display text-[11.5px]">
-          <span className="font-semibold text-ink">Learns your style over time</span>
+          <span className="font-semibold text-ink">Choose your writing style</span>
           <span className="tabular-nums text-ink-faint">{Math.round(learned)}%</span>
         </div>
         <div className="mt-2 h-1.5 overflow-hidden rounded-sm bg-canvas">

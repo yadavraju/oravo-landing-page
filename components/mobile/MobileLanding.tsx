@@ -141,7 +141,7 @@ const FEATURES: { title: string; description: string; icon: ReactNode; art: Reac
     art: <AnywhereArt />,
   },
   {
-    title: "60+ languages",
+    title: "Multiple Languages",
     description: "Speak naturally in the language you prefer. Oravo can turn it into English as you go.",
     icon: <Languages className="h-4 w-4" />,
     art: <LanguagesArt />,
@@ -295,7 +295,7 @@ export default function MobileLanding({ variant }: { variant: Variant }) {
               <StoreButtons variant={variant} />
             </Reveal>
             <Reveal delay={0.5}>
-              <p className="mt-4 font-display text-[12.5px] text-ink-faint">Free + unlimited during launch · Android 13 or newer</p>
+              <p className="mt-4 font-display text-[12.5px] text-ink-faint">5,000 words per month on Free · Android 7 or newer</p>
             </Reveal>
           </div>
 
@@ -406,7 +406,7 @@ export default function MobileLanding({ variant }: { variant: Variant }) {
             <div className="relative z-10 mx-auto flex max-w-2xl flex-col items-center">
               <Doodle name="plane" className="mb-4 w-28 sm:w-32" />
               <Reveal>
-                <p className="eyebrow">Free + unlimited during launch</p>
+                <p className="eyebrow">5,000 words per month on Free</p>
               </Reveal>
               <h2 className="display-2 mt-3 text-ink">
                 <RevealWords text="Write with your voice on Android" />

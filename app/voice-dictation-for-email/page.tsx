@@ -87,7 +87,7 @@ const APP_FEATURES = [
   },
   {
     title: "Multilingual Support",
-    description: "Speak in Spanish, Hindi, or any of 60+ languages and get English emails. Perfect for non-native English speakers.",
+    description: "Speak in Spanish, Hindi, or many languages and get English emails. Perfect for non-native English speakers.",
   },
 ];
 
@@ -110,7 +110,7 @@ const FAQS: FaqItem[] = [
   {
     question: "How does Oravo compare to Willow Voice for email dictation?",
     answer:
-      "Oravo offers context-aware dictation that adjusts tone based on whether you're in Gmail, Slack, or Teams. Oravo also supports 60+ languages with real-time translation, accent support for non-native speakers, and works in any app without browser extensions.",
+      "Oravo offers context-aware dictation that adjusts tone based on whether you're in Gmail, Slack, or Teams. Oravo also supports multiple languages with real-time translation, accent support for non-native speakers, and works in any app without browser extensions.",
   },
   {
     question: "Is voice dictation for email secure?",
@@ -139,7 +139,7 @@ export default function VoiceDictationForEmailPage() {
       "@type": "Offer",
       price: "0",
       priceCurrency: "USD",
-      description: "5,000 words free, no credit card required",
+      description: "5,000 words free per month, no credit card required",
     },
   };
 
@@ -152,7 +152,7 @@ export default function VoiceDictationForEmailPage() {
         eyebrow="Email & Chat"
         lines={[{ text: "Voice Dictation for" }, { text: "Email & Messaging Apps", accent: true }]}
         description="Dictate emails in Gmail, messages in Slack, replies in Teams, all with your voice. Oravo detects the app and adjusts tone automatically. 3x faster than typing, with professional formatting built in."
-        primary={{ label: "Try Free — 5,000 Words", href: "/download" }}
+        primary={{ label: "Try Free — 5,000 Words per Month", href: "/download" }}
         secondary={{ label: "See How It Works", href: "/how-to-use" }}
         ticks={["Gmail, Outlook, Apple Mail", "Slack, Teams, WhatsApp", "No credit card"]}
         doodle="plane"
@@ -224,10 +224,10 @@ export default function VoiceDictationForEmailPage() {
               rows={[
                 { feature: "Works in desktop email apps", values: [true, true, "Chrome only"] },
                 { feature: "Context-aware tone", values: [true, false, false] },
-                { feature: "Real-time translation", values: ["60+ languages", "Limited", false] },
+                { feature: "Real-time translation", values: ["multiple languages", "Limited", false] },
                 { feature: "Accent support", values: ["Built for accents", "Good", "Fair"] },
                 { feature: "Works in Slack & Teams", values: [true, true, "Chrome only"] },
-                { feature: "Free tier", values: ["5,000 words", "Trial only", "Limited"] },
+                { feature: "Free tier", values: ["5,000 words per month", "Trial only", "Limited"] },
               ]}
             />
             <Reveal delay={0.1}>
@@ -246,7 +246,7 @@ export default function VoiceDictationForEmailPage() {
 
       <ClosingBand
         title="Dictate Emails & Messages 3x Faster"
-        description="Stop typing every email. Speak naturally and let Oravo handle formatting, tone, and punctuation. 5,000 words free."
+        description="Stop typing every email. Speak naturally and let Oravo handle formatting, tone, and punctuation. 5,000 words free per month."
         primary={{ label: "Download Free", href: "/download" }}
         doodle="plane"
         footnote={["Gmail, Outlook, Apple Mail", "Slack, Teams, WhatsApp", "No credit card"]}

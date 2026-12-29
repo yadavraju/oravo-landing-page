@@ -90,7 +90,7 @@ const FLOW = [
 ];
 
 const MORE = [
-  { title: "Any Language", description: "Voice to text in 60+ languages. Speak in your native tongue, get perfect text." },
+  { title: "Any Language", description: "Voice to text in multiple languages. Speak in your native tongue, get perfect text." },
   { title: "Built-in Translation", description: "Speak in Spanish, get English text. Real-time translation as you dictate." },
   { title: "Universal Compatibility", description: "Works in every app—Gmail, Docs, Slack, Word, Notion, and any other text field." },
 ];
@@ -157,7 +157,7 @@ export default function VoiceToTextAppPage() {
         title="Try Our Voice to Text App"
         description="Convert voice to text 3x faster. Free to try, no credit card required."
         primary={{ label: "Download free", href: "/download" }}
-        footnote={["Mac, Windows & Android", "60+ languages", "Free tier"]}
+        footnote={["Mac, Windows & Android", "multiple languages", "Free tier"]}
       />
     </MarketingShell>
   );

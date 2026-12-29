@@ -89,7 +89,7 @@ const ACCENTS = [
 ];
 
 const FEATURES = [
-  { title: "Adaptive Learning", description: "Oravo learns your vocabulary and writing style over time, getting more accurate with use." },
+  { title: "Adaptive Learning", description: "Choose a writing style and add terms to your dictionary." },
   { title: "Context Awareness", description: "Understands words that sound similar in your accent by analyzing context." },
   { title: "Real-Time Processing", description: "See accurate text moments after you speak. No waiting, no batch processing." },
   { title: "No Training Required", description: "Works from the first use. No voice enrollment or training sessions." },
@@ -106,7 +106,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Do I need to change how I speak?",
     answer:
-      "No! Speak naturally with your accent. Oravo adapts to you, not the other way around. The more you use it, the better it learns your vocabulary and style.",
+      "No. Speak naturally and add terms to your dictionary or choose a writing style.",
   },
   {
     question: "My accent is quite strong. Will it still work?",

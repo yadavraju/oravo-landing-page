@@ -110,7 +110,7 @@ export default function DictationAppPage() {
         description="AI-powered accuracy that understands every accent. Type 3x faster with your voice, in every app on your Mac or PC."
         primary={{ label: "Download free", href: "/download" }}
         secondary={{ label: "Watch demo", href: "/how-to-use" }}
-        note="Free to try · Mac, Windows and Android · 60+ languages"
+        note="Free to try · Mac, Windows and Android · multiple languages"
         doodles={["mic", "speech"]}
         visual={<AccentMicDemo />}
       />
@@ -136,7 +136,7 @@ export default function DictationAppPage() {
           <Reveal delay={0.15}>
             <dl className="mx-auto mt-10 grid max-w-3xl grid-cols-3 divide-x divide-line text-center">
               {[
-                { k: "60+", v: "Languages supported" },
+                { k: "Many", v: "Languages supported" },
                 { k: "Real-time", v: "Translation speed" },
                 { k: "Any app", v: "Where it types" },
               ].map((stat) => (
@@ -232,7 +232,7 @@ export default function DictationAppPage() {
           </div>
           <Reveal delay={0.2}>
             <ul className="mt-10 flex flex-wrap gap-x-6 gap-y-2 font-display text-[13px] text-ink-soft">
-              {["Free to try", "Mac & Windows", "60+ languages", "No copy-paste"].map((item) => (
+              {["Free to try", "Mac & Windows", "multiple languages", "No copy-paste"].map((item) => (
                 <li key={item} className="flex items-center gap-2">
                   <Check aria-hidden="true" className="h-3.5 w-3.5 text-brand" strokeWidth={2.5} />
                   {item}

@@ -108,10 +108,10 @@ const TOOLS: Tool[] = [
   {
     name: "Oravo",
     kind: "Voice typing with translation",
-    how: "You speak in English or in your own language (60+ supported); it types polished professional English where your cursor is, in Gmail, Slack, Outlook and other apps.",
+    how: "You speak in English or in your own language (multiple languages supported); it types polished professional English where your cursor is, in Gmail, Slack, Outlook and other apps.",
     bestWhen: "Composing in English is the slow part, for example because you think in Hindi, Spanish or another language first.",
     watchOut: "You need to be somewhere you can talk. It also won't help much with text you have already typed; a grammar checker is better for that.",
-    free: "5,000 words free; Pro is $9.99/month",
+    free: "5,000 words free per month; Pro is $9.99/month",
     oravo: true,
   },
 ];
@@ -148,7 +148,7 @@ const FAQS = [
   {
     question: "Can I write English by speaking in another language?",
     answer:
-      "Yes. Some voice typing tools translate as you speak. With Oravo you can speak in Hindi, Spanish, Portuguese, Mandarin or 60+ other languages and get professional English typed into Gmail, Slack or any other app.",
+      "Yes. Some voice typing tools translate as you speak. With Oravo you can speak in Hindi, Spanish, Portuguese, Mandarin or other supported languages and get professional English typed into Gmail, Slack or any other app.",
   },
   {
     question: "Is ChatGPT good for writing work emails?",
@@ -163,7 +163,7 @@ const FAQS = [
   {
     question: "Are these tools free?",
     answer:
-      "Grammarly, DeepL Write, ChatGPT, Copilot and Wispr Flow all have free tiers with limits, and built-in dictation on Mac, Windows and Android is free. Oravo includes 5,000 words free, and Pro costs $9.99 per month. Check each vendor's site for current pricing.",
+      "Grammarly, DeepL Write, ChatGPT, Copilot and Wispr Flow all have free tiers with limits, and built-in dictation on Mac, Windows and Android is free. Oravo includes 5,000 words free per month, and Pro costs $9.99 per month. Check each vendor's site for current pricing.",
   },
 ];
 
@@ -327,7 +327,7 @@ export default function WriteProfessionalEnglishFasterPage() {
           <CtaPanel
             eyebrow="If composing is the slow part"
             title="Say it your way. Send it in English."
-            description="Speak in English or any of 60+ languages and Oravo types professional English into the app you're using. 5,000 words free on Mac, Windows and Android."
+            description="Speak in English or many languages and Oravo types professional English into the app you're using. 5,000 words free per month on Mac, Windows and Android."
             primary={{ label: "Try Oravo free", href: "/download" }}
             secondary={{ label: "See pricing", href: "/pricing" }}
           />

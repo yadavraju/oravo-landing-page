@@ -130,7 +130,7 @@ export default function Image() {
             display: "flex",
           }}
         >
-          AI voice typing & dictation for 60+ languages
+          AI voice typing & dictation for multiple languages
         </div>
 
         {/* Bottom bar */}

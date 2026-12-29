@@ -147,7 +147,7 @@ export default function FinishedTextBento() {
               <span className="font-display text-xs font-semibold text-brand">04</span>
               <h3 className="display-3 mt-2 text-ink">Same thought, different apps.</h3>
               <p className="mt-2 text-[14.5px] leading-relaxed text-ink-soft">
-                Casual in chat, professional in email, structured in docs. Oravo learns your style over time.
+                Choose a style for your writing across apps.
               </p>
             </div>
             <div className="flex flex-1 flex-col justify-center gap-3">
